@@ -4531,7 +4531,7 @@
 		)
 		(uuid "fe8f5877-11d5-4ee4-a3ff-1309f6532a5d")
 	)
-	(label "SDI1"
+	(label "SDI"
 		(at 68.58 55.88 0)
 		(effects
 			(font
@@ -4561,7 +4561,7 @@
 		)
 		(uuid "06e7ebd6-81d1-4ac0-98cc-e9b38e7bee15")
 	)
-	(label "SDI3"
+	(label "SDI"
 		(at 198.12 55.88 0)
 		(effects
 			(font
@@ -4571,7 +4571,7 @@
 		)
 		(uuid "0ae2735b-c569-4911-afdc-ae66cfc29e53")
 	)
-	(label "SDI2"
+	(label "SDI"
 		(at 133.35 55.88 0)
 		(effects
 			(font
@@ -4751,7 +4751,7 @@
 		)
 		(uuid "63cd9fa8-9fbd-4c89-a7a1-e2f613dadfe2")
 	)
-	(label "SCLK3"
+	(label "SCLK"
 		(at 198.12 58.42 0)
 		(effects
 			(font
@@ -4791,7 +4791,7 @@
 		)
 		(uuid "7502327a-5754-43bf-90d1-ddeba6cc67cb")
 	)
-	(label "SCLK2"
+	(label "SCLK"
 		(at 133.35 58.42 0)
 		(effects
 			(font
@@ -4801,7 +4801,7 @@
 		)
 		(uuid "76351cec-4581-4a20-bfe6-a4c6e34c4fa8")
 	)
-	(label "SCLK4"
+	(label "SCLK"
 		(at 262.89 58.42 0)
 		(effects
 			(font
@@ -4911,7 +4911,7 @@
 		)
 		(uuid "a1a75cce-c9ea-47c2-98cf-8bad6fe75c28")
 	)
-	(label "SDO1"
+	(label "SDO"
 		(at 68.58 53.34 0)
 		(effects
 			(font
@@ -4991,7 +4991,7 @@
 		)
 		(uuid "ca1ba41c-6080-42c1-9d97-975617f6b242")
 	)
-	(label "SCLK1"
+	(label "SCLK"
 		(at 68.58 58.42 0)
 		(effects
 			(font
@@ -5041,7 +5041,7 @@
 		)
 		(uuid "e27e271f-db5c-4cd2-ae67-9a351634aba7")
 	)
-	(label "SDO3"
+	(label "SDO"
 		(at 198.12 53.34 0)
 		(effects
 			(font
@@ -5051,7 +5051,7 @@
 		)
 		(uuid "e7a40117-37ce-4dfd-919a-912aecb7d60a")
 	)
-	(label "SDI4"
+	(label "SDI"
 		(at 262.89 55.88 0)
 		(effects
 			(font
@@ -5091,7 +5091,7 @@
 		)
 		(uuid "f4c93ab9-ec87-478a-8114-da5c0b176e61")
 	)
-	(label "SDO2"
+	(label "SDO"
 		(at 133.35 53.34 0)
 		(effects
 			(font
@@ -5101,7 +5101,7 @@
 		)
 		(uuid "f4cd03be-ff5c-4d5a-abae-47ee3e30c5f2")
 	)
-	(label "SDO4"
+	(label "SDO"
 		(at 262.89 53.34 0)
 		(effects
 			(font
