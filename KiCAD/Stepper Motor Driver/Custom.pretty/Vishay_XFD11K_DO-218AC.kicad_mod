@@ -1,0 +1,161 @@
+(footprint "Vishay_XFD11K_DO-218AC"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Vishay XFD11KxxCA bidirectional TVS, DO-218AC; land pattern per Vishay datasheet 98838, page 4")
+	(tags "Vishay XFD11K TVS DO-218AC")
+	(property "Reference" "REF**"
+		(at 0 -6.45 0)
+		(layer "F.SilkS")
+		(uuid "e635b387-774e-4674-bb4a-83273b6b15c2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Vishay_XFD11K_DO-218AC"
+		(at 0 6.55 0)
+		(layer "F.Fab")
+		(uuid "0312d8df-8b25-4d34-bc05-54136049952d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d534a62d-aa42-4965-9774-17ea4d2e19f3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c326b527-caea-4f4e-9e76-475fad9bdc51")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6.95 -2)
+		(end -6.95 2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b6688024-f929-48bf-b2b5-6a0f2d5295fd")
+	)
+	(fp_line
+		(start 8.9 -1.75)
+		(end 8.9 1.75)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "3ba66209-8973-4ab1-af3e-0ea73500ac3e")
+	)
+	(fp_rect
+		(start -7.15 -5.85)
+		(end 9.15 5.85)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "d5b99232-d708-4d46-bd8c-d324690495e5")
+	)
+	(fp_line
+		(start 6.65 -1.5)
+		(end 8.45 -1.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "2c47e32c-872a-4bb3-b88c-4789edcf8d88")
+	)
+	(fp_line
+		(start 8.45 -1.5)
+		(end 8.45 1.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "755047a3-b54e-4de2-a4c2-fb715c89e71a")
+	)
+	(fp_line
+		(start 8.45 1.5)
+		(end 6.65 1.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "9a790ad3-f8ec-4d75-b1cc-8f899386105e")
+	)
+	(fp_rect
+		(start -6.65 -5)
+		(end 6.65 5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "0693a035-9600-4689-af26-c03947d4a96f")
+	)
+	(pad "1" smd rect
+		(at 7.575 0)
+		(size 2.15 2.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d93dcfa4-04f9-42d1-a4d1-9eb5f9c6f616")
+	)
+	(pad "2" smd rect
+		(at -1.75 0)
+		(size 9.8 10.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "89b4c6e0-27c3-4040-94bd-4c7ff69089b7")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/Vishay_DO-218AC.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/Step/Vishay_DO-218AC.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
