@@ -24019,6 +24019,220 @@
 			)
 		)
 	)
+	(footprint "Custom:SMT-0940-T-3V-R_9x9_alarm"
+		(layer "F.Cu")
+		(uuid "f8da8cd4-b00d-4ab8-b692-8a93fe89c3f6")
+		(at 189.21 111.88)
+		(property "Reference" "BZ1"
+			(at -0.07 -1.24 0)
+			(layer "F.SilkS")
+			(uuid "77cd4601-30d1-4db8-8041-b359cbe17b61")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CPT-2016-75-SMT-TR"
+			(at 0.86 -10.08 0)
+			(layer "F.Fab")
+			(uuid "0a354072-47f0-41e4-b1ba-a77815c56fb2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Projects%20Unlimited%20PDFs/SMT_09_Series_DS.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0751d598-4f61-4c0a-9a28-5c37adbc3400")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0915c415-435f-4c88-bc19-6238e5632a14")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "PUI Audio, Inc."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d4b855a3-f296-423b-a8e1-207f6009691e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part #" "SMT-0940-T-3V-R"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "291887e5-6da7-44aa-ba45-7e57f65ab152")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/44d6f7f0-5904-4eca-868a-1478aab06f59")
+		(sheetname "/")
+		(sheetfile "Stepper Motor Driver.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -4.6 -0.1)
+			(end -4.6 2.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2eef7cb4-4112-4d38-9989-f862b67ed88c")
+		)
+		(fp_line
+			(start -4.6 -0.1)
+			(end 4.6 -0.1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7413d697-059e-4a1d-a87f-18e24d679843")
+		)
+		(fp_line
+			(start -4.6 9.1)
+			(end -4.6 6.4)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ea677929-4e08-41ce-8481-33ab098b3962")
+		)
+		(fp_line
+			(start -4.6 9.1)
+			(end 4.6 9.1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9408a848-d82b-4644-aca9-663ab4e7a4f8")
+		)
+		(fp_line
+			(start 4.6 -0.1)
+			(end 4.6 2.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "de756299-f05d-4381-b9bf-c8a947933ec9")
+		)
+		(fp_line
+			(start 4.6 9.1)
+			(end 4.6 6.4)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c6d23b65-729b-4b7b-a484-fed75bba11c1")
+		)
+		(fp_line
+			(start -4.6 -0.1)
+			(end 4.6 -0.1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "08e88a1c-2e70-40d1-990c-a03426d3de38")
+		)
+		(fp_line
+			(start -4.6 9.1)
+			(end -4.6 -0.1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "2bc2aebe-43e8-4870-981e-901ded20c194")
+		)
+		(fp_line
+			(start 4.6 -0.1)
+			(end 4.6 9.1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "04e78846-17fd-44b1-9c81-b5ca9555041a")
+		)
+		(fp_line
+			(start 4.6 9.1)
+			(end -4.6 9.1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e3e39008-5c7a-4225-9ac1-a919a618672d")
+		)
+		(pad "1" smd rect
+			(at -4.5 4.5)
+			(size 1.5 3.5)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "/Over_temp_alarm1")
+			(pintype "input")
+			(uuid "8bd5430a-b6a0-441f-bed9-633b664ef15d")
+		)
+		(pad "2" smd rect
+			(at 4.5 4.5)
+			(size 1.5 3.5)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "/Over_temp_alarm2")
+			(pintype "input")
+			(uuid "2f5f2275-ed7c-4e1e-9af8-3dfab4b677c3")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/Step/SMT-0940-T-3V-R.stp"
+			(offset
+				(xyz -4.5 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 90)
+			)
+		)
+	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "fb52b026-8cf9-4300-8058-d4cac77038f2")
