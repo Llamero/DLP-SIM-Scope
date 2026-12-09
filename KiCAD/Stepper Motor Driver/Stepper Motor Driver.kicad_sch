@@ -2156,6 +2156,1177 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Custom:H204CXX"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at -7.112 15.748 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "H204CGDL"
+				(at -0.762 13.716 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" "OptoDevice:Bivar_H204CXX_8xLED_RA_2x8_P4.6x2.5mm"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.bivar.com/parts_content/Datasheets/H204CXX.pdf"
+				(at 0 -25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "H204CXX_0_1"
+				(rectangle
+					(start -10.16 12.7)
+					(end -1.27 -12.7)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -10.16 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type dash)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "TOP ROW"
+					(at -5.842 10.668 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "BOT ROW"
+					(at -5.588 -1.27 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(symbol "H204CXX_1_1"
+				(pin passive line
+					(at -15.24 8.89 0)
+					(length 5.08)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 8.89 180)
+					(length 5.08)
+					(name "K1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 6.35 0)
+					(length 5.08)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 6.35 180)
+					(length 5.08)
+					(name "K2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 3.81 0)
+					(length 5.08)
+					(name "A3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 3.81 180)
+					(length 5.08)
+					(name "K3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 1.27 0)
+					(length 5.08)
+					(name "A4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 1.27 180)
+					(length 5.08)
+					(name "K4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -3.81 0)
+					(length 5.08)
+					(name "A5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 -3.81 180)
+					(length 5.08)
+					(name "K5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -6.35 0)
+					(length 5.08)
+					(name "A6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 -6.35 180)
+					(length 5.08)
+					(name "K6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -8.89 0)
+					(length 5.08)
+					(name "A7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 -8.89 180)
+					(length 5.08)
+					(name "K7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -11.43 0)
+					(length 5.08)
+					(name "A8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 -11.43 180)
+					(length 5.08)
+					(name "K8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Custom:ISO1228DFBR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -15.24 27.94 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "ISO1228DFBR"
+				(at 15.24 27.94 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" "Package_SO:TI_DFB0038A_SSOP-38_3.9x9.9mm_P0.5mm"
+				(at 0 -29.21 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/pdf/SLLSFN5"
+				(at 0 -31.75 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ISO1228DFBR_0_1"
+				(rectangle
+					(start -15.24 26.67)
+					(end 15.24 -26.67)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 26.67) (xy 0 -26.67)
+					)
+					(stroke
+						(width 0.1524)
+						(type dash)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "ISO1228DFBR_1_1"
+				(pin input line
+					(at -20.32 22.86 0)
+					(length 5.08)
+					(name "IN1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -20.32 20.32 0)
+					(length 5.08)
+					(name "LED1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 17.78 0)
+					(length 5.08)
+					(name "IN2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -20.32 15.24 0)
+					(length 5.08)
+					(name "LED2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 12.7 0)
+					(length 5.08)
+					(name "IN3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -20.32 10.16 0)
+					(length 5.08)
+					(name "LED3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -20.32 7.62 0)
+					(length 5.08)
+					(name "AVSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 5.08 0)
+					(length 5.08)
+					(name "IN4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -20.32 2.54 0)
+					(length 5.08)
+					(name "LED4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 0 0)
+					(length 5.08)
+					(name "IN5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -20.32 -2.54 0)
+					(length 5.08)
+					(name "LED5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 -5.08 0)
+					(length 5.08)
+					(name "IN6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -20.32 -7.62 0)
+					(length 5.08)
+					(name "LED6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 -10.16 0)
+					(length 5.08)
+					(name "IN7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -20.32 -12.7 0)
+					(length 5.08)
+					(name "LED7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -20.32 -15.24 0)
+					(length 5.08)
+					(name "AVCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 -17.78 0)
+					(length 5.08)
+					(name "AVSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 -20.32 0)
+					(length 5.08)
+					(name "IN8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -20.32 -22.86 0)
+					(length 5.08)
+					(name "LED8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 20.32 -22.86 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 20.32 -20.32 180)
+					(length 5.08)
+					(name "GND1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 20.32 -17.78 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 20.32 -15.24 180)
+					(length 5.08)
+					(name "F1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 20.32 -12.7 180)
+					(length 5.08)
+					(name "F0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -10.16 180)
+					(length 5.08)
+					(name "GND1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 20.32 -7.62 180)
+					(length 5.08)
+					(name "~{FAULT}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 20.32 -5.08 180)
+					(length 5.08)
+					(name "OUT_EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 20.32 -2.54 180)
+					(length 5.08)
+					(name "OUT8/SYNC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 20.32 0 180)
+					(length 5.08)
+					(name "OUT7/BURST_EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 20.32 2.54 180)
+					(length 5.08)
+					(name "OUT6/~{RST}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 20.32 5.08 180)
+					(length 5.08)
+					(name "OUT5/~{INT}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 20.32 7.62 180)
+					(length 5.08)
+					(name "OUT4/~{CS}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 20.32 10.16 180)
+					(length 5.08)
+					(name "OUT3/SCLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 20.32 12.7 180)
+					(length 5.08)
+					(name "OUT2/SDI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 20.32 15.24 180)
+					(length 5.08)
+					(name "OUT1/SDO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 17.78 180)
+					(length 5.08)
+					(name "GND1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 20.32 20.32 180)
+					(length 5.08)
+					(name "VCC1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 20.32 22.86 180)
+					(length 5.08)
+					(name "COMM_SEL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Custom_parts:CPT-2016-75-SMT-TR"
 			(pin_names
 				(offset 0)
@@ -3909,6 +5080,676 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R_Pack08"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "RN"
+				(at -12.7 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_Pack08"
+				(at 10.16 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 12.065 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "8 resistor network, parallel topology"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R network parallel topology isolated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "DIP* SOIC* R*Array*Concave* R*Array*Convex*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Pack08_0_1"
+				(rectangle
+					(start -11.43 -2.413)
+					(end 8.89 2.413)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -10.795 1.905)
+					(end -9.525 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -10.16 1.905) (xy -10.16 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -10.16 -2.54) (xy -10.16 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -8.255 1.905)
+					(end -6.985 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 1.905) (xy -7.62 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 -2.54) (xy -7.62 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -5.715 1.905)
+					(end -4.445 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 1.905) (xy -5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -2.54) (xy -5.08 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.175 1.905)
+					(end -1.905 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.905) (xy -2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy -2.54 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.635 1.905)
+					(end 0.635 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.905) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 1.905 1.905)
+					(end 3.175 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.905) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 4.445 1.905)
+					(end 5.715 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 1.905) (xy 5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 5.08 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 6.985 1.905)
+					(end 8.255 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 1.905) (xy 7.62 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -2.54) (xy 7.62 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Pack08_1_1"
+				(pin passive line
+					(at -10.16 -5.08 90)
+					(length 2.54)
+					(name "R1.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -5.08 90)
+					(length 2.54)
+					(name "R2.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 90)
+					(length 2.54)
+					(name "R3.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -5.08 90)
+					(length 2.54)
+					(name "R4.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "R5.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "R6.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -5.08 90)
+					(length 2.54)
+					(name "R7.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 90)
+					(length 2.54)
+					(name "R8.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 5.08 270)
+					(length 2.54)
+					(name "R8.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 5.08 270)
+					(length 2.54)
+					(name "R7.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "R6.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "R5.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 5.08 270)
+					(length 2.54)
+					(name "R4.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 270)
+					(length 2.54)
+					(name "R3.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 5.08 270)
+					(length 2.54)
+					(name "R2.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 5.08 270)
+					(length 2.54)
+					(name "R1.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7717,7 +9558,7 @@
 	)
 	(text "Thermal Management\n"
 		(exclude_from_sim no)
-		(at 80.518 173.99 0)
+		(at 56.642 176.53 0)
 		(effects
 			(font
 				(size 2.9972 2.9972)
@@ -7728,7 +9569,7 @@
 	)
 	(text "Heatsinks"
 		(exclude_from_sim no)
-		(at 99.06 181.61 0)
+		(at 74.93 181.61 0)
 		(effects
 			(font
 				(size 1.4986 1.4986)
@@ -7739,7 +9580,7 @@
 	)
 	(text "Overheat alarm"
 		(exclude_from_sim no)
-		(at 133.35 181.61 0)
+		(at 109.22 181.61 0)
 		(effects
 			(font
 				(size 1.4986 1.4986)
@@ -7748,9 +9589,19 @@
 		)
 		(uuid "92ea07b4-261b-426d-b399-f679f5b967bf")
 	)
+	(text "Connect pin 4 to +24V, pins 2 and 3 to Limitx, pin 6-9 stepper\n"
+		(exclude_from_sim no)
+		(at 116.586 93.472 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a8105e8f-298b-403a-85b5-a0a12f5747d9")
+	)
 	(text "4-pin 92mm fan"
 		(exclude_from_sim no)
-		(at 48.26 160.02 0)
+		(at 26.67 163.83 0)
 		(effects
 			(font
 				(size 1.4986 1.4986)
@@ -7778,7 +9629,7 @@
 		(uuid "0977e7c4-ddd2-4be1-afed-993088a7f02c")
 	)
 	(junction
-		(at 49.53 102.87)
+		(at -29.21 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "097f22eb-9075-4cf3-abab-a8121db73fc5")
@@ -7826,10 +9677,22 @@
 		(uuid "26099977-9148-4a04-82e6-ad185a6b7b6e")
 	)
 	(junction
+		(at 110.49 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "30b61a95-fc15-4f28-9f34-c626f80bd48f")
+	)
+	(junction
 		(at 200.66 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "30ea1bab-14a3-4439-8986-d47a389ebfdb")
+	)
+	(junction
+		(at 99.06 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3220e435-f777-4442-bb4f-6e0a2771769b")
 	)
 	(junction
 		(at 34.29 22.86)
@@ -7844,7 +9707,7 @@
 		(uuid "35d1c6e2-97c9-44a5-a043-b2af59717d8b")
 	)
 	(junction
-		(at 59.69 102.87)
+		(at -19.05 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "39483c48-bdfd-4ef0-8896-a251061afbfc")
@@ -7910,6 +9773,18 @@
 		(uuid "5ac17154-b419-426e-9738-ea6f5d2d0e11")
 	)
 	(junction
+		(at 120.65 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5d51cf27-4fe1-4c94-86c1-c88de45ee039")
+	)
+	(junction
+		(at 99.06 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "60827718-0566-415f-bf79-f18417ed6fe1")
+	)
+	(junction
 		(at 163.83 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7922,7 +9797,7 @@
 		(uuid "648db196-6c28-4e67-815b-02e889605792")
 	)
 	(junction
-		(at 59.69 110.49)
+		(at -19.05 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6508a30d-9bd5-419d-a44c-f257ddbe5667")
@@ -7938,6 +9813,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "795d2503-cb67-48c8-89a9-0331d067e8e3")
+	)
+	(junction
+		(at 110.49 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7febc315-1e43-4a81-ae3f-4699a7cadbdd")
 	)
 	(junction
 		(at 35.56 43.18)
@@ -7968,6 +9849,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "88c17da5-09bb-4296-bb26-8dd2f24c0bab")
+	)
+	(junction
+		(at 168.91 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8c05565f-b45b-4750-a646-150ecda9097c")
 	)
 	(junction
 		(at 232.41 38.1)
@@ -8042,16 +9929,40 @@
 		(uuid "a6f7c574-82e4-483b-80cd-d2ecaa16c18d")
 	)
 	(junction
+		(at 120.65 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a7eeb2be-1832-49f6-86a2-7c13dbf084b6")
+	)
+	(junction
 		(at 167.64 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a8c3160a-aa92-47bd-bdb9-fce569cfa79a")
 	)
 	(junction
-		(at 49.53 110.49)
+		(at 99.06 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ad30a339-fd5d-48dc-9d3d-b0d324a784c0")
+	)
+	(junction
+		(at 99.06 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae832b05-1048-4540-b1f0-364004bf2013")
+	)
+	(junction
+		(at -29.21 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b0e9cc1d-7071-400a-bfb9-02a429130a44")
+	)
+	(junction
+		(at 99.06 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b64f54d2-06b7-431c-be11-203244e173c3")
 	)
 	(junction
 		(at 99.06 27.94)
@@ -8082,6 +9993,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c9437d79-0da1-4ed6-8f6a-2b73d0238c09")
+	)
+	(junction
+		(at 99.06 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cd47eb76-3ca4-46f0-864d-4fd870d96328")
 	)
 	(junction
 		(at 26.67 48.26)
@@ -8118,6 +10035,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e4421ac3-4bbb-496f-87b6-b1defa36b09c")
+	)
+	(junction
+		(at 168.91 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e44e81ea-81ab-4281-9429-3f63630dee90")
 	)
 	(junction
 		(at 165.1 43.18)
@@ -8166,6 +10089,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fb725f66-d845-4da7-9e24-57fad3de20c9")
+	)
+	(junction
+		(at 99.06 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fbb2bacf-ea19-466b-98af-d1dc9cf85acb")
 	)
 	(no_connect
 		(at 68.58 35.56)
@@ -8232,7 +10161,7 @@
 		(uuid "6f62d039-6337-469d-94d3-eeb7e613b907")
 	)
 	(no_connect
-		(at 50.8 175.26)
+		(at 29.21 179.07)
 		(uuid "91fca459-a64b-43d4-ad9e-a7f73da2a93c")
 	)
 	(no_connect
@@ -8240,8 +10169,16 @@
 		(uuid "92e21dff-6b0f-455a-80dc-13bacbff7c3f")
 	)
 	(no_connect
+		(at 168.91 130.81)
+		(uuid "97d2448b-549b-48f0-8f3e-92bcd1739810")
+	)
+	(no_connect
 		(at 68.58 43.18)
 		(uuid "9a382135-981d-4649-b5a3-e84dff8e1eba")
+	)
+	(no_connect
+		(at 168.91 140.97)
+		(uuid "9ce46db0-8993-49b9-a322-1e5a8c9c82c2")
 	)
 	(no_connect
 		(at 68.58 68.58)
@@ -8270,6 +10207,10 @@
 	(no_connect
 		(at 198.12 38.1)
 		(uuid "e30807ac-80e5-435e-b78f-e714e4627cbd")
+	)
+	(no_connect
+		(at 168.91 143.51)
+		(uuid "e35427d0-961e-4eb7-b0ba-2a810326c18e")
 	)
 	(no_connect
 		(at 68.58 45.72)
@@ -8315,6 +10256,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 139.7) (xy 100.33 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04bf8e2a-3906-4977-8c75-a26bda698caf")
+	)
+	(wire
+		(pts
 			(xy 229.87 66.04) (xy 227.33 66.04)
 		)
 		(stroke
@@ -8355,6 +10306,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 142.24) (xy 128.27 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a6f5595-0921-484c-a246-703718a65b71")
+	)
+	(wire
+		(pts
 			(xy 38.1 38.1) (xy 38.1 40.64)
 		)
 		(stroke
@@ -8382,6 +10343,36 @@
 			(type default)
 		)
 		(uuid "0c57f2d0-1e8c-4fe7-82ee-d87522c0925a")
+	)
+	(wire
+		(pts
+			(xy 123.19 115.57) (xy 128.27 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e2bf04a-7cfc-47d4-a3f1-0147eab4bd16")
+	)
+	(wire
+		(pts
+			(xy 120.65 123.19) (xy 120.65 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e50f254-f089-4f82-a410-982ef4dd2ade")
+	)
+	(wire
+		(pts
+			(xy 128.27 146.05) (xy 128.27 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ec02e4a-1972-4e4d-a9dc-0ff534068ef0")
 	)
 	(wire
 		(pts
@@ -8415,7 +10406,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 109.22) (xy 59.69 110.49)
+			(xy -19.05 93.98) (xy -19.05 95.25)
 		)
 		(stroke
 			(width 0)
@@ -8432,16 +10423,6 @@
 			(type default)
 		)
 		(uuid "13638535-cfeb-45b4-bcbd-ffd1575e54b0")
-	)
-	(wire
-		(pts
-			(xy 205.74 132.08) (xy 186.69 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13edde35-698a-439e-a445-9f409eb3a0e4")
 	)
 	(wire
 		(pts
@@ -8675,6 +10656,16 @@
 	)
 	(wire
 		(pts
+			(xy 168.91 106.68) (xy 168.91 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2880f120-28ad-4514-a001-2bfce15bcad9")
+	)
+	(wire
+		(pts
 			(xy 97.79 71.12) (xy 102.87 71.12)
 		)
 		(stroke
@@ -8735,6 +10726,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 125.73) (xy 99.06 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c59dbc4-d828-450e-8575-383244487381")
+	)
+	(wire
+		(pts
 			(xy 167.64 38.1) (xy 167.64 40.64)
 		)
 		(stroke
@@ -8742,6 +10743,16 @@
 			(type default)
 		)
 		(uuid "2dd9dddb-5859-4a31-9acf-9ab8498b9dbc")
+	)
+	(wire
+		(pts
+			(xy 110.49 142.24) (xy 120.65 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f3d170d-13f1-4423-aa20-4d69b2b902a0")
 	)
 	(wire
 		(pts
@@ -8755,7 +10766,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 123.19) (xy 158.75 125.73)
+			(xy -35.56 125.73) (xy -35.56 128.27)
 		)
 		(stroke
 			(width 0)
@@ -8765,7 +10776,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 110.49) (xy 49.53 110.49)
+			(xy -43.18 95.25) (xy -29.21 95.25)
 		)
 		(stroke
 			(width 0)
@@ -8855,6 +10866,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 138.43) (xy 128.27 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42c253ff-9785-48bd-a30c-411fe9b903d8")
+	)
+	(wire
+		(pts
 			(xy 232.41 30.48) (xy 232.41 33.02)
 		)
 		(stroke
@@ -8882,6 +10903,16 @@
 			(type default)
 		)
 		(uuid "4763b458-6052-47b1-ad82-89f2cf0283df")
+	)
+	(wire
+		(pts
+			(xy 99.06 115.57) (xy 99.06 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "481f6fa9-0525-41d8-b51f-8fcad2ac98eb")
 	)
 	(wire
 		(pts
@@ -8925,7 +10956,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 110.49) (xy 59.69 110.49)
+			(xy -29.21 95.25) (xy -19.05 95.25)
 		)
 		(stroke
 			(width 0)
@@ -8945,13 +10976,23 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 113.03) (xy 138.43 115.57)
+			(xy -55.88 115.57) (xy -55.88 118.11)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "52292f1e-b604-4cc7-b6ce-b059fc6e4fe4")
+	)
+	(wire
+		(pts
+			(xy 123.19 133.35) (xy 123.19 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53845d68-9454-46a2-a49d-483d359fba86")
 	)
 	(wire
 		(pts
@@ -9085,6 +11126,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 134.62) (xy 120.65 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c2af3be-ca9c-4b56-9246-d1239d6d0448")
+	)
+	(wire
+		(pts
 			(xy 133.35 20.32) (xy 133.35 17.78)
 		)
 		(stroke
@@ -9135,13 +11186,23 @@
 	)
 	(wire
 		(pts
-			(xy 254 101.6) (xy 273.05 101.6)
+			(xy 120.65 147.32) (xy 128.27 147.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "693dadab-2f86-4858-9c49-88cc4b782d89")
+		(uuid "6733d9eb-a3e5-49bb-a421-ef5011dc152f")
+	)
+	(wire
+		(pts
+			(xy 121.92 110.49) (xy 121.92 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68c243f0-b71a-40d0-bec3-417056d72694")
 	)
 	(wire
 		(pts
@@ -9205,6 +11266,16 @@
 	)
 	(wire
 		(pts
+			(xy 168.91 105.41) (xy 168.91 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e8dee9b-28b7-4381-bfcd-e7e7a2b75d03")
+	)
+	(wire
+		(pts
 			(xy 167.64 27.94) (xy 167.64 30.48)
 		)
 		(stroke
@@ -9212,6 +11283,16 @@
 			(type default)
 		)
 		(uuid "6f6aab5f-ae08-4a99-a203-9d2e06c85138")
+	)
+	(wire
+		(pts
+			(xy 121.92 119.38) (xy 120.65 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ff6083b-89a4-4cf3-8758-b7fa8221ad0e")
 	)
 	(wire
 		(pts
@@ -9255,6 +11336,26 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 105.41) (xy 128.27 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7181f0cf-fb5b-4f57-ba97-822dfe605056")
+	)
+	(wire
+		(pts
+			(xy 120.65 121.92) (xy 123.19 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7288bfb2-ed06-44ea-b813-e5700f50c593")
+	)
+	(wire
+		(pts
 			(xy 232.41 60.96) (xy 232.41 63.5)
 		)
 		(stroke
@@ -9275,7 +11376,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 180.34) (xy 50.8 180.34)
+			(xy 26.67 184.15) (xy 29.21 184.15)
 		)
 		(stroke
 			(width 0)
@@ -9295,7 +11396,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 118.11) (xy 138.43 120.65)
+			(xy -55.88 120.65) (xy -55.88 123.19)
 		)
 		(stroke
 			(width 0)
@@ -9345,7 +11446,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 104.14) (xy 59.69 102.87)
+			(xy -19.05 88.9) (xy -19.05 87.63)
 		)
 		(stroke
 			(width 0)
@@ -9392,6 +11493,26 @@
 			(type default)
 		)
 		(uuid "892db6cb-f6db-4920-aa9c-16398b5f8b7c")
+	)
+	(wire
+		(pts
+			(xy 99.06 120.65) (xy 99.06 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a7fc86c-71d1-4b60-8b19-c35a16c55a21")
+	)
+	(wire
+		(pts
+			(xy 120.65 128.27) (xy 128.27 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ae22675-39f1-4b82-9ccb-9dfd1469bbc5")
 	)
 	(wire
 		(pts
@@ -9485,6 +11606,16 @@
 	)
 	(wire
 		(pts
+			(xy 128.27 142.24) (xy 128.27 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "987ba383-383d-48f8-8077-8bde5f5e7e3d")
+	)
+	(wire
+		(pts
 			(xy 205.74 137.16) (xy 186.69 137.16)
 		)
 		(stroke
@@ -9505,6 +11636,26 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 128.27) (xy 120.65 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bb648ad-6b38-4573-b55c-7389cfbaebdc")
+	)
+	(wire
+		(pts
+			(xy 100.33 148.59) (xy 128.27 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d1ef9a7-239d-4d8f-bbfa-bf3162e4c76e")
+	)
+	(wire
+		(pts
 			(xy 231.14 25.4) (xy 232.41 25.4)
 		)
 		(stroke
@@ -9512,6 +11663,26 @@
 			(type default)
 		)
 		(uuid "9d445a5a-6f63-4395-b949-3f6d86f297ab")
+	)
+	(wire
+		(pts
+			(xy 123.19 121.92) (xy 123.19 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e291a88-0401-4ef9-9ab5-ee1587a210f5")
+	)
+	(wire
+		(pts
+			(xy 120.65 116.84) (xy 120.65 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ec0cab3-58b9-4b75-99a2-9cb9d4d4e27e")
 	)
 	(wire
 		(pts
@@ -9585,6 +11756,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 118.11) (xy 99.06 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a52fb469-adea-44f0-9b19-88723d889106")
+	)
+	(wire
+		(pts
 			(xy 254 144.78) (xy 273.05 144.78)
 		)
 		(stroke
@@ -9635,7 +11816,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 102.87) (xy 59.69 102.87)
+			(xy -29.21 87.63) (xy -19.05 87.63)
 		)
 		(stroke
 			(width 0)
@@ -9695,6 +11876,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 139.7) (xy 100.33 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0753e80-3d44-4d79-a0bd-833d66f9f35e")
+	)
+	(wire
+		(pts
 			(xy 217.17 48.26) (xy 220.98 48.26)
 		)
 		(stroke
@@ -9715,7 +11906,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 113.03) (xy 158.75 115.57)
+			(xy -35.56 115.57) (xy -35.56 118.11)
 		)
 		(stroke
 			(width 0)
@@ -9762,6 +11953,16 @@
 			(type default)
 		)
 		(uuid "b640f59a-3766-4b52-9a99-247250f5cacf")
+	)
+	(wire
+		(pts
+			(xy 120.65 123.19) (xy 128.27 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b682a22f-77d8-4ff5-9e25-ad11b839ee84")
 	)
 	(wire
 		(pts
@@ -9815,7 +12016,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 123.19) (xy 138.43 125.73)
+			(xy -55.88 125.73) (xy -55.88 128.27)
 		)
 		(stroke
 			(width 0)
@@ -9855,7 +12056,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 128.27) (xy 158.75 130.81)
+			(xy -35.56 130.81) (xy -35.56 133.35)
 		)
 		(stroke
 			(width 0)
@@ -9892,6 +12093,16 @@
 			(type default)
 		)
 		(uuid "c5ab60a1-c47f-45e9-b30c-0d1b76c7646c")
+	)
+	(wire
+		(pts
+			(xy 99.06 128.27) (xy 99.06 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5b070c4-49e3-4dd3-99f8-75bad45d6643")
 	)
 	(wire
 		(pts
@@ -9945,6 +12156,16 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 147.32) (xy 120.65 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc689381-19ec-456a-b97d-fe1c65f78dd1")
+	)
+	(wire
+		(pts
 			(xy 205.74 147.32) (xy 186.69 147.32)
 		)
 		(stroke
@@ -9985,6 +12206,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 132.08) (xy 120.65 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d13a03f3-0bd0-4f11-9ff6-4b02c6b81842")
+	)
+	(wire
+		(pts
 			(xy 38.1 60.96) (xy 38.1 63.5)
 		)
 		(stroke
@@ -10015,6 +12246,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 138.43) (xy 121.92 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5662c9b-f67d-4ac8-a86e-882be6674a06")
+	)
+	(wire
+		(pts
 			(xy 205.74 129.54) (xy 186.69 129.54)
 		)
 		(stroke
@@ -10022,6 +12263,16 @@
 			(type default)
 		)
 		(uuid "d66d1b0f-22af-4b71-b806-d895b3b07a48")
+	)
+	(wire
+		(pts
+			(xy 99.06 113.03) (xy 99.06 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7624fc8-5eba-42ec-b29d-b6bcf6c26fb5")
 	)
 	(wire
 		(pts
@@ -10035,7 +12286,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 118.11) (xy 158.75 120.65)
+			(xy -35.56 120.65) (xy -35.56 123.19)
 		)
 		(stroke
 			(width 0)
@@ -10052,6 +12303,16 @@
 			(type default)
 		)
 		(uuid "d9163621-c888-47f7-abb8-5857a18ea6d6")
+	)
+	(wire
+		(pts
+			(xy 123.19 133.35) (xy 128.27 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9c4d04b-88ee-4bc7-9bf2-18f0d2f842dd")
 	)
 	(wire
 		(pts
@@ -10075,6 +12336,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 129.54) (xy 120.65 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dac9c783-d7f9-4d6e-988e-a0319b643c4b")
+	)
+	(wire
+		(pts
 			(xy 99.06 27.94) (xy 101.6 27.94)
 		)
 		(stroke
@@ -10092,6 +12363,16 @@
 			(type default)
 		)
 		(uuid "dd586464-ccf5-45a5-a050-e1adf9e66422")
+	)
+	(wire
+		(pts
+			(xy 99.06 130.81) (xy 99.06 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de3c69be-0326-442a-80c6-57df8345b5c9")
 	)
 	(wire
 		(pts
@@ -10142,6 +12423,16 @@
 			(type default)
 		)
 		(uuid "e2fce05d-ba93-4d04-80e6-5cad44832247")
+	)
+	(wire
+		(pts
+			(xy 121.92 110.49) (xy 128.27 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e353d41b-837b-489c-821a-bef592eae456")
 	)
 	(wire
 		(pts
@@ -10305,7 +12596,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 128.27) (xy 138.43 130.81)
+			(xy -55.88 130.81) (xy -55.88 133.35)
 		)
 		(stroke
 			(width 0)
@@ -10315,7 +12606,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 102.87) (xy 49.53 102.87)
+			(xy -33.02 87.63) (xy -29.21 87.63)
 		)
 		(stroke
 			(width 0)
@@ -10373,16 +12664,6 @@
 		)
 		(uuid "003bbbc2-ce93-4577-b427-c0ab6453eb67")
 	)
-	(label "Limit3c"
-		(at 300.99 177.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "007c0338-8547-4018-b219-f2d2ef67bf29")
-	)
 	(label "CS3"
 		(at 300.99 127 0)
 		(effects
@@ -10393,13 +12674,23 @@
 		)
 		(uuid "00fc6f86-8629-4257-a1b3-3d831cb72c36")
 	)
-	(label "Limit1b"
-		(at 300.99 160.02 0)
+	(label "SDO"
+		(at 168.91 113.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
+		)
+		(uuid "01df3260-6a2f-4d06-940f-b971d8605421")
+	)
+	(label "Limit1b"
+		(at 110.49 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
 		)
 		(uuid "022bb704-c2f3-42eb-bc65-ad374f05f111")
 	)
@@ -10414,17 +12705,17 @@
 		(uuid "03a58982-64ad-4c4f-97c7-b57bc5c27cd0")
 	)
 	(label "Limit3b"
-		(at 300.99 175.26 0)
+		(at 110.49 129.54 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "046d66a7-8dff-4470-a94d-c45e91561224")
 	)
 	(label "Brake4"
-		(at 138.43 130.81 180)
+		(at -55.88 133.35 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10483,6 +12774,16 @@
 		)
 		(uuid "0f1d50b7-bb5c-47f2-a7f8-e4aee2fa8fb4")
 	)
+	(label "SCLK"
+		(at 168.91 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0f58aa8d-733e-4758-9ded-12d40e6a4af4")
+	)
 	(label "STEP1"
 		(at 68.58 60.96 0)
 		(effects
@@ -10514,7 +12815,7 @@
 		(uuid "13cf048a-8230-49a3-ab9a-0514071c3276")
 	)
 	(label "Brake_out1"
-		(at 158.75 115.57 0)
+		(at -35.56 118.11 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10522,16 +12823,6 @@
 			(justify left bottom)
 		)
 		(uuid "14f0fe2a-59e3-4fc8-ac81-9de1c3ddde57")
-	)
-	(label "Limit1c"
-		(at 300.99 162.56 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1518dba6-4cb6-437d-8f88-b5768fe00d4c")
 	)
 	(label "CS4"
 		(at 262.89 48.26 0)
@@ -10552,16 +12843,6 @@
 			(justify left bottom)
 		)
 		(uuid "199e3f7c-0512-4774-aa6c-43c947d2f5f4")
-	)
-	(label "3.3V"
-		(at 254 101.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1a2bf7d5-c321-41bc-924e-72aef7fd617c")
 	)
 	(label "Over_temp_alarm2"
 		(at 300.99 142.24 0)
@@ -10593,6 +12874,16 @@
 		)
 		(uuid "1e1a8a8d-8a4f-46f5-ba87-a3e86aad17d6")
 	)
+	(label "LED1"
+		(at 80.01 113.03 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1edf8551-0f98-49f2-9b45-8e5a2fbf11ac")
+	)
 	(label "CS1"
 		(at 300.99 106.68 0)
 		(effects
@@ -10623,7 +12914,17 @@
 		)
 		(uuid "21c64290-dee1-42d6-bd71-b573ef528d86")
 	)
-	(label "FAULT"
+	(label "LED3"
+		(at 80.01 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "225634a3-561e-4cbf-98ae-c8eb0ac1da89")
+	)
+	(label "mFAULT"
 		(at 262.89 27.94 0)
 		(effects
 			(font
@@ -10634,7 +12935,7 @@
 		(uuid "27b62064-082b-4366-a698-7d5da9041552")
 	)
 	(label "Brake_out4"
-		(at 158.75 130.81 0)
+		(at -35.56 133.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10663,7 +12964,27 @@
 		)
 		(uuid "38c16556-3cd0-4ca7-b2cd-6dae67e47938")
 	)
-	(label "FAULT"
+	(label "CS5"
+		(at 168.91 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "396b16df-a1ce-4654-9eaa-e90f9aeb6676")
+	)
+	(label "LED8"
+		(at 128.27 151.13 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "39bb40c6-aa3a-4027-9a21-8b4bb7d6ad5a")
+	)
+	(label "mFAULT"
 		(at 198.12 27.94 0)
 		(effects
 			(font
@@ -10672,6 +12993,16 @@
 			(justify left bottom)
 		)
 		(uuid "3da55596-9156-4626-b969-a88563d2e489")
+	)
+	(label "LED5"
+		(at 80.01 125.73 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3ddbf774-4bdb-4fff-a9ff-deb322464209")
 	)
 	(label "B+1"
 		(at 38.1 33.02 180)
@@ -10683,8 +13014,18 @@
 		)
 		(uuid "3e40cbce-e020-4dec-922c-82a37174b27a")
 	)
+	(label "LED6"
+		(at 128.27 135.89 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3ed6b8e1-d00c-4e0b-9c79-c4e96cb1966e")
+	)
 	(label "Over_temp_alarm1"
-		(at 144.78 185.42 180)
+		(at 120.65 185.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10713,6 +13054,16 @@
 		)
 		(uuid "4cba3622-0e16-40d4-847d-0ba087ef2964")
 	)
+	(label "LED7"
+		(at 80.01 130.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4e6d2b24-600c-4fe1-a760-47594d815e40")
+	)
 	(label "HOME3"
 		(at 198.12 30.48 0)
 		(effects
@@ -10723,7 +13074,7 @@
 		)
 		(uuid "53129f24-66a6-4cd9-a6a3-1d5f269481dd")
 	)
-	(label "FAULT"
+	(label "mFAULT"
 		(at 68.58 27.94 0)
 		(effects
 			(font
@@ -10743,6 +13094,26 @@
 		)
 		(uuid "587efe4a-84ad-41e1-a8aa-460e63028824")
 	)
+	(label "sRESET"
+		(at 300.99 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d380a33-88b8-4442-92b2-1f4ac1badfe0")
+	)
+	(label "LED7"
+		(at 128.27 140.97 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5f18329c-4a2c-462a-9505-dc3ad0205836")
+	)
 	(label "Brake1"
 		(at 300.99 147.32 0)
 		(effects
@@ -10752,6 +13123,16 @@
 			(justify left bottom)
 		)
 		(uuid "6189a7d1-22c7-4198-94b3-7168d9fbaea6")
+	)
+	(label "LED2"
+		(at 128.27 113.03 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "61e9bd9d-985a-4f6d-9c4c-da301d45b34c")
 	)
 	(label "A-2"
 		(at 102.87 58.42 180)
@@ -10772,6 +13153,16 @@
 			(justify left bottom)
 		)
 		(uuid "67dc95e5-7b80-48fb-8b72-40d799735b3d")
+	)
+	(label "CS5"
+		(at 300.99 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "69f86f62-2d60-48bc-ae44-8e6973a72af7")
 	)
 	(label "A-1"
 		(at 38.1 58.42 180)
@@ -10794,14 +13185,24 @@
 		(uuid "6ace729d-979d-43c7-864e-b8696a23f0ed")
 	)
 	(label "Limit2b"
-		(at 300.99 167.64 0)
+		(at 110.49 124.46 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "6addc803-6809-428b-93a9-39eb52dad99b")
+	)
+	(label "LED4"
+		(at 128.27 125.73 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6f041b35-e2ca-4938-b01f-8118968b60f1")
 	)
 	(label "STEP4"
 		(at 262.89 60.96 0)
@@ -10834,7 +13235,7 @@
 		(uuid "778e209c-4e52-49f0-800f-2f2f616abdaa")
 	)
 	(label "Brake2"
-		(at 138.43 120.65 180)
+		(at -55.88 123.19 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10863,8 +13264,18 @@
 		)
 		(uuid "7f7384b6-a596-4983-b0aa-8b7f33f5267a")
 	)
+	(label "SDI"
+		(at 168.91 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "840fa6ba-a5b6-4e27-a531-5db1cde80860")
+	)
 	(label "5V_fan_PWM"
-		(at 48.26 180.34 180)
+		(at 26.67 184.15 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10874,12 +13285,12 @@
 		(uuid "851ed28c-4043-48b6-810e-34a5f1bd2be9")
 	)
 	(label "Limit4a"
-		(at 300.99 180.34 0)
+		(at 110.49 132.08 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "8605fc21-a2c7-4dd5-85a7-29a6eb861f26")
 	)
@@ -10904,12 +13315,12 @@
 		(uuid "8895a500-dcea-46d3-8dc6-50a65f9cac6f")
 	)
 	(label "Limit4b"
-		(at 300.99 182.88 0)
+		(at 110.49 134.62 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "89097d47-de4a-4ebd-ba8b-30c8345afe18")
 	)
@@ -10923,16 +13334,6 @@
 		)
 		(uuid "8aab374e-449c-48ed-a16e-9c61fec78591")
 	)
-	(label "3.3V"
-		(at 205.74 132.08 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8d10291e-6261-455f-abd1-04589d4058d3")
-	)
 	(label "A+3"
 		(at 167.64 60.96 180)
 		(effects
@@ -10943,17 +13344,7 @@
 		)
 		(uuid "8d5612f9-8674-4223-a834-b9a2089b2b4b")
 	)
-	(label "Limit2c"
-		(at 300.99 170.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8f2dce47-e73e-4029-8a0a-2d3f4652d4ca")
-	)
-	(label "FAULT"
+	(label "mFAULT"
 		(at 300.99 96.52 0)
 		(effects
 			(font
@@ -10974,12 +13365,12 @@
 		(uuid "952cc23d-5dd4-4186-b071-bb97affd9f3f")
 	)
 	(label "Limit3a"
-		(at 300.99 172.72 0)
+		(at 110.49 127 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "96b5eb70-fb00-42d3-a6d2-984864eff8f4")
 	)
@@ -10993,6 +13384,16 @@
 		)
 		(uuid "975ed18f-fbef-4bff-8cd8-078088aa89a8")
 	)
+	(label "Switch_int"
+		(at 300.99 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9b5317c2-19f8-403b-aa04-89b1bb4557ea")
+	)
 	(label "HOME2"
 		(at 133.35 30.48 0)
 		(effects
@@ -11002,6 +13403,16 @@
 			(justify left bottom)
 		)
 		(uuid "a1a75cce-c9ea-47c2-98cf-8bad6fe75c28")
+	)
+	(label "LED2"
+		(at 80.01 115.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a1bc542b-0fa6-45cb-9964-ac9cfb0f5fea")
 	)
 	(label "SDO"
 		(at 68.58 53.34 0)
@@ -11032,6 +13443,26 @@
 			(justify left bottom)
 		)
 		(uuid "a6265241-6446-4b7c-8b28-938b644e6dbd")
+	)
+	(label "sFAULT"
+		(at 300.99 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a76ba4eb-ea89-4f9b-b6f3-6729b8b71585")
+	)
+	(label "Switch_int"
+		(at 168.91 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aa1dfedc-8b4c-4125-97ce-f8e8afa1501d")
 	)
 	(label "HOME4"
 		(at 300.99 129.54 0)
@@ -11064,14 +13495,34 @@
 		(uuid "b07552a8-b48a-4e49-a239-3b02f4bf1051")
 	)
 	(label "Limit1a"
-		(at 300.99 157.48 0)
+		(at 110.49 116.84 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "b43dba0d-9b4b-425c-b79e-12ec0696e9e8")
+	)
+	(label "LED5"
+		(at 128.27 130.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b43fd213-67f5-47cc-a4a2-d016b0e54f4d")
+	)
+	(label "LED8"
+		(at 80.01 133.35 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b84b002a-216d-4df5-9b8a-dd5351af53a0")
 	)
 	(label "CS2"
 		(at 133.35 48.26 0)
@@ -11084,7 +13535,7 @@
 		(uuid "bc8483a6-77f9-477e-8506-f3d458de85ac")
 	)
 	(label "Brake_out3"
-		(at 158.75 125.73 0)
+		(at -35.56 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11124,17 +13575,17 @@
 		(uuid "c7959a7f-8ed3-4b0d-97b2-e7ba0fbd7fa4")
 	)
 	(label "Limit2a"
-		(at 300.99 165.1 0)
+		(at 110.49 121.92 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "c810cc73-90b6-4fe8-9152-2b83ae8b5c1e")
 	)
 	(label "Brake1"
-		(at 138.43 115.57 180)
+		(at -55.88 118.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11142,6 +13593,16 @@
 			(justify right bottom)
 		)
 		(uuid "c95c868e-1635-4f66-b8bf-5f75fbca6308")
+	)
+	(label "sRESET"
+		(at 168.91 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ca09a93c-426a-4a8e-bfc1-badcf9918920")
 	)
 	(label "DIR1"
 		(at 68.58 63.5 0)
@@ -11172,16 +13633,6 @@
 			(justify left bottom)
 		)
 		(uuid "cd162796-4d5a-4973-a97d-f980806c9eed")
-	)
-	(label "Limit4c"
-		(at 300.99 185.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d1aad692-7a6e-4859-9c0c-5b76550ab254")
 	)
 	(label "B+3"
 		(at 167.64 33.02 180)
@@ -11214,7 +13665,7 @@
 		(uuid "d5f1ee19-e024-48c8-81b8-7b8f1d73c06c")
 	)
 	(label "Brake_out2"
-		(at 158.75 120.65 0)
+		(at -35.56 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11222,6 +13673,26 @@
 			(justify left bottom)
 		)
 		(uuid "d807c69e-73d0-40ad-a420-520990632c95")
+	)
+	(label "LED4"
+		(at 80.01 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "de803d8a-dbd6-44f0-9a36-6261daa4c740")
+	)
+	(label "LED1"
+		(at 128.27 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e0f6adb2-3f4e-4aa9-8ab7-a47340a16fe7")
 	)
 	(label "SCLK"
 		(at 254 129.54 0)
@@ -11232,6 +13703,16 @@
 			(justify left bottom)
 		)
 		(uuid "e2132865-3efa-45a3-88d3-9f473dcf5122")
+	)
+	(label "LED6"
+		(at 80.01 128.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e419c688-77b4-4ed0-b08e-06a2cdeed06f")
 	)
 	(label "HOME2"
 		(at 300.99 109.22 0)
@@ -11263,7 +13744,7 @@
 		)
 		(uuid "e9b411a9-3165-4ecd-9913-ad5012b4336e")
 	)
-	(label "FAULT"
+	(label "mFAULT"
 		(at 133.35 27.94 0)
 		(effects
 			(font
@@ -11284,7 +13765,7 @@
 		(uuid "eaf8ea3f-b18e-458b-b7bc-e41f669228fa")
 	)
 	(label "12V"
-		(at 58.42 170.18 0)
+		(at 36.83 173.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11353,8 +13834,18 @@
 		)
 		(uuid "f6576d2a-958e-4c7e-a27b-80d89394e8f3")
 	)
+	(label "sFAULT"
+		(at 168.91 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f685c73e-0345-4d81-a921-f592e2c2154e")
+	)
 	(label "Brake3"
-		(at 138.43 125.73 180)
+		(at -55.88 128.27 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11363,8 +13854,18 @@
 		)
 		(uuid "f6f25f1c-a0f7-403e-9054-9f94df4d8a4a")
 	)
+	(label "LED3"
+		(at 128.27 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f9dea89f-c317-4dcd-8996-44005f5dcac7")
+	)
 	(label "Over_temp_alarm2"
-		(at 144.78 187.96 180)
+		(at 120.65 187.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11750,7 +14251,7 @@
 	)
 	(symbol
 		(lib_id "Graphic:Logo_Open_Hardware_Small")
-		(at 215.9 173.99 0)
+		(at 215.9 176.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11760,7 +14261,7 @@
 		(dnp no)
 		(uuid "06df3884-8920-45c7-b27c-6e8157b4b5e1")
 		(property "Reference" "LOGO1"
-			(at 215.9 167.005 0)
+			(at 215.9 169.545 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11771,7 +14272,7 @@
 			)
 		)
 		(property "Value" "CC license"
-			(at 210.82 166.37 0)
+			(at 210.82 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11782,7 +14283,7 @@
 			)
 		)
 		(property "Footprint" "Custom:Creative_commons_license"
-			(at 215.9 173.99 0)
+			(at 215.9 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11793,7 +14294,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 173.99 0)
+			(at 215.9 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11804,7 +14305,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 215.9 173.99 0)
+			(at 215.9 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11815,7 +14316,7 @@
 			)
 		)
 		(property "Part #" ""
-			(at 215.9 173.99 0)
+			(at 215.9 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11829,6 +14330,83 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "LOGO1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 168.91 100.33 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07d4e372-1117-462a-8854-53118271993a")
+		(property "Reference" "#PWR089"
+			(at 168.91 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 168.91 96.774 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 168.91 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fe3f0d0c-27ec-4417-a5fe-e6d218e1efc9")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -12019,7 +14597,7 @@
 	)
 	(symbol
 		(lib_id "Graphic:Logo_Open_Hardware_Small")
-		(at 241.3 173.99 0)
+		(at 241.3 176.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12029,7 +14607,7 @@
 		(dnp no)
 		(uuid "0cbf1b13-5ca8-45b1-932d-38b622b34d0d")
 		(property "Reference" "LOGO3"
-			(at 241.3 167.005 0)
+			(at 241.3 169.545 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12040,7 +14618,7 @@
 			)
 		)
 		(property "Value" "OSHW Logo"
-			(at 236.22 166.37 0)
+			(at 236.22 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12051,7 +14629,7 @@
 			)
 		)
 		(property "Footprint" "Symbol:OSHW-Logo2_7.3x6mm_SilkScreen"
-			(at 241.3 173.99 0)
+			(at 241.3 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12062,7 +14640,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 241.3 173.99 0)
+			(at 241.3 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12073,7 +14651,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 241.3 173.99 0)
+			(at 241.3 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12505,6 +15083,85 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 168.91 148.59 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "192617d9-80fa-4865-87c0-519598100204")
+		(property "Reference" "#PWR078"
+			(at 175.26 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 172.72 148.5899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 168.91 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f340c58f-9e99-4a3d-a71b-32b2101cdd6a")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -12953,6 +15610,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 128.27 120.65 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1cefe2ff-5f28-4e1b-9a56-f9cd09a20b52")
+		(property "Reference" "#PWR094"
+			(at 121.92 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 124.714 122.682 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 128.27 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b6f67da-d852-4b37-8640-5cb6dfbb8d68")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR094")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+48V")
 		(at 92.71 71.12 90)
 		(unit 1)
@@ -13033,7 +15768,7 @@
 	)
 	(symbol
 		(lib_id "power:AC")
-		(at 17.78 110.49 90)
+		(at -60.96 95.25 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13043,7 +15778,7 @@
 		(dnp no)
 		(uuid "1ed64ec5-1b6f-4e3a-a2a3-df29df82dfc2")
 		(property "Reference" "#PWR01"
-			(at 20.32 110.49 0)
+			(at -58.42 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13054,7 +15789,7 @@
 			)
 		)
 		(property "Value" "AC"
-			(at 16.002 106.934 90)
+			(at -62.738 91.694 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13065,7 +15800,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 17.78 110.49 0)
+			(at -60.96 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13076,7 +15811,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 17.78 110.49 0)
+			(at -60.96 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13087,7 +15822,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"AC\""
-			(at 17.78 110.49 0)
+			(at -60.96 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13098,7 +15833,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 17.78 110.49 0)
+			(at -60.96 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13109,7 +15844,7 @@
 			)
 		)
 		(property "Part #" ""
-			(at 17.78 110.49 0)
+			(at -60.96 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13133,7 +15868,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 66.04 189.23 180)
+		(at 44.45 193.04 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13143,7 +15878,7 @@
 		(dnp no)
 		(uuid "1f3c8491-2a47-4b92-9ee1-17f0766d8018")
 		(property "Reference" "H5"
-			(at 63.5 191.77 0)
+			(at 41.91 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13154,7 +15889,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 63.5 188.1632 0)
+			(at 41.91 191.9732 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13166,7 +15901,7 @@
 			)
 		)
 		(property "Footprint" "Custom Footprints:Ref_only"
-			(at 66.04 189.23 0)
+			(at 44.45 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13177,7 +15912,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.keyelco.com/product-pdf.cfm?p=4559"
-			(at 66.04 189.23 0)
+			(at 44.45 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13188,7 +15923,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 66.04 189.23 0)
+			(at 44.45 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13199,7 +15934,7 @@
 			)
 		)
 		(property "Manufacturer" "Keystone Electronics"
-			(at 66.04 189.23 0)
+			(at 44.45 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13210,7 +15945,7 @@
 			)
 		)
 		(property "Part #" "24354"
-			(at 66.04 189.23 0)
+			(at 44.45 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13221,7 +15956,7 @@
 			)
 		)
 		(property "Part" ""
-			(at 66.04 189.23 0)
+			(at 44.45 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13713,7 +16448,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPST")
-		(at 40.64 102.87 0)
+		(at -38.1 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13724,7 +16459,7 @@
 		(fields_autoplaced yes)
 		(uuid "2561e88f-2c8d-4ac7-a36b-08b82228341d")
 		(property "Reference" "SW1"
-			(at 40.64 96.52 0)
+			(at -38.1 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13734,7 +16469,7 @@
 			)
 		)
 		(property "Value" "E-stop"
-			(at 40.64 99.06 0)
+			(at -38.1 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13744,7 +16479,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 40.64 102.87 0)
+			(at -38.1 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13755,7 +16490,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 102.87 0)
+			(at -38.1 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13767,7 +16502,7 @@
 			)
 		)
 		(property "Description" "Emergency Stop"
-			(at 40.64 102.87 0)
+			(at -38.1 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13778,7 +16513,7 @@
 			)
 		)
 		(property "Part #" "B00NTT91Y0"
-			(at 40.64 102.87 0)
+			(at -38.1 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13789,7 +16524,7 @@
 			)
 		)
 		(property "Manufacturer" "Amazon"
-			(at 40.64 102.87 0)
+			(at -38.1 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13809,6 +16544,84 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 168.91 106.68 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "275516d4-ed52-46d2-ac7f-d3fb91d392dd")
+		(property "Reference" "#PWR087"
+			(at 165.1 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 171.704 106.68 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 168.91 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "28cd9af2-7a81-4f68-a766-4051c8498714")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -13973,6 +16786,109 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
+		(at 110.49 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2a716ad1-ead1-4ab5-8759-4710cc8726cc")
+		(property "Reference" "C35"
+			(at 112.522 143.764 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 112.268 145.796 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 110.49 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.passivecomponent.com/wp-content/uploads/datasheet/WTC_MLCC_General_Purpose.pdf"
+			(at 110.49 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0.1 µF ±10% 100V Ceramic Capacitor X7R 0603 (1608 Metric)"
+			(at 110.49 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Technology Corporation"
+			(at 110.49 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part #" "0603B104K101CT"
+			(at 110.49 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b31057e8-ea79-4074-a3af-44990301c157")
+		)
+		(pin "2"
+			(uuid "4edfc523-7131-4372-996b-7d050bdb7919")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "C35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
 		(at 229.87 45.72 0)
 		(mirror y)
 		(unit 1)
@@ -14077,7 +16993,7 @@
 	)
 	(symbol
 		(lib_id "Four Channel MHz LED Driver-rescue:GND-power")
-		(at 69.85 186.69 180)
+		(at 48.26 190.5 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14087,7 +17003,7 @@
 		(dnp no)
 		(uuid "2f356cc3-292b-4689-be5e-f30a6001be46")
 		(property "Reference" "#PWR082"
-			(at 69.85 180.34 0)
+			(at 48.26 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14098,7 +17014,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 67.31 182.88 0)
+			(at 45.72 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14109,7 +17025,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 186.69 0)
+			(at 48.26 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14120,7 +17036,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 186.69 0)
+			(at 48.26 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14131,7 +17047,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 69.85 186.69 0)
+			(at 48.26 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14154,8 +17070,218 @@
 		)
 	)
 	(symbol
+		(lib_id "Custom:ISO1228DFBR")
+		(at 148.59 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "31760012-dcc0-452c-ac02-968fedb051fe")
+		(property "Reference" "U6"
+			(at 148.59 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ISO1228DFBR"
+			(at 148.59 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom:TI_DFB0038A_SSOP-38_3.9x9.9mm_P0.5mm"
+			(at 148.59 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/pdf/SLLSFN5"
+			(at 148.59 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Digital Input Module Digital Isolator 3000Vrms 8 Channel 1.5Mbps 50kV/µs CMTI 38-FSOP (0.154\", 3.90mm Width)"
+			(at 148.59 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 148.59 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part #" "ISO1228DFBR"
+			(at 148.59 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c3283c7-8cc3-49e8-8e98-5b52324bcc49")
+		)
+		(pin "11"
+			(uuid "04cc2a47-854d-4159-8ccb-e3dc82963525")
+		)
+		(pin "18"
+			(uuid "4e89b050-f133-4ef0-ab81-50a51aafae72")
+		)
+		(pin "17"
+			(uuid "a2e5499f-8db7-4b34-9161-fa009d91c3ec")
+		)
+		(pin "14"
+			(uuid "203b009a-7e13-4a9a-913e-ffb5e5233100")
+		)
+		(pin "5"
+			(uuid "8fee1838-8ade-4dc3-891c-c1cfcfcc4863")
+		)
+		(pin "16"
+			(uuid "e2bc24cf-c9d2-496a-9fcd-58d2617f45ff")
+		)
+		(pin "2"
+			(uuid "7273a8d0-dd91-4735-bc73-986bc4dfcc95")
+		)
+		(pin "4"
+			(uuid "e13dc75f-8971-42db-aae5-c4db8e4dd507")
+		)
+		(pin "3"
+			(uuid "1ea14b30-92c2-4a9d-8b49-78a15ef58323")
+		)
+		(pin "8"
+			(uuid "6d29bfcf-5b90-4359-864e-f7fa7aa4aaac")
+		)
+		(pin "6"
+			(uuid "44b791f8-58d2-4348-bbc9-9ec6a5a8ac8e")
+		)
+		(pin "7"
+			(uuid "9d20dbf3-5f68-446a-9b90-a2ef9c857038")
+		)
+		(pin "9"
+			(uuid "075cdca0-9d9e-4445-9be9-947cc4d599f5")
+		)
+		(pin "10"
+			(uuid "e122434a-8060-4a66-a564-790395824063")
+		)
+		(pin "12"
+			(uuid "8bcad198-930c-4d2d-8f65-2887ecb75843")
+		)
+		(pin "13"
+			(uuid "8195d7db-2d0e-4766-9c0f-3e05748c3061")
+		)
+		(pin "15"
+			(uuid "20464397-585f-43dd-9d09-1a7746dd34cf")
+		)
+		(pin "27"
+			(uuid "d4972fce-574d-4ff7-85d9-5556a71d859f")
+		)
+		(pin "24"
+			(uuid "1315bb09-5429-4860-a441-4e9dd15ea1b4")
+		)
+		(pin "20"
+			(uuid "f809b821-3c97-4622-87fb-639a5889a985")
+		)
+		(pin "23"
+			(uuid "e1251665-639c-4f20-9839-f16ac1f3daf7")
+		)
+		(pin "26"
+			(uuid "82eab4ff-4c9d-4c80-be8e-5210c0ecac1f")
+		)
+		(pin "29"
+			(uuid "3327be4d-5928-4a95-9867-89aa66c0238b")
+		)
+		(pin "31"
+			(uuid "f08db878-1bf2-45df-a40f-3c2a83d44f1f")
+		)
+		(pin "33"
+			(uuid "ad2db954-b876-4cb2-aa3f-12862e3f558d")
+		)
+		(pin "30"
+			(uuid "25dc142b-b32c-4c70-8f2e-f890d741b48a")
+		)
+		(pin "34"
+			(uuid "83401007-1fdb-4769-886c-13d07ee237a5")
+		)
+		(pin "35"
+			(uuid "9c57e45f-c464-483c-9a22-927aa20d5fec")
+		)
+		(pin "36"
+			(uuid "8348807c-869d-4a04-863f-e242ac53975b")
+		)
+		(pin "22"
+			(uuid "e20abe19-a218-450c-9bf2-708ec5207980")
+		)
+		(pin "19"
+			(uuid "ffa49c6c-a792-454e-94a0-5e59c6e4be77")
+		)
+		(pin "25"
+			(uuid "b7088a2a-ebe7-4f45-9167-12f80b539233")
+		)
+		(pin "21"
+			(uuid "106fc8df-3ad8-40f2-aa55-c057627da1d2")
+		)
+		(pin "37"
+			(uuid "cf7c2249-8470-4a08-9d1c-4d23828c41d5")
+		)
+		(pin "28"
+			(uuid "0feddac3-7cf4-4821-b6ab-e69d58d02347")
+		)
+		(pin "38"
+			(uuid "da950702-5930-49c1-a140-860da22371ee")
+		)
+		(pin "32"
+			(uuid "ec4cf8a9-e31a-4462-ae6e-4abeb8482147")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Four Channel MHz LED Driver-rescue:GND-power")
-		(at 50.8 186.69 180)
+		(at 29.21 190.5 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14165,7 +17291,7 @@
 		(dnp no)
 		(uuid "37264038-e392-4753-b754-306a37dab274")
 		(property "Reference" "#PWR074"
-			(at 50.8 180.34 0)
+			(at 29.21 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14176,7 +17302,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 48.26 182.88 0)
+			(at 26.67 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14187,7 +17313,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 50.8 186.69 0)
+			(at 29.21 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14198,7 +17324,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 186.69 0)
+			(at 29.21 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14209,7 +17335,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 50.8 186.69 0)
+			(at 29.21 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15222,7 +18348,7 @@
 	)
 	(symbol
 		(lib_id "Custom_parts:CPT-2016-75-SMT-TR")
-		(at 147.32 187.96 0)
+		(at 123.19 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15232,7 +18358,7 @@
 		(dnp no)
 		(uuid "44d6f7f0-5904-4eca-868a-1478aab06f59")
 		(property "Reference" "BZ1"
-			(at 147.32 182.88 0)
+			(at 123.19 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15243,7 +18369,7 @@
 			)
 		)
 		(property "Value" "CPT-2016-75-SMT-TR"
-			(at 129.54 190.5 0)
+			(at 105.41 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15254,7 +18380,7 @@
 			)
 		)
 		(property "Footprint" "Custom:SMT-0940-T-3V-R_9x9_alarm"
-			(at 152.4 182.88 0)
+			(at 128.27 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15266,7 +18392,7 @@
 			)
 		)
 		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Projects%20Unlimited%20PDFs/SMT_09_Series_DS.pdf"
-			(at 152.4 180.34 0)
+			(at 128.27 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15278,7 +18404,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 147.32 187.96 0)
+			(at 123.19 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15289,7 +18415,7 @@
 			)
 		)
 		(property "Manufacturer" "PUI Audio, Inc."
-			(at 147.32 187.96 0)
+			(at 123.19 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15300,7 +18426,7 @@
 			)
 		)
 		(property "Part #" "SMT-0940-T-3V-R"
-			(at 147.32 187.96 0)
+			(at 123.19 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15478,6 +18604,84 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 205.74 132.08 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4959750a-5693-49be-93a2-83bc1d67ad3f")
+		(property "Reference" "#PWR084"
+			(at 209.55 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 202.946 132.08 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 205.74 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06bc960c-aec9-407c-beab-9c954e3625a5")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -15895,7 +19099,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x01")
-		(at 30.48 102.87 180)
+		(at -48.26 87.63 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15905,7 +19109,7 @@
 		(dnp no)
 		(uuid "4fad7385-9e06-49d0-9c37-f0f59e23a849")
 		(property "Reference" "J1"
-			(at 30.734 100.584 0)
+			(at -48.006 85.344 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15915,7 +19119,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x01"
-			(at 30.48 99.06 0)
+			(at -48.26 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15926,7 +19130,7 @@
 			)
 		)
 		(property "Footprint" "Custom:KEYSTONE_4928"
-			(at 30.48 102.87 0)
+			(at -48.26 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15937,7 +19141,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.keyelco.com/userAssets/file/K75p66.pdf"
-			(at 30.48 102.87 0)
+			(at -48.26 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15948,7 +19152,7 @@
 			)
 		)
 		(property "Description" "0.240\" (6.10mm) Quick Connect Male Solder Connector Non-Insulated"
-			(at 30.48 102.87 0)
+			(at -48.26 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15959,7 +19163,7 @@
 			)
 		)
 		(property "Manufacturer" "Keystone Electronics"
-			(at 30.48 102.87 0)
+			(at -48.26 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15970,7 +19174,7 @@
 			)
 		)
 		(property "Part #" "4928"
-			(at 30.48 102.87 0)
+			(at -48.26 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16300,7 +19504,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 59.69 110.49 0)
+		(at -19.05 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16311,7 +19515,7 @@
 		(fields_autoplaced yes)
 		(uuid "551c7baf-e80e-4e8a-ab70-e92e10852027")
 		(property "Reference" "#PWR057"
-			(at 59.69 116.84 0)
+			(at -19.05 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16322,7 +19526,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 59.69 115.57 0)
+			(at -19.05 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16332,7 +19536,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 110.49 0)
+			(at -19.05 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16343,7 +19547,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 110.49 0)
+			(at -19.05 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16354,7 +19558,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 59.69 110.49 0)
+			(at -19.05 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16578,6 +19782,150 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Pack08")
+		(at 115.57 124.46 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "590fa376-5218-4614-85ed-1b949a2f4bf5")
+		(property "Reference" "RN1"
+			(at 115.57 110.49 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R_Pack08"
+			(at 115.57 113.03 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_8x0602"
+			(at 115.57 112.395 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/AOC0000/AOC0000C14.pdf"
+			(at 115.57 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "2.7k Ohm ±5% 62.5mW Power Per Element Isolated 8 Resistor Network/Array ±200ppm/°C 1506, Convex, Long Side Terminals"
+			(at 115.57 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic Industry"
+			(at 115.57 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part #" "EXB-2HV272JV"
+			(at 115.57 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "10"
+			(uuid "ad6f5f3e-530d-4f08-9690-cdbd4bcd52c4")
+		)
+		(pin "12"
+			(uuid "59bae7d2-3909-4d62-b66c-cede4c46374c")
+		)
+		(pin "11"
+			(uuid "68cbe19d-fc9c-49b0-a2e8-d2b6604843e1")
+		)
+		(pin "14"
+			(uuid "85a93204-29ff-4da2-bdff-6e122b729092")
+		)
+		(pin "16"
+			(uuid "278d02d2-1052-4aaa-8de5-b7e03223fdbe")
+		)
+		(pin "15"
+			(uuid "7b355d25-1cf7-4558-84ad-069d0b549b6c")
+		)
+		(pin "13"
+			(uuid "2a07fa7c-5432-4055-a640-eb56cc7d760d")
+		)
+		(pin "9"
+			(uuid "d5558b2d-4773-435b-aecb-ed8c54a3b67b")
+		)
+		(pin "1"
+			(uuid "48a2fc0c-8352-4547-a389-bca18d0e5106")
+		)
+		(pin "3"
+			(uuid "3b5aa41c-00af-4149-b5e6-164df365629d")
+		)
+		(pin "4"
+			(uuid "c438837f-35dd-491f-b9a6-13d6b09df03c")
+		)
+		(pin "2"
+			(uuid "76bb4c81-fd56-4c9e-92c8-2bf3efbfa4ee")
+		)
+		(pin "5"
+			(uuid "80cd1909-6c8d-4cf8-a666-bf185ccab42d")
+		)
+		(pin "6"
+			(uuid "b4dda0ae-8d47-4a0b-864d-57809d0a28e3")
+		)
+		(pin "7"
+			(uuid "5c6686db-d5d7-4bdf-8ff7-90e40ad65004")
+		)
+		(pin "8"
+			(uuid "bc98efc9-9660-4b1e-a4ab-990415bc1c41")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "RN1")
 					(unit 1)
 				)
 			)
@@ -16820,8 +20168,87 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 168.91 128.27 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5eb38ba1-69a2-4a80-bee5-10a59095305e")
+		(property "Reference" "#PWR088"
+			(at 175.26 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 172.72 128.2699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 168.91 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e7597580-3301-4098-9eb3-465098af2b49")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR088")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Screw_Terminal_01x01")
-		(at 30.48 110.49 0)
+		(at -48.26 95.25 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -16832,7 +20259,7 @@
 		(dnp no)
 		(uuid "60560c48-a842-4795-ab77-3b877d42c5d3")
 		(property "Reference" "J2"
-			(at 30.734 112.776 0)
+			(at -48.006 97.536 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16842,7 +20269,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x01"
-			(at 30.48 114.3 0)
+			(at -48.26 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16853,7 +20280,7 @@
 			)
 		)
 		(property "Footprint" "Custom:KEYSTONE_4928"
-			(at 30.48 110.49 0)
+			(at -48.26 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16864,7 +20291,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.keyelco.com/userAssets/file/K75p66.pdf"
-			(at 30.48 110.49 0)
+			(at -48.26 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16875,7 +20302,7 @@
 			)
 		)
 		(property "Description" "0.240\" (6.10mm) Quick Connect Male Solder Connector Non-Insulated"
-			(at 30.48 110.49 0)
+			(at -48.26 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16886,7 +20313,7 @@
 			)
 		)
 		(property "Manufacturer" "Keystone Electronics"
-			(at 30.48 110.49 0)
+			(at -48.26 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16897,7 +20324,7 @@
 			)
 		)
 		(property "Part #" "4928"
-			(at 30.48 110.49 0)
+			(at -48.26 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17024,6 +20451,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 168.91 138.43 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6c78ea79-84cf-4b5f-8ebc-ba573800d513")
+		(property "Reference" "#PWR079"
+			(at 175.26 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 172.72 138.4299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 168.91 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5e7d3958-4073-43e0-9d2d-b0e7f9de41d2")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR079")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5VD")
 		(at 68.58 33.02 270)
 		(unit 1)
@@ -17103,7 +20609,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_TVS")
-		(at 49.53 106.68 90)
+		(at -29.21 91.44 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17114,7 +20620,7 @@
 		(fields_autoplaced yes)
 		(uuid "6f196ec4-f972-4640-9c6e-d60ca570b4e3")
 		(property "Reference" "D1"
-			(at 52.07 105.4099 90)
+			(at -26.67 90.1699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17125,7 +20631,7 @@
 			)
 		)
 		(property "Value" "D_TVS"
-			(at 52.07 107.9499 90)
+			(at -26.67 92.7099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17136,7 +20642,7 @@
 			)
 		)
 		(property "Footprint" "Custom:Vishay_XFD11K_DO-218AC"
-			(at 49.53 106.68 0)
+			(at -29.21 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17147,7 +20653,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/98838/xfd11k33ca_thru_xfd11k85ca.pdf"
-			(at 49.53 106.68 0)
+			(at -29.21 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17158,7 +20664,7 @@
 			)
 		)
 		(property "Description" "62.7V Clamp 133.8A Ipp Tvs Diode Surface Mount DO-218AC"
-			(at 49.53 106.68 0)
+			(at -29.21 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17169,7 +20675,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay General Semiconductor - Diodes Division"
-			(at 49.53 106.68 0)
+			(at -29.21 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17180,7 +20686,7 @@
 			)
 		)
 		(property "Part #" "XFD11K51CA-M3/I"
-			(at 49.53 106.68 0)
+			(at -29.21 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17207,7 +20713,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Heatsink")
-		(at 100.33 191.77 0)
+		(at 76.2 191.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17217,7 +20723,7 @@
 		(dnp no)
 		(uuid "7311b69d-b7ae-4695-aa11-7058f147ec39")
 		(property "Reference" "HS2"
-			(at 97.79 184.15 0)
+			(at 73.66 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17228,7 +20734,7 @@
 			)
 		)
 		(property "Value" "HS-PCB"
-			(at 96.52 186.69 0)
+			(at 72.39 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17239,7 +20745,7 @@
 			)
 		)
 		(property "Footprint" "Custom Footprints:Heatsink_910-40-2-23-2-B-0"
-			(at 100.6348 191.77 0)
+			(at 76.5048 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17250,7 +20756,7 @@
 			)
 		)
 		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Wakefield%20Thermal%20PDFs/910_Series_Pin.pdf"
-			(at 100.6348 191.77 0)
+			(at 76.5048 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17261,7 +20767,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 100.33 191.77 0)
+			(at 76.2 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17272,7 +20778,7 @@
 			)
 		)
 		(property "Manufacturer" "Wakefield-Vette"
-			(at 100.33 191.77 0)
+			(at 76.2 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17283,7 +20789,7 @@
 			)
 		)
 		(property "Part #" "910-40-2-23-2-B-0"
-			(at 100.33 191.77 0)
+			(at 76.2 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18217,7 +21723,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_Array:TBD62783A")
-		(at 148.59 120.65 0)
+		(at -45.72 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18228,7 +21734,7 @@
 		(fields_autoplaced yes)
 		(uuid "7e8abef9-c716-4a0f-bc87-f8bdc077a54c")
 		(property "Reference" "U5"
-			(at 150.7333 106.3455 0)
+			(at -43.5767 108.8855 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18239,7 +21745,7 @@
 			)
 		)
 		(property "Value" "TBD62783A"
-			(at 150.7333 108.7698 0)
+			(at -43.5767 111.3098 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18250,7 +21756,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm"
-			(at 148.59 134.62 0)
+			(at -45.72 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18261,7 +21767,7 @@
 			)
 		)
 		(property "Datasheet" "https://toshiba.semicon-storage.com/info/TBD62783AFG_datasheet_en_20160511.pdf?did=30523&prodName=TBD62783AFG"
-			(at 140.97 110.49 0)
+			(at -53.34 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18272,7 +21778,7 @@
 			)
 		)
 		(property "Description" "8-Channel Source Type Transistor Array, TTL and CMOS compatible, 500mA, 50V, DIP-18/SOP-18/SSOP-18/SOIC-18W"
-			(at 148.59 120.65 0)
+			(at -45.72 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18283,7 +21789,7 @@
 			)
 		)
 		(property "Manufacturer" "Toshiba Semiconductor and Storage"
-			(at 148.59 120.65 0)
+			(at -45.72 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18294,7 +21800,7 @@
 			)
 		)
 		(property "Part #" "TBD62783AFWG,EL"
-			(at 148.59 120.65 0)
+			(at -45.72 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18968,7 +22474,7 @@
 	)
 	(symbol
 		(lib_id "power:+48V")
-		(at 59.69 102.87 270)
+		(at -19.05 87.63 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18979,7 +22485,7 @@
 		(fields_autoplaced yes)
 		(uuid "89c895a4-df9e-4cb6-ac8c-d8e21e679cc4")
 		(property "Reference" "#PWR056"
-			(at 55.88 102.87 0)
+			(at -22.86 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18990,7 +22496,7 @@
 			)
 		)
 		(property "Value" "+48V"
-			(at 63.5 102.8699 90)
+			(at -15.24 87.6299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19001,7 +22507,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 102.87 0)
+			(at -19.05 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19012,7 +22518,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 102.87 0)
+			(at -19.05 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19023,7 +22529,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+48V\""
-			(at 59.69 102.87 0)
+			(at -19.05 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19047,7 +22553,7 @@
 	)
 	(symbol
 		(lib_id "power:+24V")
-		(at 148.59 107.95 0)
+		(at -45.72 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19058,7 +22564,7 @@
 		(fields_autoplaced yes)
 		(uuid "89e1ddeb-3f39-4af7-a82f-e5c59da9d690")
 		(property "Reference" "#PWR054"
-			(at 148.59 111.76 0)
+			(at -45.72 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19069,7 +22575,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 148.59 103.8169 0)
+			(at -45.72 106.3569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19079,7 +22585,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 148.59 107.95 0)
+			(at -45.72 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19090,7 +22596,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148.59 107.95 0)
+			(at -45.72 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19101,7 +22607,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 148.59 107.95 0)
+			(at -45.72 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19125,7 +22631,7 @@
 	)
 	(symbol
 		(lib_id "Four Channel MHz LED Driver-rescue:GND-power")
-		(at 66.04 186.69 180)
+		(at 44.45 190.5 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19135,7 +22641,7 @@
 		(dnp no)
 		(uuid "8b76ae5c-f88d-4bf8-9103-85a40059aa92")
 		(property "Reference" "#PWR081"
-			(at 66.04 180.34 0)
+			(at 44.45 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19146,7 +22652,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 63.5 182.88 0)
+			(at 41.91 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19157,7 +22663,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 66.04 186.69 0)
+			(at 44.45 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19168,7 +22674,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 186.69 0)
+			(at 44.45 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19179,7 +22685,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 66.04 186.69 0)
+			(at 44.45 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19203,7 +22709,7 @@
 	)
 	(symbol
 		(lib_id "Motor:Fan_4pin")
-		(at 58.42 177.8 0)
+		(at 36.83 181.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19213,7 +22719,7 @@
 		(dnp no)
 		(uuid "8c10b071-6f37-4d46-bf02-cd436ad67383")
 		(property "Reference" "M1"
-			(at 62.4332 175.3616 0)
+			(at 40.8432 179.1716 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19224,7 +22730,7 @@
 			)
 		)
 		(property "Value" "Fan_4pin"
-			(at 62.4332 177.673 0)
+			(at 40.8432 181.483 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19235,7 +22741,7 @@
 			)
 		)
 		(property "Footprint" "Custom Footprints:4-pin_fan_SMD"
-			(at 58.42 177.546 0)
+			(at 36.83 181.356 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19246,7 +22752,7 @@
 			)
 		)
 		(property "Datasheet" "http://suddendocs.samtec.com/catalog_english/tsm.pdf"
-			(at 58.42 177.546 0)
+			(at 36.83 181.356 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19257,7 +22763,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 58.42 177.8 0)
+			(at 36.83 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19268,7 +22774,7 @@
 			)
 		)
 		(property "Manufacturer" "Samtec Inc."
-			(at 58.42 177.8 0)
+			(at 36.83 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19279,7 +22785,7 @@
 			)
 		)
 		(property "Part #" "TSM-104-02-L-SV"
-			(at 58.42 177.8 0)
+			(at 36.83 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19470,7 +22976,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 50.8 189.23 180)
+		(at 29.21 193.04 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19480,7 +22986,7 @@
 		(dnp no)
 		(uuid "8eb2790c-08c2-433e-a623-1bd1389317d6")
 		(property "Reference" "H4"
-			(at 55.88 191.77 0)
+			(at 34.29 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19491,7 +22997,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 48.26 188.1632 0)
+			(at 26.67 191.9732 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19503,7 +23009,7 @@
 			)
 		)
 		(property "Footprint" "Custom Footprints:Ref_only"
-			(at 50.8 189.23 0)
+			(at 29.21 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19514,7 +23020,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.keyelco.com/product-pdf.cfm?p=4559"
-			(at 50.8 189.23 0)
+			(at 29.21 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19525,7 +23031,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 50.8 189.23 0)
+			(at 29.21 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19536,7 +23042,7 @@
 			)
 		)
 		(property "Manufacturer" "Keystone Electronics"
-			(at 50.8 189.23 0)
+			(at 29.21 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19547,7 +23053,7 @@
 			)
 		)
 		(property "Part #" "24354"
-			(at 50.8 189.23 0)
+			(at 29.21 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19558,7 +23064,7 @@
 			)
 		)
 		(property "Part" ""
-			(at 50.8 189.23 0)
+			(at 29.21 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19867,7 +23373,7 @@
 	)
 	(symbol
 		(lib_id "Four Channel MHz LED Driver-rescue:GND-power")
-		(at 69.85 166.37 180)
+		(at 48.26 170.18 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19877,7 +23383,7 @@
 		(dnp no)
 		(uuid "9d39fbac-61ad-413d-a528-b7a3cd200f88")
 		(property "Reference" "#PWR073"
-			(at 69.85 160.02 0)
+			(at 48.26 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19888,7 +23394,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 67.31 162.56 0)
+			(at 45.72 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19899,7 +23405,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 166.37 0)
+			(at 48.26 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19910,7 +23416,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 166.37 0)
+			(at 48.26 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19921,7 +23427,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 69.85 166.37 0)
+			(at 48.26 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19945,7 +23451,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 69.85 168.91 180)
+		(at 48.26 172.72 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19955,7 +23461,7 @@
 		(dnp no)
 		(uuid "a1990bd0-e700-49ef-a4c6-20a0f343d1e5")
 		(property "Reference" "H2"
-			(at 74.93 171.45 0)
+			(at 53.34 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19966,7 +23472,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 67.31 167.8432 0)
+			(at 45.72 171.6532 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19978,7 +23484,7 @@
 			)
 		)
 		(property "Footprint" "Custom Footprints:Ref_only"
-			(at 69.85 168.91 0)
+			(at 48.26 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19989,7 +23495,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.keyelco.com/product-pdf.cfm?p=4559"
-			(at 69.85 168.91 0)
+			(at 48.26 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20000,7 +23506,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 69.85 168.91 0)
+			(at 48.26 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20011,7 +23517,7 @@
 			)
 		)
 		(property "Manufacturer" "Keystone Electronics"
-			(at 69.85 168.91 0)
+			(at 48.26 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20022,7 +23528,7 @@
 			)
 		)
 		(property "Part #" "24354"
-			(at 69.85 168.91 0)
+			(at 48.26 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20033,7 +23539,7 @@
 			)
 		)
 		(property "Part" ""
-			(at 69.85 168.91 0)
+			(at 48.26 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20136,7 +23642,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized_Small")
-		(at 59.69 106.68 0)
+		(at -19.05 91.44 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -20147,7 +23653,7 @@
 		(dnp no)
 		(uuid "a4725927-31d2-4933-91ce-b7ca5030ec0b")
 		(property "Reference" "C33"
-			(at 61.976 105.41 0)
+			(at -16.764 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20158,7 +23664,7 @@
 			)
 		)
 		(property "Value" "1mF"
-			(at 61.976 107.8343 0)
+			(at -16.764 92.5943 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20169,7 +23675,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D16.0mm_P7.50mm"
-			(at 59.69 106.68 0)
+			(at -19.05 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20180,7 +23686,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.rubycon.co.jp/wp-content/uploads/catalog-aluminum/ZLH.pdf"
-			(at 59.69 106.68 0)
+			(at -19.05 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20191,7 +23697,7 @@
 			)
 		)
 		(property "Description" "1000 µF 80 V Aluminum Electrolytic Capacitors Radial, Can 10000 Hrs @ 105°C"
-			(at 59.69 106.68 0)
+			(at -19.05 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20202,7 +23708,7 @@
 			)
 		)
 		(property "Manufacturer" "Rubycon"
-			(at 59.69 106.68 0)
+			(at -19.05 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20213,7 +23719,7 @@
 			)
 		)
 		(property "Part #" "80ZLH1000MEFC16X40"
-			(at 59.69 106.68 0)
+			(at -19.05 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20476,6 +23982,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 168.91 110.49 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a767ab16-1aa1-45b5-8495-b547f7c22027")
+		(property "Reference" "#PWR080"
+			(at 175.26 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 172.72 110.4899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 168.91 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a6a555a9-0be7-4ffb-bf7b-8152012208da")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR080")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 271.78 27.94 0)
 		(unit 1)
@@ -20573,6 +24158,84 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "C32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 168.91 133.35 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a8ae21b5-47f9-4c74-9e28-483d62e1685e")
+		(property "Reference" "#PWR064"
+			(at 165.1 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 171.196 132.842 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 168.91 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f8a4a5d9-5469-4504-b9e9-df510eb9119a")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -20683,7 +24346,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 69.85 189.23 180)
+		(at 48.26 193.04 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20693,7 +24356,7 @@
 		(dnp no)
 		(uuid "aef8c01b-37ec-4fd9-9032-ea2aebab798a")
 		(property "Reference" "H6"
-			(at 74.93 191.77 0)
+			(at 53.34 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20704,7 +24367,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 67.31 188.1632 0)
+			(at 45.72 191.9732 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20716,7 +24379,7 @@
 			)
 		)
 		(property "Footprint" "Custom Footprints:Ref_only"
-			(at 69.85 189.23 0)
+			(at 48.26 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20727,7 +24390,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.keyelco.com/product-pdf.cfm?p=4559"
-			(at 69.85 189.23 0)
+			(at 48.26 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20738,7 +24401,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 69.85 189.23 0)
+			(at 48.26 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20749,7 +24412,7 @@
 			)
 		)
 		(property "Manufacturer" "Keystone Electronics"
-			(at 69.85 189.23 0)
+			(at 48.26 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20760,7 +24423,7 @@
 			)
 		)
 		(property "Part #" "24354"
-			(at 69.85 189.23 0)
+			(at 48.26 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20771,7 +24434,7 @@
 			)
 		)
 		(property "Part" ""
-			(at 69.85 189.23 0)
+			(at 48.26 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20788,6 +24451,84 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "H6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 186.69 132.08 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b7d56cf2-b1b1-4e9e-b585-eebf1fee17f8")
+		(property "Reference" "#PWR083"
+			(at 182.88 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 189.484 132.08 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 186.69 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 186.69 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3486d8f7-e629-4462-8d19-a6d8e002eafd")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -20952,7 +24693,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Heatsink")
-		(at 115.57 191.77 0)
+		(at 91.44 191.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20962,7 +24703,7 @@
 		(dnp no)
 		(uuid "bcae7dd5-3bac-4d72-85ed-91ddb19b906e")
 		(property "Reference" "HS4"
-			(at 113.03 184.15 0)
+			(at 88.9 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20973,7 +24714,7 @@
 			)
 		)
 		(property "Value" "HS-PCB"
-			(at 111.76 186.69 0)
+			(at 87.63 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20984,7 +24725,7 @@
 			)
 		)
 		(property "Footprint" "Custom Footprints:Heatsink_910-40-2-23-2-B-0"
-			(at 115.8748 191.77 0)
+			(at 91.7448 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20995,7 +24736,7 @@
 			)
 		)
 		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Wakefield%20Thermal%20PDFs/910_Series_Pin.pdf"
-			(at 115.8748 191.77 0)
+			(at 91.7448 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21006,7 +24747,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 115.57 191.77 0)
+			(at 91.44 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21017,7 +24758,7 @@
 			)
 		)
 		(property "Manufacturer" "Wakefield-Vette"
-			(at 115.57 191.77 0)
+			(at 91.44 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21028,7 +24769,7 @@
 			)
 		)
 		(property "Part #" "910-40-2-23-2-B-0"
-			(at 115.57 191.77 0)
+			(at 91.44 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21049,7 +24790,7 @@
 	)
 	(symbol
 		(lib_id "Graphic:Logo_Open_Hardware_Small")
-		(at 228.6 173.99 0)
+		(at 228.6 176.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21059,7 +24800,7 @@
 		(dnp no)
 		(uuid "bec69629-81b7-4552-9660-7823bd498c77")
 		(property "Reference" "LOGO2"
-			(at 228.6 167.005 0)
+			(at 228.6 169.545 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21070,7 +24811,7 @@
 			)
 		)
 		(property "Value" "Jack Polarity"
-			(at 222.25 166.37 0)
+			(at 222.25 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21081,7 +24822,7 @@
 			)
 		)
 		(property "Footprint" "Custom:Polarity_Center_Positive"
-			(at 228.6 173.99 0)
+			(at 228.6 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21092,7 +24833,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 228.6 173.99 0)
+			(at 228.6 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21103,7 +24844,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 228.6 173.99 0)
+			(at 228.6 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21114,7 +24855,7 @@
 			)
 		)
 		(property "Part #" ""
-			(at 228.6 173.99 0)
+			(at 228.6 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21206,6 +24947,85 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "#PWR049")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+24V")
+		(at 110.49 142.24 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c0517d2c-a774-4303-bbeb-823dbefa6b40")
+		(property "Reference" "#PWR075"
+			(at 114.3 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+24V"
+			(at 106.68 142.2399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+24V\""
+			(at 110.49 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4e45fa06-43fd-412e-bddc-d2eaac051905")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -21519,7 +25339,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Housing_Pad")
-		(at 22.86 105.41 0)
+		(at -55.88 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21529,7 +25349,7 @@
 		(dnp no)
 		(uuid "c2ae476c-92dc-4711-a4a9-21be9bad2b33")
 		(property "Reference" "N1"
-			(at 22.098 100.33 0)
+			(at -56.642 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21540,7 +25360,7 @@
 			)
 		)
 		(property "Value" "48V Supply"
-			(at 18.542 97.282 0)
+			(at -60.198 82.042 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21551,7 +25371,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 24.765 104.14 0)
+			(at -53.975 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21562,7 +25382,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 24.765 104.14 0)
+			(at -53.975 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21573,7 +25393,7 @@
 			)
 		)
 		(property "Description" "Housing with connection pin"
-			(at 22.86 105.41 0)
+			(at -55.88 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21584,7 +25404,7 @@
 			)
 		)
 		(property "Manufacturer" "Amazon"
-			(at 22.86 105.41 0)
+			(at -55.88 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21595,7 +25415,7 @@
 			)
 		)
 		(property "Part #" "B0C28WY3VP"
-			(at 22.86 105.41 0)
+			(at -55.88 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21612,6 +25432,109 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "N1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 120.65 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c333cc80-278d-4764-83ff-287ae5adac54")
+		(property "Reference" "C34"
+			(at 122.682 143.764 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 122.428 145.796 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 120.65 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.passivecomponent.com/wp-content/uploads/datasheet/WTC_MLCC_General_Purpose.pdf"
+			(at 120.65 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0.1 µF ±10% 100V Ceramic Capacitor X7R 0603 (1608 Metric)"
+			(at 120.65 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Technology Corporation"
+			(at 120.65 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part #" "0603B104K101CT"
+			(at 120.65 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bdd3a769-5d9b-447e-9b80-6f9617d1412d")
+		)
+		(pin "2"
+			(uuid "e9a9c768-448b-4830-9dc6-002466909a87")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "C34")
 					(unit 1)
 				)
 			)
@@ -21878,8 +25801,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Four Channel MHz LED Driver-rescue:GND-power")
-		(at 66.04 166.37 180)
+		(lib_id "power:+3.3V")
+		(at 273.05 101.6 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21887,9 +25810,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ca386d5e-65cf-475d-8a92-84c1119852eb")
-		(property "Reference" "#PWR071"
-			(at 66.04 160.02 0)
+		(uuid "c8c7cce0-ddcd-4158-a557-4a9d9f3fec72")
+		(property "Reference" "#PWR086"
+			(at 276.86 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21899,19 +25822,19 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 63.5 162.56 0)
+		(property "Value" "+3.3V"
+			(at 270.256 101.6 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 66.04 166.37 0)
+			(at 273.05 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21922,7 +25845,229 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 166.37 0)
+			(at 273.05 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 273.05 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c73d4829-fc02-4ae6-a134-83c9f60d528c")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR086")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Custom:H204CXX")
+		(at 95.25 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c8d11705-0ed5-4c71-bfe9-b38502bb10e3")
+		(property "Reference" "D2"
+			(at 89.535 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H204CGDL"
+			(at 89.535 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom:Bivar_H204CXX_8xLED_RA_2x8_P4.6x2.5mm"
+			(at 95.25 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.bivar.com/parts_content/Datasheets/H204CXX.pdf"
+			(at 95.25 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LED Circuit Board Indicator LED Circuit Board Indicator 2 High x 4 Wide Red (x 8) Diffused 2.1V 20mA Round with Domed Top 3mm, T-1"
+			(at 95.25 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bivar Inc."
+			(at 95.25 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part #" "H204CRD"
+			(at 95.25 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "92c4336c-95ff-4fc0-bd88-44e5d466cfb6")
+		)
+		(pin "3"
+			(uuid "291a187d-a1b8-4c53-817e-a70c1615df68")
+		)
+		(pin "16"
+			(uuid "797cc7a3-43ad-47a6-b159-0e85798117d1")
+		)
+		(pin "11"
+			(uuid "b2a67ef6-4901-42a6-9fbd-aa0ff55525ca")
+		)
+		(pin "1"
+			(uuid "7844548c-290a-4cec-b209-6c3570cb5b82")
+		)
+		(pin "7"
+			(uuid "328891a4-9bd5-4d72-9e3b-6643b5b6a1a9")
+		)
+		(pin "5"
+			(uuid "f9f5accc-452b-403d-a1b3-a5a766e1cb8e")
+		)
+		(pin "6"
+			(uuid "fd05fc20-fad1-4161-8856-21d616bff9d9")
+		)
+		(pin "2"
+			(uuid "67ed43e5-e332-403b-beb0-025b05133d0b")
+		)
+		(pin "8"
+			(uuid "8dee990b-e2d8-4813-b59e-191bdf078a1a")
+		)
+		(pin "9"
+			(uuid "c12b2e11-5911-40b5-93ca-f59b25a7040a")
+		)
+		(pin "10"
+			(uuid "93d28a66-806a-4ac0-8a27-88728e978646")
+		)
+		(pin "12"
+			(uuid "0431c56c-1285-40d0-8ce7-a2cabeb2b06f")
+		)
+		(pin "13"
+			(uuid "331948e3-6f22-4eff-bea6-1a7a6a016cd3")
+		)
+		(pin "14"
+			(uuid "ba123f14-405a-4cd8-9882-8cf3c7cb69e5")
+		)
+		(pin "15"
+			(uuid "d73da7d8-ae65-4e1b-84dd-48bc156ac93b")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Four Channel MHz LED Driver-rescue:GND-power")
+		(at 44.45 170.18 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ca386d5e-65cf-475d-8a92-84c1119852eb")
+		(property "Reference" "#PWR071"
+			(at 44.45 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 41.91 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 44.45 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21933,7 +26078,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 66.04 166.37 0)
+			(at 44.45 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22035,7 +26180,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Heatsink")
-		(at 92.71 191.77 0)
+		(at 68.58 191.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22045,7 +26190,7 @@
 		(dnp no)
 		(uuid "cd8dfb9d-237a-470e-880f-0a6b6e0700a3")
 		(property "Reference" "HS1"
-			(at 90.17 184.15 0)
+			(at 66.04 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22056,7 +26201,7 @@
 			)
 		)
 		(property "Value" "HS-PCB"
-			(at 88.9 186.69 0)
+			(at 64.77 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22067,7 +26212,7 @@
 			)
 		)
 		(property "Footprint" "Custom Footprints:Heatsink_910-40-2-23-2-B-0"
-			(at 93.0148 191.77 0)
+			(at 68.8848 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22078,7 +26223,7 @@
 			)
 		)
 		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Wakefield%20Thermal%20PDFs/910_Series_Pin.pdf"
-			(at 93.0148 191.77 0)
+			(at 68.8848 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22089,7 +26234,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 92.71 191.77 0)
+			(at 68.58 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22100,7 +26245,7 @@
 			)
 		)
 		(property "Manufacturer" "Wakefield-Vette"
-			(at 92.71 191.77 0)
+			(at 68.58 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22111,7 +26256,7 @@
 			)
 		)
 		(property "Part #" "910-40-2-23-2-B-0"
-			(at 92.71 191.77 0)
+			(at 68.58 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22125,6 +26270,84 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "HS1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 99.06 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ceaa617f-da3a-4fc7-8c55-d35c3661dda2")
+		(property "Reference" "#PWR062"
+			(at 99.06 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 97.028 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "85b14ffb-f3ba-4c22-937d-d21aa7107384")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -22211,7 +26434,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 66.04 168.91 180)
+		(at 44.45 172.72 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22221,7 +26444,7 @@
 		(dnp no)
 		(uuid "cff4abe0-4606-4a36-9816-3bac79bf456e")
 		(property "Reference" "H1"
-			(at 63.5 171.45 0)
+			(at 41.91 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22232,7 +26455,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 63.5 167.8432 0)
+			(at 41.91 171.6532 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22244,7 +26467,7 @@
 			)
 		)
 		(property "Footprint" "Custom Footprints:Ref_only"
-			(at 66.04 168.91 0)
+			(at 44.45 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22255,7 +26478,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.keyelco.com/product-pdf.cfm?p=4559"
-			(at 66.04 168.91 0)
+			(at 44.45 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22266,7 +26489,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 66.04 168.91 0)
+			(at 44.45 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22277,7 +26500,7 @@
 			)
 		)
 		(property "Manufacturer" "Keystone Electronics"
-			(at 66.04 168.91 0)
+			(at 44.45 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22288,7 +26511,7 @@
 			)
 		)
 		(property "Part #" "24354"
-			(at 66.04 168.91 0)
+			(at 44.45 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22299,7 +26522,7 @@
 			)
 		)
 		(property "Part" ""
-			(at 66.04 168.91 0)
+			(at 44.45 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22506,7 +26729,7 @@
 	)
 	(symbol
 		(lib_id "Four Channel MHz LED Driver-rescue:GND-power")
-		(at 46.99 186.69 180)
+		(at 25.4 190.5 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22516,7 +26739,7 @@
 		(dnp no)
 		(uuid "d8916fdc-7edb-42d6-b172-438b9e950ae9")
 		(property "Reference" "#PWR072"
-			(at 46.99 180.34 0)
+			(at 25.4 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22527,7 +26750,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 44.45 182.88 0)
+			(at 22.86 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22538,7 +26761,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 46.99 186.69 0)
+			(at 25.4 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22549,7 +26772,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 46.99 186.69 0)
+			(at 25.4 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22560,7 +26783,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 46.99 186.69 0)
+			(at 25.4 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22765,6 +26988,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 254 101.6 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dbc5b785-2009-4133-ac62-c0276de3ac3a")
+		(property "Reference" "#PWR085"
+			(at 250.19 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 256.794 101.6 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 254 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 254 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5ce25164-ad8c-419e-9b7d-60dc31754c5d")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR085")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 29.21 27.94 270)
 		(unit 1)
@@ -22924,7 +27225,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 148.59 135.89 0)
+		(at -45.72 138.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22934,7 +27235,7 @@
 		(dnp no)
 		(uuid "dd9f80c1-a70c-49b5-b866-88de1fdb246b")
 		(property "Reference" "#PWR055"
-			(at 148.59 142.24 0)
+			(at -45.72 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22945,7 +27246,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 146.558 139.7 0)
+			(at -47.752 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22956,7 +27257,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 148.59 135.89 0)
+			(at -45.72 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22967,7 +27268,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148.59 135.89 0)
+			(at -45.72 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22978,7 +27279,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 148.59 135.89 0)
+			(at -45.72 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23002,7 +27303,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 46.99 189.23 180)
+		(at 25.4 193.04 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23012,7 +27313,7 @@
 		(dnp no)
 		(uuid "df32db81-49da-4693-9f76-0f6a2075b48c")
 		(property "Reference" "H3"
-			(at 44.45 191.77 0)
+			(at 22.86 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23023,7 +27324,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 44.45 188.1632 0)
+			(at 22.86 191.9732 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23035,7 +27336,7 @@
 			)
 		)
 		(property "Footprint" "Custom Footprints:NF-A9_with_standoffs_and_bolts"
-			(at 46.99 189.23 0)
+			(at 25.4 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23046,7 +27347,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.keyelco.com/product-pdf.cfm?p=4559"
-			(at 46.99 189.23 0)
+			(at 25.4 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23057,7 +27358,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 46.99 189.23 0)
+			(at 25.4 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23068,7 +27369,7 @@
 			)
 		)
 		(property "Manufacturer" "Keystone Electronics"
-			(at 46.99 189.23 0)
+			(at 25.4 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23079,7 +27380,7 @@
 			)
 		)
 		(property "Part #" "24354"
-			(at 46.99 189.23 0)
+			(at 25.4 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23416,6 +27717,85 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 110.49 147.32 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e769cd9c-b1d8-457d-b9c9-eeaa09880236")
+		(property "Reference" "#PWR070"
+			(at 104.14 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 106.68 147.3199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 110.49 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "74fb70b2-df60-47b0-96ca-4e0f87233ce5")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR070")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 149.86 43.18 270)
 		(unit 1)
 		(body_style 1)
@@ -23669,6 +28049,109 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 168.91 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f54e8738-159f-4e74-a5c4-bf0863388051")
+		(property "Reference" "C36"
+			(at 170.942 101.854 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 170.688 103.886 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 168.91 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.passivecomponent.com/wp-content/uploads/datasheet/WTC_MLCC_General_Purpose.pdf"
+			(at 168.91 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0.1 µF ±10% 100V Ceramic Capacitor X7R 0603 (1608 Metric)"
+			(at 168.91 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Technology Corporation"
+			(at 168.91 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part #" "0603B104K101CT"
+			(at 168.91 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "39e82260-9c3e-498e-90a9-9ae5714dc2d0")
+		)
+		(pin "2"
+			(uuid "8706e001-dcea-4514-8dd6-aa68c0ab5246")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "C36")
 					(unit 1)
 				)
 			)
@@ -23961,7 +28444,7 @@
 	)
 	(symbol
 		(lib_id "Four Channel MHz LED Driver-rescue:GND-power")
-		(at 58.42 182.88 0)
+		(at 36.83 186.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23971,7 +28454,7 @@
 		(dnp no)
 		(uuid "fad08dc2-8b7d-40c3-961a-df4646cf478c")
 		(property "Reference" "#PWR076"
-			(at 58.42 189.23 0)
+			(at 36.83 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23982,7 +28465,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 59.69 186.69 0)
+			(at 38.1 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23993,7 +28476,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 182.88 0)
+			(at 36.83 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24004,7 +28487,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 182.88 0)
+			(at 36.83 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24015,7 +28498,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 58.42 182.88 0)
+			(at 36.83 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24118,7 +28601,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Heatsink")
-		(at 107.95 191.77 0)
+		(at 83.82 191.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24128,7 +28611,7 @@
 		(dnp no)
 		(uuid "fe5e96df-e762-4f12-82b9-4f6b3df5effa")
 		(property "Reference" "HS3"
-			(at 105.41 184.15 0)
+			(at 81.28 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24139,7 +28622,7 @@
 			)
 		)
 		(property "Value" "HS-PCB"
-			(at 104.14 186.69 0)
+			(at 80.01 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24150,7 +28633,7 @@
 			)
 		)
 		(property "Footprint" "Custom Footprints:Heatsink_910-40-2-23-2-B-0"
-			(at 108.2548 191.77 0)
+			(at 84.1248 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24161,7 +28644,7 @@
 			)
 		)
 		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Wakefield%20Thermal%20PDFs/910_Series_Pin.pdf"
-			(at 108.2548 191.77 0)
+			(at 84.1248 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24172,7 +28655,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 107.95 191.77 0)
+			(at 83.82 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24183,7 +28666,7 @@
 			)
 		)
 		(property "Manufacturer" "Wakefield-Vette"
-			(at 107.95 191.77 0)
+			(at 83.82 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24194,7 +28677,7 @@
 			)
 		)
 		(property "Part #" "910-40-2-23-2-B-0"
-			(at 107.95 191.77 0)
+			(at 83.82 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
