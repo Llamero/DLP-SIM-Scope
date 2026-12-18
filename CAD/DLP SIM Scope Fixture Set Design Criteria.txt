@@ -1,0 +1,73 @@
+DLP SIM Scope Fixture Set: Design Criteria Summary (merged Fable and Sonnet model)
+Purpose and frame
+
+Function: the fixtures hold the optical path of the DLP structured-illumination scope in the exact alignment of the CAD. The path runs LLG (TL LLG03-4H), condenser (TL ACL25416U-A), parabolic mirror (TL MPD139-P01), DMD (DLPLCR90EVM), plossl pair (2 × EO 35-997) and beam trap (EO 13-516). They also hold the DMD board and its heat spreader.
+
+Mounting: everything bolts to the 300 × 300 breadboard (MB3030_M, M6 on a 25 mm grid) or to the top slide's M6 holes. The plossl holder is the only part that moves.
+
+Frame: global CAD frame in mm, +Z is the image axis and +Y is up. The breadboard top is at y = −89.30 and the M6 holes are at x = −62.7 + 25k, z = −106.8 + 25k. The DMD board front is at z = −107.39. All positions are measured from the CAD and never hard-coded where a measurement exists.
+
+Fixtures (8):
+
+Fixture	Role
+optics_block	mirror seat + condenser clamp + LLG mount + pedestal + base, one piece
+trap_mount	split-ring flexure clamp on the beam trap's rear barrel, on a tower left of the stage
+plossl_holder	ring + column + plate for the achromats, on the top slide
+plossl_spacer	ring between the two achromats
+plossl_retainer	rear plate holding the lens stack
+dmd_ring	holds the DMD board; a tongue on each side carries it to the posts
+dmd_wall_unit	right support wall + base plate
+dmd_left_post_arm	left post + arm, one piece
+Overarching criteria
+Material and process: polycarbonate FDM in a heated chamber. Low long-term creep is the top priority, then rigidity: thick fused joints and braces in two perpendicular planes.
+Clearance: no fixture may touch a real CAD part at slide shifts −5, 0 and +25 mm, or touch another fixture. The stage keep-out adds 10 mm axially and 3 mm radially. The DMD ring keeps at least 3 mm laterally and 1 mm axially from the heat spreader. The left arm stays at least 5 mm from the DB9 cable.
+Printability:
+Each part has a flat base on the bed and a print-orientation STEP file.
+No long horizontal overhangs. Gussets and ramps slope instead.
+Base-plate corners are rounded (vertical edges, R4 on the Sonnet parts, R6 on the Fable parts), and the plate faces are not chamfered.
+Braces sit between counterbore columns and inside the plate edge.
+Every part is a single valid solid with no zero-volume slivers.
+Hardware unification: the unique-part count is the primary goal. Use one screw and one insert family throughout, and prefer the long M3 insert wherever the material allows.
+Inserts follow the Prusa / CNC Kitchen chart:
+Insert	Hole	Minimum depth
+M3×3	D4.0	4.0
+M3×5.7	D4.0	6.7
+M6×12.7	D8.0	13.7
+
+Walls around each pocket are at least 3 mm and floors at least 1.5 mm. The only exception is the DMD ring board bosses, which keep a 1.0 mm wall because the heat spreader is next to them.
+
+Counterbores: every M6 / M3 / #4-40 clearance diameter, counterbore diameter and depth is a tuning variable (M6_CLEAR_D, M6_CBORE_D, M6_CBORE_DEPTH, M3_*, M4_*, TRAP_CLAMP_*).
+Components
+
+Optics block (one piece):
+
+Mirror: counterbored #4-40 screws from behind, plus two dowel pins (centre and outer, outer at 0°). MIRROR_SHIM_OFFSET and the dowel diameter are variables.
+Condenser: split-ring flexure clamp on the flat-side edge band, with the back lip offset toward the lens by LENS_LIP_OFFSET (1.0 mm).
+LLG: the mount front is coplanar with the tip and the collar acts as a stop. The mount extends LLG_SHROUD_EXT (6–10 mm, default 8) behind the collar. One set screw is centred on the 5 mm sleeve and one on the 9 mm collar, both parallel to Y. The rear screw keeps at least a 3 mm wall to the sleeve step.
+Base: a single rectangular plate whose rear edge sits on the gap line to the wall unit.
+
+Base-plate interface: the gap between the dmd_wall_unit and optics_block plates is PLATE_GAP (2.0 mm), centred between the nearest M6 rows of the two plates. The edges run parallel to the XY plane and the plates do not interlock.
+
+DMD ring and posts:
+
+Ring: four M3×3 inserts on the EVM mounting holes, with a shim variable. Each tongue is fixed by two M3 screws, so tip and tilt can be tuned with shim washers.
+Tongue and post heights: the tongue tops are level with the ring top. The wall unit, post and arm rise to the same height, with one rectangular rebate open at the top. The upper tongue screw sits as far below the tongue top as the lower one sits above the tongue bottom.
+Wall unit: M6 hole rows at z = −106.8 (x = 37.3 and 87.3 only, with no hole under the post), −131.8 and −156.8. The +Z gussets keep their apex height and end inside the plate edge, so their slope follows the plate length.
+Left post and arm: the arm ramps down to the post. The slotted counterbored pad geometry and the gusset heights are kept.
+
+Plossl holder:
+
+Mounting: rides on the slide's M6 holes through counterbored slots giving ±5 mm of adjustment along Z.
+Ring: open only on the mirror side in front of z′ = 13. Behind that the ring and retainer flange are a full 360° with 12 M3 bolts.
+Lens seats: cut to the measured rim profiles and held 0.02 mm off the glass.
+Optics-block cut: the optics block, swept 0–7.7 mm toward the DLP (PLOSSL_BLOCK_CUT_TRAVEL) and grown by PLOSSL_BLOCK_CUT_MARGIN, is subtracted from the holder. Margin 0 matches the manual CAD cut.
+
+Trap mount:
+
+Clamp: a fixed split-ring flexure clamp on the rear barrel, seated against the collar's rear flank.
+Tower: a simple rectangular column, 3 mm clear of the trap, with all counterbores enclosed by the plate.
+Hardware (target: 11 unique lines)
+Screws: M6×16 SHCS, M3×6 low-head cap screw, M3×12 SHCS, M3×6 nylon-tip set screw, #4-40×½" SHCS.
+Other: M3 flat washer, one 0.102 mm shim (stacked as needed), one 1/8" × 3/8" dowel pin.
+Inserts: M3×3, M3×5.7, M6×12.7.
+Output specification

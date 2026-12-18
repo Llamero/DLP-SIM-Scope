@@ -1,0 +1,3903 @@
+{
+ "source": {
+  "size": 4496752,
+  "sha256": "091c6d8e32e648b911b58a492eeb3df6e58992c91b76dc2495472dca7dcb11a9"
+ },
+ "code": "d7171acad711deea2f4817539af8acbe",
+ "topic": "trap",
+ "seconds": 172.8,
+ "result": {
+  "topic": "trap",
+  "units": "mm, global FreeCAD frame (+Y up, +Z image axis)",
+  "conventions": {
+   "s": "axial coordinate, 0 at the trap's entrance (front) face, + toward the rear",
+   "a": "axis unit vector, entrance -> rear",
+   "u": "perpendicular to a, closest to global +Y",
+   "v": "a x u",
+   "phi": "radial direction = cos(phi) u + sin(phi) v (degrees)"
+  },
+  "object": {
+   "fcstd_name": "Part__Feature511",
+   "label": "Beam Trap EO 13-516",
+   "solids": 1,
+   "faces": 464,
+   "volume_mm3": 156487.391,
+   "bbox": [
+    -121.6,
+    9.771,
+    -76.756,
+    -9.771,
+    121.6,
+    44.038
+   ]
+  },
+  "axis": {
+   "entrance_centre": [
+    -36.784,
+    36.784,
+    -53.161
+   ],
+   "rear_centre": [
+    -94.587,
+    94.587,
+    20.444
+   ],
+   "a": [
+    -0.525483,
+    0.525483,
+    0.669131
+   ],
+   "u": [
+    0.324554,
+    0.850804,
+    -0.413276
+   ],
+   "v": [
+    -0.786468,
+    0.0,
+    -0.617631
+   ],
+   "total_length": 110.0,
+   "how": "a = axis of the largest coaxial cylinder (OD tube face); axis point = mean of 56 coaxial cylinder/cone/torus axis points (max spread 4.90e-08 mm); s range from boundary-edge samples of all faces; entrance = end carrying the r 25.5 through-bore",
+   "angles_deg": {
+    "to_+X": 121.701,
+    "to_+Y": 58.299,
+    "to_+Z": 48.0,
+    "elevation_above_XZ_plane": 31.701,
+    "plan_azimuth_atan2(ax,az)": -38.143
+   },
+   "closed_form": "a = (-sin48/sqrt2, +sin48/sqrt2, cos48) to 5.3e-11"
+  },
+  "profile_faces": {
+   "coaxial_revolution_faces": [
+    {
+     "face": 0,
+     "type": "cylinder",
+     "s": [
+      0.0,
+      49.9
+     ],
+     "r": [
+      31.75,
+      31.75
+     ],
+     "radius": 31.75,
+     "hole": false,
+     "semi_deg": null,
+     "phi": [
+      -178.6,
+      180.0
+     ],
+     "area": 4977.304
+    },
+    {
+     "face": 1,
+     "type": "cylinder",
+     "s": [
+      49.9,
+      60.1
+     ],
+     "r": [
+      30.5,
+      30.5
+     ],
+     "radius": 30.5,
+     "hole": false,
+     "semi_deg": null,
+     "phi": [
+      -179.5,
+      179.4
+     ],
+     "area": 116.782
+    },
+    {
+     "face": 2,
+     "type": "cylinder",
+     "s": [
+      49.9,
+      60.1
+     ],
+     "r": [
+      30.5,
+      30.5
+     ],
+     "radius": 30.5,
+     "hole": false,
+     "semi_deg": null,
+     "phi": [
+      -123.8,
+      56.2
+     ],
+     "area": 116.782
+    },
+    {
+     "face": 3,
+     "type": "cylinder",
+     "s": [
+      0.0,
+      49.9
+     ],
+     "r": [
+      31.75,
+      31.75
+     ],
+     "radius": 31.75,
+     "hole": false,
+     "semi_deg": null,
+     "phi": [
+      -123.8,
+      56.2
+     ],
+     "area": 4977.304
+    },
+    {
+     "face": 4,
+     "type": "cylinder",
+     "s": [
+      60.1,
+      110.0
+     ],
+     "r": [
+      31.75,
+      31.75
+     ],
+     "radius": 31.75,
+     "hole": false,
+     "semi_deg": null,
+     "phi": [
+      -178.6,
+      180.0
+     ],
+     "area": 4977.304
+    },
+    {
+     "face": 5,
+     "type": "cylinder",
+     "s": [
+      60.1,
+      110.0
+     ],
+     "r": [
+      31.75,
+      31.75
+     ],
+     "radius": 31.75,
+     "hole": false,
+     "semi_deg": null,
+     "phi": [
+      -123.8,
+      56.2
+     ],
+     "area": 4977.304
+    },
+    {
+     "face": 14,
+     "type": "cone",
+     "s": [
+      109.38,
+      110.0
+     ],
+     "r": [
+      2.85,
+      3.47
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 45.0,
+     "phi": [
+      -123.8,
+      56.2
+     ],
+     "area": 8.704
+    },
+    {
+     "face": 15,
+     "type": "cone",
+     "s": [
+      109.38,
+      110.0
+     ],
+     "r": [
+      2.85,
+      3.47
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 45.0,
+     "phi": [
+      -178.6,
+      180.0
+     ],
+     "area": 8.704
+    },
+    {
+     "face": 17,
+     "type": "cone",
+     "s": [
+      107.947,
+      108.53
+     ],
+     "r": [
+      0.0,
+      1.01
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 60.0,
+     "phi": [
+      -179.1,
+      180.0
+     ],
+     "area": 1.85
+    },
+    {
+     "face": 18,
+     "type": "cylinder",
+     "s": [
+      109.38,
+      109.73
+     ],
+     "r": [
+      2.85,
+      2.85
+     ],
+     "radius": 2.85,
+     "hole": false,
+     "semi_deg": null,
+     "phi": [
+      -33.8,
+      146.2
+     ],
+     "area": 3.134
+    },
+    {
+     "face": 20,
+     "type": "cylinder",
+     "s": [
+      109.38,
+      109.73
+     ],
+     "r": [
+      2.85,
+      2.85
+     ],
+     "radius": 2.85,
+     "hole": false,
+     "semi_deg": null,
+     "phi": [
+      -178.6,
+      180.0
+     ],
+     "area": 3.134
+    },
+    {
+     "face": 33,
+     "type": "cone",
+     "s": [
+      107.947,
+      108.53
+     ],
+     "r": [
+      0.0,
+      1.01
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 60.0,
+     "phi": [
+      -33.8,
+      146.2
+     ],
+     "area": 1.85
+    },
+    {
+     "face": 142,
+     "type": "cylinder",
+     "s": [
+      0.0,
+      2.0
+     ],
+     "r": [
+      25.5,
+      25.5
+     ],
+     "radius": 25.5,
+     "hole": true,
+     "semi_deg": null,
+     "phi": [
+      -178.8,
+      179.4
+     ],
+     "area": 160.221
+    },
+    {
+     "face": 144,
+     "type": "cylinder",
+     "s": [
+      0.0,
+      2.0
+     ],
+     "r": [
+      25.5,
+      25.5
+     ],
+     "radius": 25.5,
+     "hole": true,
+     "semi_deg": null,
+     "phi": [
+      -33.8,
+      146.2
+     ],
+     "area": 160.221
+    },
+    {
+     "face": 248,
+     "type": "cone",
+     "s": [
+      28.366,
+      108.0
+     ],
+     "r": [
+      0.0,
+      28.2
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 19.5,
+     "phi": [
+      -123.8,
+      146.2
+     ],
+     "area": 3742.164
+    },
+    {
+     "face": 249,
+     "type": "cone",
+     "s": [
+      28.366,
+      108.0
+     ],
+     "r": [
+      0.0,
+      28.2
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 19.5,
+     "phi": [
+      -178.7,
+      179.7
+     ],
+     "area": 3742.164
+    },
+    {
+     "face": 251,
+     "type": "cylinder",
+     "s": [
+      2.0,
+      108.0
+     ],
+     "r": [
+      28.35,
+      28.35
+     ],
+     "radius": 28.35,
+     "hole": true,
+     "semi_deg": null,
+     "phi": [
+      -179.1,
+      179.4
+     ],
+     "area": 9440.8
+    },
+    {
+     "face": 252,
+     "type": "cylinder",
+     "s": [
+      2.0,
+      108.0
+     ],
+     "r": [
+      28.35,
+      28.35
+     ],
+     "radius": 28.35,
+     "hole": true,
+     "semi_deg": null,
+     "phi": [
+      -123.8,
+      56.2
+     ],
+     "area": 9440.8
+    },
+    {
+     "face": 259,
+     "type": "cone",
+     "s": [
+      50.0,
+      50.5
+     ],
+     "r": [
+      38.0,
+      38.5
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 45.0,
+     "phi": [
+      -33.6,
+      56.2
+     ],
+     "area": 42.414
+    },
+    {
+     "face": 260,
+     "type": "cone",
+     "s": [
+      59.5,
+      60.0
+     ],
+     "r": [
+      30.5,
+      31.0
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 45.0,
+     "phi": [
+      56.2,
+      146.0
+     ],
+     "area": 34.084
+    },
+    {
+     "face": 261,
+     "type": "cylinder",
+     "s": [
+      50.5,
+      59.5
+     ],
+     "r": [
+      38.5,
+      38.5
+     ],
+     "radius": 38.5,
+     "hole": false,
+     "semi_deg": null,
+     "phi": [
+      -33.6,
+      56.2
+     ],
+     "area": 402.974
+    },
+    {
+     "face": 264,
+     "type": "cylinder",
+     "s": [
+      50.5,
+      59.5
+     ],
+     "r": [
+      38.5,
+      38.5
+     ],
+     "radius": 38.5,
+     "hole": false,
+     "semi_deg": null,
+     "phi": [
+      56.2,
+      146.1
+     ],
+     "area": 403.228
+    },
+    {
+     "face": 268,
+     "type": "cone",
+     "s": [
+      59.5,
+      60.0
+     ],
+     "r": [
+      30.5,
+      31.0
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 45.0,
+     "phi": [
+      -33.6,
+      56.2
+     ],
+     "area": 34.084
+    },
+    {
+     "face": 269,
+     "type": "cone",
+     "s": [
+      59.5,
+      60.0
+     ],
+     "r": [
+      38.0,
+      38.5
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 45.0,
+     "phi": [
+      -33.6,
+      146.1
+     ],
+     "area": 84.829
+    },
+    {
+     "face": 270,
+     "type": "cone",
+     "s": [
+      50.0,
+      50.5
+     ],
+     "r": [
+      38.0,
+      38.5
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 45.0,
+     "phi": [
+      56.2,
+      146.1
+     ],
+     "area": 42.414
+    },
+    {
+     "face": 271,
+     "type": "cone",
+     "s": [
+      50.0,
+      50.5
+     ],
+     "r": [
+      30.5,
+      31.0
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 45.0,
+     "phi": [
+      -33.6,
+      146.0
+     ],
+     "area": 68.168
+    },
+    {
+     "face": 282,
+     "type": "torus",
+     "s": [
+      58.1,
+      58.6
+     ],
+     "r": [
+      38.0,
+      38.5
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": null,
+     "phi": [
+      121.4,
+      141.7
+     ],
+     "area": 10.659
+    },
+    {
+     "face": 284,
+     "type": "torus",
+     "s": [
+      51.4,
+      51.9
+     ],
+     "r": [
+      38.0,
+      38.5
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": null,
+     "phi": [
+      121.4,
+      141.7
+     ],
+     "area": 10.659
+    },
+    {
+     "face": 285,
+     "type": "torus",
+     "s": [
+      58.1,
+      58.6
+     ],
+     "r": [
+      38.0,
+      38.5
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": null,
+     "phi": [
+      -29.3,
+      -9.0
+     ],
+     "area": 10.659
+    },
+    {
+     "face": 287,
+     "type": "torus",
+     "s": [
+      51.4,
+      51.9
+     ],
+     "r": [
+      38.0,
+      38.5
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": null,
+     "phi": [
+      -29.3,
+      -9.0
+     ],
+     "area": 10.659
+    },
+    {
+     "face": 316,
+     "type": "cone",
+     "s": [
+      59.5,
+      60.0
+     ],
+     "r": [
+      30.5,
+      31.0
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 45.0,
+     "phi": [
+      -179.5,
+      179.7
+     ],
+     "area": 68.168
+    },
+    {
+     "face": 317,
+     "type": "cone",
+     "s": [
+      59.5,
+      60.0
+     ],
+     "r": [
+      38.0,
+      38.5
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 45.0,
+     "phi": [
+      -179.8,
+      179.6
+     ],
+     "area": 42.414
+    },
+    {
+     "face": 318,
+     "type": "cone",
+     "s": [
+      50.0,
+      50.5
+     ],
+     "r": [
+      30.5,
+      31.0
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 45.0,
+     "phi": [
+      -123.8,
+      -34.0
+     ],
+     "area": 34.084
+    },
+    {
+     "face": 319,
+     "type": "cone",
+     "s": [
+      50.0,
+      50.5
+     ],
+     "r": [
+      38.0,
+      38.5
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 45.0,
+     "phi": [
+      -179.8,
+      179.5
+     ],
+     "area": 84.829
+    },
+    {
+     "face": 325,
+     "type": "cylinder",
+     "s": [
+      50.5,
+      59.5
+     ],
+     "r": [
+      38.5,
+      38.5
+     ],
+     "radius": 38.5,
+     "hole": false,
+     "semi_deg": null,
+     "phi": [
+      -179.8,
+      179.3
+     ],
+     "area": 529.713
+    },
+    {
+     "face": 327,
+     "type": "cylinder",
+     "s": [
+      50.5,
+      59.5
+     ],
+     "r": [
+      38.5,
+      38.5
+     ],
+     "radius": 38.5,
+     "hole": false,
+     "semi_deg": null,
+     "phi": [
+      -123.8,
+      -33.9
+     ],
+     "area": 529.71
+    },
+    {
+     "face": 329,
+     "type": "cone",
+     "s": [
+      50.0,
+      50.5
+     ],
+     "r": [
+      30.5,
+      31.0
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 45.0,
+     "phi": [
+      -179.9,
+      179.4
+     ],
+     "area": 34.084
+    },
+    {
+     "face": 330,
+     "type": "cone",
+     "s": [
+      59.5,
+      60.0
+     ],
+     "r": [
+      38.0,
+      38.5
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 45.0,
+     "phi": [
+      -123.8,
+      -33.9
+     ],
+     "area": 42.414
+    },
+    {
+     "face": 356,
+     "type": "cylinder",
+     "s": [
+      52.0,
+      58.0
+     ],
+     "r": [
+      30.5,
+      30.5
+     ],
+     "radius": 30.5,
+     "hole": false,
+     "semi_deg": null,
+     "phi": [
+      -123.8,
+      -118.2
+     ],
+     "area": 13.926
+    },
+    {
+     "face": 357,
+     "type": "cylinder",
+     "s": [
+      52.0,
+      58.0
+     ],
+     "r": [
+      30.5,
+      30.5
+     ],
+     "radius": 30.5,
+     "hole": false,
+     "semi_deg": null,
+     "phi": [
+      -129.3,
+      -123.8
+     ],
+     "area": 13.925
+    },
+    {
+     "face": 358,
+     "type": "cylinder",
+     "s": [
+      108.0,
+      108.23
+     ],
+     "r": [
+      1.7,
+      1.7
+     ],
+     "radius": 1.7,
+     "hole": true,
+     "semi_deg": null,
+     "phi": [
+      -178.6,
+      180.0
+     ],
+     "area": 1.228
+    },
+    {
+     "face": 359,
+     "type": "cylinder",
+     "s": [
+      108.0,
+      108.23
+     ],
+     "r": [
+      1.7,
+      1.7
+     ],
+     "radius": 1.7,
+     "hole": true,
+     "semi_deg": null,
+     "phi": [
+      -123.8,
+      56.2
+     ],
+     "area": 1.228
+    },
+    {
+     "face": 367,
+     "type": "cone",
+     "s": [
+      108.059,
+      108.23
+     ],
+     "r": [
+      1.529,
+      1.7
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 45.0,
+     "phi": [
+      -33.8,
+      146.2
+     ],
+     "area": 1.225
+    },
+    {
+     "face": 368,
+     "type": "cone",
+     "s": [
+      108.059,
+      108.23
+     ],
+     "r": [
+      1.529,
+      1.7
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 45.0,
+     "phi": [
+      -178.6,
+      180.0
+     ],
+     "area": 1.225
+    },
+    {
+     "face": 369,
+     "type": "cone",
+     "s": [
+      99.749,
+      100.5
+     ],
+     "r": [
+      0.0,
+      1.25
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 59.0,
+     "phi": [
+      -177.8,
+      180.0
+     ],
+     "area": 2.863
+    },
+    {
+     "face": 370,
+     "type": "cone",
+     "s": [
+      99.749,
+      100.5
+     ],
+     "r": [
+      0.0,
+      1.25
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": 59.0,
+     "phi": [
+      -123.8,
+      56.2
+     ],
+     "area": 2.863
+    },
+    {
+     "face": 371,
+     "type": "cylinder",
+     "s": [
+      100.5,
+      101.761
+     ],
+     "r": [
+      1.25,
+      1.25
+     ],
+     "radius": 1.25,
+     "hole": true,
+     "semi_deg": null,
+     "phi": [
+      -123.8,
+      56.2
+     ],
+     "area": 4.95
+    },
+    {
+     "face": 372,
+     "type": "cylinder",
+     "s": [
+      100.5,
+      101.761
+     ],
+     "r": [
+      1.25,
+      1.25
+     ],
+     "radius": 1.25,
+     "hole": true,
+     "semi_deg": null,
+     "phi": [
+      -178.6,
+      180.0
+     ],
+     "area": 4.95
+    }
+   ],
+   "planes_perpendicular_to_axis": [
+    {
+     "face": 6,
+     "type": "plane",
+     "s": [
+      60.1,
+      60.1
+     ],
+     "r": [
+      30.5,
+      31.75
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": null,
+     "phi": [
+      -179.4,
+      180.0
+     ],
+     "area": 244.455
+    },
+    {
+     "face": 7,
+     "type": "plane",
+     "s": [
+      49.9,
+      49.9
+     ],
+     "r": [
+      30.5,
+      31.75
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": null,
+     "phi": [
+      -179.4,
+      180.0
+     ],
+     "area": 244.455
+    },
+    {
+     "face": 16,
+     "type": "plane",
+     "s": [
+      110.0,
+      110.0
+     ],
+     "r": [
+      3.47,
+      31.75
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": null,
+     "phi": [
+      -178.6,
+      180.0
+     ],
+     "area": 3098.558
+    },
+    {
+     "face": 19,
+     "type": "plane",
+     "s": [
+      109.73,
+      109.73
+     ],
+     "r": [
+      1.01,
+      2.85
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": null,
+     "phi": [
+      -177.2,
+      180.0
+     ],
+     "area": 21.984
+    },
+    {
+     "face": 143,
+     "type": "plane",
+     "s": [
+      0.0,
+      0.0
+     ],
+     "r": [
+      25.5,
+      31.75
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": null,
+     "phi": [
+      -178.8,
+      180.0
+     ],
+     "area": 1093.565
+    },
+    {
+     "face": 145,
+     "type": "plane",
+     "s": [
+      2.0,
+      2.0
+     ],
+     "r": [
+      25.5,
+      28.35
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": null,
+     "phi": [
+      -179.1,
+      179.4
+     ],
+     "area": 482.148
+    },
+    {
+     "face": 250,
+     "type": "plane",
+     "s": [
+      108.0,
+      108.0
+     ],
+     "r": [
+      28.2,
+      28.35
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": null,
+     "phi": [
+      -179.1,
+      179.7
+     ],
+     "area": 26.649
+    },
+    {
+     "face": 266,
+     "type": "plane",
+     "s": [
+      50.0,
+      50.0
+     ],
+     "r": [
+      31.0,
+      38.0
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": null,
+     "phi": [
+      -33.6,
+      146.1
+     ],
+     "area": 757.295
+    },
+    {
+     "face": 267,
+     "type": "plane",
+     "s": [
+      60.0,
+      60.0
+     ],
+     "r": [
+      31.0,
+      38.0
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": null,
+     "phi": [
+      -33.6,
+      146.1
+     ],
+     "area": 757.295
+    },
+    {
+     "face": 274,
+     "type": "plane",
+     "s": [
+      51.9,
+      51.9
+     ],
+     "r": [
+      34.63,
+      38.0
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": null,
+     "phi": [
+      121.4,
+      141.7
+     ],
+     "area": 27.144
+    },
+    {
+     "face": 276,
+     "type": "plane",
+     "s": [
+      58.1,
+      58.1
+     ],
+     "r": [
+      34.63,
+      38.0
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": null,
+     "phi": [
+      121.4,
+      141.7
+     ],
+     "area": 27.144
+    },
+    {
+     "face": 277,
+     "type": "plane",
+     "s": [
+      51.9,
+      51.9
+     ],
+     "r": [
+      34.63,
+      38.0
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": null,
+     "phi": [
+      -29.3,
+      -9.0
+     ],
+     "area": 27.144
+    },
+    {
+     "face": 278,
+     "type": "plane",
+     "s": [
+      58.1,
+      58.1
+     ],
+     "r": [
+      34.63,
+      38.0
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": null,
+     "phi": [
+      -29.3,
+      -9.0
+     ],
+     "area": 27.144
+    },
+    {
+     "face": 323,
+     "type": "plane",
+     "s": [
+      50.0,
+      50.0
+     ],
+     "r": [
+      31.0,
+      38.0
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": null,
+     "phi": [
+      -179.9,
+      179.5
+     ],
+     "area": 757.295
+    },
+    {
+     "face": 324,
+     "type": "plane",
+     "s": [
+      60.0,
+      60.0
+     ],
+     "r": [
+      31.0,
+      38.0
+     ],
+     "radius": null,
+     "hole": null,
+     "semi_deg": null,
+     "phi": [
+      -179.5,
+      179.7
+     ],
+     "area": 757.295
+    }
+   ],
+   "how": "surface_info per face; s/r/phi ranges from boundary-edge point samples"
+  },
+  "geometry": {
+   "housing_OD": 63.5,
+   "housing_OD_faces": [
+    0,
+    3,
+    4,
+    5
+   ],
+   "housing_OD_s_ranges": [
+    [
+     0.0,
+     49.9
+    ],
+    [
+     60.1,
+     110.0
+    ]
+   ],
+   "groove_under_collar": {
+    "radius": 30.5,
+    "s": [
+     49.9,
+     60.1
+    ]
+   },
+   "collar": {
+    "OD": 77.0,
+    "s": [
+     50.0,
+     60.0
+    ],
+    "s_cylindrical_part": [
+     50.5,
+     59.5
+    ],
+    "edge_chamfers": "0.5 x 45 deg on all four edges (cones r 38.0-38.5 and r 30.5-31.0)",
+    "rear_flank_plane": {
+     "s": 60.0,
+     "point": [
+      -68.313,
+      68.313,
+      -13.013
+     ],
+     "normal_out": [
+      -0.525483,
+      0.525483,
+      0.669131
+     ],
+     "flat_annulus_r": [
+      31.0,
+      38.0
+     ],
+     "faces": [
+      267,
+      324
+     ]
+    },
+    "front_flank_s": 50.0,
+    "construction": "split ring fused to the tube: two halves, split planes at phi ~ -33.8 / 146.2 (axial planes, gap ~0.25 mm), two tangential M3 clamp screws (heads r 2.85 in r 3.1 counterbores, clearance r 1.6, tapped r 1.25) at phi ~ -31 and ~144, a radial r 2.5 (dia 5.0) hole at phi ~ -123.8 (axis direction (0.473,-0.473,0.743)), all inside s 50..60"
+   },
+   "rear_barrel": {
+    "OD": 63.5,
+    "s": [
+     60.1,
+     110.0
+    ],
+    "length": 49.9,
+    "faces_reaching_beyond_r_31.76_at_s_60.05_to_110": [],
+    "faces_with_r_above_31_on_barrel": [
+     4,
+     5,
+     6,
+     8,
+     11,
+     12,
+     13,
+     16
+    ],
+    "faces_with_r_above_31_on_barrel_note": "faces 4/5 = OD cylinder halves, 6 = 0.1 mm groove step, 16 = rear face, 8/11/12/13 = counterbore cones of the recessed rear screws (r <= 31.25, inside s 109.7..110)",
+    "features_on_OD": "none: only the OD cylinder (two half faces), the 0.1 mm groove step at s 60.0-60.1 and the rear face"
+   },
+   "entrance": {
+    "aperture_diameter": 51.0,
+    "aperture_s": [
+     0.0,
+     2.0
+    ],
+    "bore_diameter_behind": 56.7,
+    "front_face": "flat annulus r 25.5..31.75 at s 0 with three recessed socket screws (r 1.5 heads) on r 29.45 at phi ~56, 176, -64",
+    "aperture_faces": [
+     142,
+     144
+    ],
+    "aperture_s_measured": [
+     0.0,
+     2.0
+    ]
+   },
+   "inside": "bore r 28.35 from s 2 to 108; absorber cone (semi-angle 19.5 deg) apex at s 28.366 on the axis, base r 28.2 at s 108",
+   "rear_end": "flat face at s 110 (OD 63.5); central countersunk screw (countersink r 3.47, 0.62 deep, head r 2.85), three recessed screws (r 1.5) on r 29.45 at phi ~56, 176, -64; nothing protrudes beyond s 110"
+  },
+  "profile_meridian_check": {
+   "how": "BRepAlgoAPI_Section of the trap with 4 meridian planes through the axis (8 half-planes), section edges sampled every 0.02 mm, max radius in +-0.03 mm windows around each station",
+   "by_half_plane_phi": {
+    "0": {
+     "0.50": 31.75,
+     "25.00": 31.75,
+     "49.95": 30.5,
+     "52.00": 38.5,
+     "55.00": 37.781,
+     "59.95": 38.069,
+     "60.05": 30.5,
+     "61.00": 31.75,
+     "85.00": 31.75,
+     "109.50": 31.75,
+     "collar_s": [
+      50.0,
+      60.0
+     ],
+     "collar_r_max": 38.5,
+     "s_min_max": [
+      0.0,
+      110.0
+     ],
+     "entrance_inner_r_min": 25.5,
+     "barrel_r_max": 31.75
+    },
+    "45": {
+     "0.50": 31.75,
+     "25.00": 31.75,
+     "49.95": 30.5,
+     "52.00": 38.5,
+     "55.00": 38.5,
+     "59.95": 38.069,
+     "60.05": 30.5,
+     "61.00": 31.75,
+     "85.00": 31.75,
+     "109.50": 31.75,
+     "collar_s": [
+      50.0,
+      60.0
+     ],
+     "collar_r_max": 38.5,
+     "s_min_max": [
+      0.0,
+      110.0
+     ],
+     "entrance_inner_r_min": 25.5,
+     "barrel_r_max": 31.75
+    },
+    "90": {
+     "0.50": 31.75,
+     "25.00": 31.75,
+     "49.95": 30.5,
+     "52.00": 38.5,
+     "55.00": 38.5,
+     "59.95": 38.069,
+     "60.05": 30.5,
+     "61.00": 31.75,
+     "85.00": 31.75,
+     "109.50": 31.75,
+     "collar_s": [
+      50.0,
+      60.0
+     ],
+     "collar_r_max": 38.5,
+     "s_min_max": [
+      0.0,
+      110.0
+     ],
+     "entrance_inner_r_min": 25.5,
+     "barrel_r_max": 31.75
+    },
+    "135": {
+     "0.50": 31.75,
+     "25.00": 31.75,
+     "49.95": 30.5,
+     "52.00": 34.475,
+     "55.00": 32.011,
+     "59.95": 38.069,
+     "60.05": 30.5,
+     "61.00": 31.75,
+     "85.00": 31.75,
+     "109.50": 31.75,
+     "collar_s": [
+      50.0,
+      60.0
+     ],
+     "collar_r_max": 38.5,
+     "s_min_max": [
+      0.0,
+      110.0
+     ],
+     "entrance_inner_r_min": 25.5,
+     "barrel_r_max": 31.75
+    },
+    "180": {
+     "0.50": 31.75,
+     "25.00": 31.75,
+     "49.95": 30.5,
+     "52.00": 38.5,
+     "55.00": 38.5,
+     "59.95": 38.069,
+     "60.05": 30.5,
+     "61.00": 31.75,
+     "85.00": 31.75,
+     "109.50": 31.75,
+     "collar_s": [
+      50.0,
+      60.0
+     ],
+     "collar_r_max": 38.5,
+     "s_min_max": [
+      0.0,
+      110.0
+     ],
+     "entrance_inner_r_min": 25.5,
+     "barrel_r_max": 31.75
+    },
+    "225": {
+     "0.50": 31.75,
+     "25.00": 31.75,
+     "49.95": 30.5,
+     "52.00": 38.5,
+     "55.00": 38.5,
+     "59.95": 38.069,
+     "60.05": 30.5,
+     "61.00": 31.75,
+     "85.00": 31.75,
+     "109.50": 31.75,
+     "collar_s": [
+      50.0,
+      60.0
+     ],
+     "collar_r_max": 38.5,
+     "s_min_max": [
+      0.0,
+      110.0
+     ],
+     "entrance_inner_r_min": 25.5,
+     "barrel_r_max": 31.75
+    },
+    "270": {
+     "0.50": 31.75,
+     "25.00": 31.75,
+     "49.95": 30.5,
+     "52.00": 38.5,
+     "55.00": 38.5,
+     "59.95": 38.069,
+     "60.05": 30.5,
+     "61.00": 31.75,
+     "85.00": 31.75,
+     "109.50": 31.75,
+     "collar_s": [
+      50.0,
+      60.0
+     ],
+     "collar_r_max": 38.5,
+     "s_min_max": [
+      0.0,
+      110.0
+     ],
+     "entrance_inner_r_min": 25.5,
+     "barrel_r_max": 31.75
+    },
+    "315": {
+     "0.50": 31.75,
+     "25.00": 31.75,
+     "49.95": 30.5,
+     "52.00": 38.5,
+     "55.00": 38.5,
+     "59.95": 38.069,
+     "60.05": 30.5,
+     "61.00": 31.75,
+     "85.00": 31.75,
+     "109.50": 31.75,
+     "collar_s": [
+      50.0,
+      60.0
+     ],
+     "collar_r_max": 38.5,
+     "s_min_max": [
+      0.0,
+      110.0
+     ],
+     "entrance_inner_r_min": 25.5,
+     "barrel_r_max": 31.75
+    }
+   }
+  },
+  "pose": {
+   "entrance_centre": [
+    -36.784,
+    36.784,
+    -53.161
+   ],
+   "rear_centre": [
+    -94.587,
+    94.587,
+    20.444
+   ],
+   "axis_height_above_board_at_flank": 157.613,
+   "axis_height_above_board_at_rear_end": 183.887,
+   "clamp_frame": {
+    "origin_on_axis_at_rear_flank": [
+     -68.313,
+     68.313,
+     -13.013
+    ],
+    "a": [
+     -0.525483,
+     0.525483,
+     0.669131
+    ],
+    "u_up": [
+     0.324554,
+     0.850804,
+     -0.413276
+    ],
+    "v_horizontal": [
+     -0.786468,
+     0.0,
+     -0.617631
+    ],
+    "u_dot_Y": 0.850804,
+    "note": "right-handed (a, u, v); v has zero Y component"
+   },
+   "axis_point_formula": "P(s) = entrance_centre + s * a"
+  },
+  "dmd": {
+   "array_face": {
+    "object": "Part__Feature270",
+    "label": "TA-9-Pillow-STEP-Ceramic-wAperture.stp",
+    "face_index": 67,
+    "centre": [
+     0.001,
+     0.0,
+     -100.939
+    ],
+    "normal": [
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "size_x_by_y": [
+     19.3536,
+     12.096
+    ],
+    "area": 234.101,
+    "corners": [
+     [
+      -9.676,
+      -6.048,
+      -100.939
+     ],
+     [
+      9.677,
+      -6.048,
+      -100.939
+     ],
+     [
+      9.677,
+      6.048,
+      -100.939
+     ],
+     [
+      -9.676,
+      6.048,
+      -100.939
+     ]
+    ],
+    "how": "planar face under container '2510425-TA-9-WQXGA-DMD-revB' whose rectangle best matches 19.35 x 12.10 (area = w*h to 1e-3, 8 vertices on the rectangle outline)"
+   },
+   "axis_to_dmd_centre_distance": 0.697,
+   "axis_foot_point_s": -70.628,
+   "axis_foot_point": [
+    0.33,
+    -0.33,
+    -100.42
+   ],
+   "dmd_centre_offset_from_axis_in_uv": [
+    0.388,
+    0.579
+   ],
+   "angle_axis_to_dmd_normal_deg": 48.0,
+   "entrance_to_dmd_centre_distance": 70.632,
+   "axis_hits_dmd_plane_at": {
+    "point": [
+     0.737,
+     -0.737,
+     -100.939
+    ],
+    "offset_from_array_centre_xy": [
+     0.737,
+     -0.737,
+     0.0
+    ],
+    "s": -71.403
+   }
+  },
+  "offstate_beam": {
+   "model": "convex hull of the DMD array rectangle (4 corners) and the entrance aperture circle (r 25.5 at s 0, as a circumscribed 72-gon, r 25.5243) -> polyhedral solid (scipy ConvexHull -> sewn triangles)",
+   "volume_mm3": 68217.643,
+   "bbox": [
+    -58.481,
+    -6.048,
+    -100.939,
+    9.677,
+    58.5,
+    -34.197
+   ],
+   "length_dmd_centre_to_entrance_centre": 70.632,
+   "section_frame": {
+    "n": [
+     -0.520791,
+     0.520779,
+     0.676436
+    ],
+    "e1_near_Y": [
+     0.317699,
+     0.853692,
+     -0.412647
+    ],
+    "e2": [
+     -0.792366,
+     0.0,
+     -0.610046
+    ],
+    "how": "planes perpendicular to the line DMD centre -> entrance centre, every 20 mm from the DMD centre (t), plus the entrance; exact convex section of the point hull"
+   },
+   "sections": [
+    {
+     "t": 0.0,
+     "axis_point": [
+      0.001,
+      0.0,
+      -100.939
+     ],
+     "centroid": [
+      3.175,
+      -0.161,
+      -98.37
+     ],
+     "extent_e1": [
+      -7.085,
+      8.689
+     ],
+     "extent_e2": [
+      -9.518,
+      4.792
+     ],
+     "area": 109.812,
+     "global_bbox": [
+      -6.047,
+      -6.048,
+      -100.939,
+      9.033,
+      7.418,
+      -94.027
+     ]
+    },
+    {
+     "t": 20.0,
+     "axis_point": [
+      -10.415,
+      10.416,
+      -87.41
+     ],
+     "centroid": [
+      -9.587,
+      10.152,
+      -86.569
+     ],
+     "extent_e1": [
+      -12.782,
+      13.465
+     ],
+     "extent_e2": [
+      -14.036,
+      12.386
+     ],
+     "area": 524.553,
+     "global_bbox": [
+      -22.562,
+      -0.496,
+      -95.467,
+      2.218,
+      21.911,
+      -77.145
+     ]
+    },
+    {
+     "t": 40.0,
+     "axis_point": [
+      -20.831,
+      20.831,
+      -73.881
+     ],
+     "centroid": [
+      -20.383,
+      20.677,
+      -73.417
+     ],
+     "extent_e1": [
+      -17.801,
+      18.242
+     ],
+     "extent_e2": [
+      -18.555,
+      17.597
+     ],
+     "area": 1023.025,
+     "global_bbox": [
+      -36.792,
+      5.635,
+      -86.2,
+      -4.598,
+      36.404,
+      -60.264
+     ]
+    },
+    {
+     "t": 60.0,
+     "axis_point": [
+      -31.247,
+      31.247,
+      -60.353
+     ],
+     "centroid": [
+      -31.118,
+      31.213,
+      -60.227
+     ],
+     "extent_e1": [
+      -22.82,
+      23.018
+     ],
+     "extent_e2": [
+      -23.074,
+      22.808
+     ],
+     "area": 1654.57,
+     "global_bbox": [
+      -51.022,
+      11.766,
+      -76.934,
+      -11.413,
+      50.897,
+      -43.383
+     ]
+    },
+    {
+     "t": 70.632,
+     "axis_point": [
+      -36.784,
+      36.784,
+      -53.161
+     ],
+     "centroid": [
+      -31.624,
+      31.614,
+      -45.208
+     ],
+     "extent_e1": [
+      -25.488,
+      21.115
+     ],
+     "extent_e2": [
+      -25.476,
+      14.31
+     ],
+     "area": 1019.013,
+     "global_bbox": [
+      -54.831,
+      15.025,
+      -53.178,
+      -15.036,
+      54.809,
+      -34.41
+     ]
+    }
+   ],
+   "plan_xz_polygon": [
+    [
+     -9.676,
+     -100.939
+    ],
+    [
+     9.677,
+     -100.939
+    ],
+    [
+     -15.576,
+     -39.468
+    ],
+    [
+     -16.064,
+     -38.376
+    ],
+    [
+     -16.71,
+     -37.396
+    ],
+    [
+     -17.508,
+     -36.537
+    ],
+    [
+     -18.453,
+     -35.804
+    ],
+    [
+     -19.538,
+     -35.203
+    ],
+    [
+     -20.754,
+     -34.739
+    ],
+    [
+     -22.092,
+     -34.415
+    ],
+    [
+     -23.541,
+     -34.234
+    ],
+    [
+     -25.092,
+     -34.197
+    ],
+    [
+     -26.731,
+     -34.304
+    ],
+    [
+     -28.447,
+     -34.555
+    ],
+    [
+     -30.226,
+     -34.947
+    ],
+    [
+     -32.056,
+     -35.478
+    ],
+    [
+     -33.921,
+     -36.143
+    ],
+    [
+     -35.808,
+     -36.938
+    ],
+    [
+     -37.702,
+     -37.857
+    ],
+    [
+     -39.59,
+     -38.892
+    ],
+    [
+     -41.456,
+     -40.035
+    ],
+    [
+     -43.287,
+     -41.278
+    ],
+    [
+     -45.068,
+     -42.612
+    ],
+    [
+     -46.786,
+     -44.026
+    ],
+    [
+     -48.428,
+     -45.51
+    ],
+    [
+     -49.981,
+     -47.052
+    ],
+    [
+     -51.434,
+     -48.64
+    ],
+    [
+     -52.775,
+     -50.263
+    ],
+    [
+     -53.995,
+     -51.908
+    ],
+    [
+     -55.084,
+     -53.562
+    ],
+    [
+     -56.033,
+     -55.213
+    ],
+    [
+     -56.836,
+     -56.849
+    ],
+    [
+     -57.486,
+     -58.457
+    ],
+    [
+     -57.979,
+     -60.024
+    ],
+    [
+     -58.31,
+     -61.539
+    ],
+    [
+     -58.478,
+     -62.99
+    ],
+    [
+     -58.481,
+     -64.367
+    ],
+    [
+     -58.318,
+     -65.658
+    ],
+    [
+     -57.991,
+     -66.854
+    ],
+    [
+     -57.503,
+     -67.946
+    ],
+    [
+     -56.858,
+     -68.925
+    ],
+    [
+     -56.059,
+     -69.785
+    ],
+    [
+     -55.114,
+     -70.518
+    ]
+   ],
+   "plan_xz_area": 2556.965,
+   "clearance_to_parts": {
+    "s=-5": {
+     "top_slide": {
+      "node_min_distance": 68.445,
+      "node_solid": "top_slide#0",
+      "node_point": [
+       -33.2,
+       -60.8,
+       -51.8
+      ]
+     },
+     "lens_a": {
+      "node_min_distance": 30.418,
+      "node_solid": "lens_a#0",
+      "node_point": [
+       -17.324,
+       17.324,
+       4.173
+      ]
+     },
+     "lens_b": {
+      "node_min_distance": 23.368,
+      "node_solid": "lens_b#0",
+      "node_point": [
+       -17.324,
+       17.324,
+       -13.3
+      ]
+     }
+    },
+    "s=+0": {
+     "stage_fixed": {
+      "node_min_distance": 30.939,
+      "node_solid": "stage_fixed#38",
+      "node_point": [
+       -0.05,
+       -46.15,
+       -126.8
+      ]
+     },
+     "mirror": {
+      "node_min_distance": 44.698,
+      "node_solid": "mirror#0",
+      "node_point": [
+       9.845,
+       -16.051,
+       -33.065
+      ]
+     },
+     "db9": {
+      "node_min_distance": 63.452,
+      "node_solid": "db9#13",
+      "node_point": [
+       -50.771,
+       -49.156,
+       -123.073
+      ]
+     },
+     "llg": {
+      "node_min_distance": 70.575,
+      "node_solid": "llg#0",
+      "node_point": [
+       49.438,
+       -22.238,
+       -37.412
+      ]
+     },
+     "condenser": {
+      "node_min_distance": 56.78,
+      "node_solid": "condenser#0",
+      "node_point": [
+       34.814,
+       -17.531,
+       -39.951
+      ]
+     },
+     "evm": {
+      "node_min_distance": 0.0,
+      "node_solid": "Part__Feature270 TA-9-Pillow-STEP-Ceramic-wAperture.stp",
+      "node_point": [
+       -9.646,
+       10.625,
+       -97.484
+      ],
+      "exact_min_distance": 0.0,
+      "exact_solid": "Part__Feature270 TA-9-Pillow-STEP-Ceramic-wAperture.stp",
+      "exact_point_on_ref": [
+       -9.646,
+       10.625,
+       -97.484
+      ],
+      "exact_point_on_part": [
+       -9.646,
+       10.625,
+       -97.484
+      ],
+      "overlap_volume_mm3": 15.3287,
+      "exact_skipped_large_solids": [
+       "Part__Feature080 dlplcr90evm_mech_ptc"
+      ]
+     },
+     "top_slide": {
+      "node_min_distance": 69.93,
+      "node_solid": "top_slide#0",
+      "node_point": [
+       -33.2,
+       -60.8,
+       -46.8
+      ]
+     },
+     "lens_a": {
+      "node_min_distance": 33.26,
+      "node_solid": "lens_a#0",
+      "node_point": [
+       -17.324,
+       17.324,
+       9.173
+      ]
+     },
+     "lens_b": {
+      "node_min_distance": 27.929,
+      "node_solid": "lens_b#0",
+      "node_point": [
+       -17.324,
+       17.324,
+       -8.3
+      ]
+     },
+     "spreader": {
+      "bbox_gap": 3.676,
+      "method": "bbox only"
+     },
+     "breadboard": {
+      "analytic_gap_to_top_face": 83.252,
+      "method": "lowest hull point y minus board top y (hull plan inside the board)"
+     }
+    },
+    "s=+25": {
+     "top_slide": {
+      "node_min_distance": 77.933,
+      "node_solid": "top_slide#0",
+      "node_point": [
+       -33.2,
+       -60.8,
+       -21.8
+      ]
+     },
+     "lens_a": {
+      "node_min_distance": 47.475,
+      "node_solid": "lens_a#0",
+      "node_point": [
+       -17.324,
+       17.324,
+       34.173
+      ]
+     },
+     "lens_b": {
+      "node_min_distance": 37.54,
+      "node_solid": "lens_b#0",
+      "node_point": [
+       -17.324,
+       17.324,
+       16.7
+      ]
+     }
+    },
+    "evm_objects_within_5mm": [
+     {
+      "object": "Part__Feature270 TA-9-Pillow-STEP-Ceramic-wAperture.stp",
+      "faces": 68,
+      "node_min_distance": 0.0,
+      "nodes_inside_hull": 24,
+      "nearest_node": [
+       -9.646,
+       10.625,
+       -97.484
+      ],
+      "exact_min_distance": 0.0,
+      "exact_point_on_part": [
+       -9.646,
+       10.625,
+       -97.484
+      ],
+      "overlap_volume_mm3": 15.3287
+     },
+     {
+      "object": "Part__Feature268 2505027",
+      "faces": 376,
+      "node_min_distance": 4.435,
+      "nodes_inside_hull": 0,
+      "nearest_node": [
+       11.522,
+       -7.973,
+       -104.482
+      ],
+      "exact_min_distance": 3.995,
+      "exact_point_on_part": [
+       11.523,
+       -6.048,
+       -104.482
+      ]
+     },
+     {
+      "object": "Part__Feature080 dlplcr90evm_mech_ptc",
+      "faces": 2493,
+      "node_min_distance": 4.945,
+      "nodes_inside_hull": 0,
+      "nearest_node": [
+       -11.17,
+       6.75,
+       -105.6
+      ]
+     }
+    ],
+    "how": "node_min_distance: BRepMesh nodes (deflection 0.2) of every solid, exact point-to-hull-triangle distance (upper bound of the true distance; nodes beyond 30 mm keep the facet-plane lower bound); exact_min_distance: BRepExtrema hull vs solid, run for solids whose node distance is < 15 mm (< 5 mm for evm) and that have <= 600 faces"
+   }
+  },
+  "neighbours": {
+   "values": {
+    "top_slide s=-5": {
+     "node_min_distance": 69.349,
+     "node_solid": "top_slide#0",
+     "node_point": [
+      -49.313,
+      -59.3,
+      -34.138
+     ]
+    },
+    "lens_a s=-5": {
+     "node_min_distance": 29.272,
+     "node_solid": "lens_a#0",
+     "node_point": [
+      -17.324,
+      17.324,
+      4.173
+     ],
+     "exact_min_distance": 29.272,
+     "exact_solid": "lens_a#0",
+     "exact_point_on_ref": [
+      -31.174,
+      31.174,
+      -17.58
+     ],
+     "exact_point_on_part": [
+      -17.324,
+      17.324,
+      4.173
+     ]
+    },
+    "lens_b s=-5": {
+     "node_min_distance": 16.287,
+     "node_solid": "lens_b#0",
+     "node_point": [
+      -17.324,
+      17.324,
+      -13.3
+     ],
+     "exact_min_distance": 16.287,
+     "exact_solid": "lens_b#0",
+     "exact_point_on_ref": [
+      -25.03,
+      25.03,
+      -25.404
+     ],
+     "exact_point_on_part": [
+      -17.324,
+      17.324,
+      -13.3
+     ]
+    },
+    "top_slide s=+0": {
+     "node_min_distance": 69.328,
+     "node_solid": "top_slide#0",
+     "node_point": [
+      -40.2,
+      -59.3,
+      -39.3
+     ]
+    },
+    "lens_a s=+0": {
+     "node_min_distance": 32.988,
+     "node_solid": "lens_a#0",
+     "node_point": [
+      -17.324,
+      17.324,
+      9.173
+     ],
+     "exact_min_distance": 32.988,
+     "exact_solid": "lens_a#0",
+     "exact_point_on_ref": [
+      -32.932,
+      32.932,
+      -15.341
+     ],
+     "exact_point_on_part": [
+      -17.324,
+      17.324,
+      9.173
+     ]
+    },
+    "lens_b s=+0": {
+     "node_min_distance": 20.003,
+     "node_solid": "lens_b#0",
+     "node_point": [
+      -17.324,
+      17.324,
+      -8.3
+     ],
+     "exact_min_distance": 20.003,
+     "exact_solid": "lens_b#0",
+     "exact_point_on_ref": [
+      -26.788,
+      26.788,
+      -23.165
+     ],
+     "exact_point_on_part": [
+      -17.324,
+      17.324,
+      -8.3
+     ]
+    },
+    "top_slide s=+25": {
+     "node_min_distance": 72.422,
+     "node_solid": "top_slide#0",
+     "node_point": [
+      -38.001,
+      -59.3,
+      -16.782
+     ]
+    },
+    "lens_a s=+25": {
+     "node_min_distance": 46.399,
+     "node_solid": "lens_a#0",
+     "node_point": [
+      -17.324,
+      17.324,
+      34.173
+     ],
+     "exact_min_distance": 46.531,
+     "exact_solid": "lens_a#0",
+     "exact_point_on_ref": [
+      -45.105,
+      45.105,
+      9.241
+     ],
+     "exact_point_on_part": [
+      -17.324,
+      17.324,
+      34.173
+     ]
+    },
+    "lens_b s=+25": {
+     "node_min_distance": 38.581,
+     "node_solid": "lens_b#0",
+     "node_point": [
+      -17.324,
+      17.324,
+      16.7
+     ],
+     "exact_min_distance": 38.581,
+     "exact_solid": "lens_b#0",
+     "exact_point_on_ref": [
+      -35.579,
+      35.579,
+      -11.972
+     ],
+     "exact_point_on_part": [
+      -17.324,
+      17.324,
+      16.7
+     ]
+    },
+    "stage_fixed": {
+     "node_min_distance": 70.149,
+     "node_solid": "stage_fixed#21",
+     "node_point": [
+      -24.313,
+      -55.425,
+      -53.8
+     ]
+    },
+    "mirror": {
+     "node_min_distance": 48.832,
+     "node_solid": "mirror#0",
+     "node_point": [
+      10.426,
+      -14.936,
+      -32.215
+     ]
+    },
+    "evm": {
+     "node_min_distance": 28.951,
+     "node_solid": "Part__Feature080 dlplcr90evm_mech_ptc",
+     "node_point": [
+      -49.0,
+      51.45,
+      -105.6
+     ]
+    },
+    "db9": {
+     "node_min_distance": 92.405,
+     "node_solid": "db9#13",
+     "node_point": [
+      -64.233,
+      -47.886,
+      -123.048
+     ]
+    },
+    "llg": {
+     "node_min_distance": 82.727,
+     "node_solid": "llg#0",
+     "node_point": [
+      49.837,
+      -21.062,
+      -36.146
+     ]
+    },
+    "condenser": {
+     "node_min_distance": 65.996,
+     "node_solid": "condenser#0",
+     "node_point": [
+      32.291,
+      -16.745,
+      -31.122
+     ]
+    },
+    "spreader": {
+     "bbox_gap": 27.859,
+     "method": "bbox only"
+    },
+    "breadboard": {
+     "analytic_gap_to_top_face": 99.071,
+     "method": "lowest trap point y minus board top y"
+    }
+   },
+   "how": "node_min_distance: BRepMesh nodes (deflection 0.2) of each part vs the analytic trap envelope (tube r 31.75 s 0..110 + collar r 38.5 s 50..60; the envelope is up to ~0.5 mm larger than the trap at chamfers, so this slightly underestimates); exact_min_distance: BRepExtrema trap vs the solids whose node distance is < 15 mm (< 50 mm for lens_a / lens_b)"
+  },
+  "tower_site": {
+   "breadboard_holes_r2.5_found": 144,
+   "clamp_origin_plan_xz": [
+    -68.313,
+    -13.013
+   ],
+   "clamp_origin_y": 68.313,
+   "axis_plan_projection": [
+    {
+     "s": 0.0,
+     "x": -36.784,
+     "z": -53.161,
+     "y_axis": 36.784
+    },
+    {
+     "s": 50.0,
+     "x": -63.058,
+     "z": -19.704,
+     "y_axis": 63.058
+    },
+    {
+     "s": 60.0,
+     "x": -68.313,
+     "z": -13.013,
+     "y_axis": 68.313
+    },
+    {
+     "s": 70.0,
+     "x": -73.568,
+     "z": -6.322,
+     "y_axis": 73.568
+    },
+    {
+     "s": 80.0,
+     "x": -78.822,
+     "z": 0.37,
+     "y_axis": 78.822
+    },
+    {
+     "s": 90.0,
+     "x": -84.077,
+     "z": 7.061,
+     "y_axis": 84.077
+    },
+    {
+     "s": 100.0,
+     "x": -89.332,
+     "z": 13.752,
+     "y_axis": 89.332
+    },
+    {
+     "s": 110.0,
+     "x": -94.587,
+     "z": 20.444,
+     "y_axis": 94.587
+    }
+   ],
+   "trap_bbox_plan": {
+    "x": [
+     -121.6,
+     -9.771
+    ],
+    "z": [
+     -76.756,
+     44.038
+    ]
+   },
+   "trap_plan_outline_xz": [
+    [
+     -38.675,
+     11.443
+    ],
+    [
+     -69.996,
+     40.504
+    ],
+    [
+     -72.469,
+     42.445
+    ],
+    [
+     -75.695,
+     43.637
+    ],
+    [
+     -79.564,
+     44.038
+    ],
+    [
+     -83.946,
+     43.637
+    ],
+    [
+     -88.689,
+     42.445
+    ],
+    [
+     -93.633,
+     40.504
+    ],
+    [
+     -98.61,
+     37.88
+    ],
+    [
+     -103.45,
+     34.663
+    ],
+    [
+     -107.988,
+     30.961
+    ],
+    [
+     -112.069,
+     26.901
+    ],
+    [
+     -115.556,
+     22.621
+    ],
+    [
+     -118.328,
+     18.266
+    ],
+    [
+     -120.292,
+     13.986
+    ],
+    [
+     -121.38,
+     9.926
+    ],
+    [
+     -121.556,
+     6.224
+    ],
+    [
+     -120.813,
+     3.007
+    ],
+    [
+     -99.493,
+     -35.286
+    ],
+    [
+     -97.425,
+     -38.138
+    ],
+    [
+     -92.696,
+     -44.16
+    ],
+    [
+     -61.375,
+     -73.222
+    ],
+    [
+     -58.902,
+     -75.162
+    ],
+    [
+     -55.676,
+     -76.354
+    ],
+    [
+     -51.806,
+     -76.756
+    ],
+    [
+     -47.425,
+     -76.354
+    ],
+    [
+     -42.682,
+     -75.162
+    ],
+    [
+     -37.737,
+     -73.222
+    ],
+    [
+     -32.761,
+     -70.598
+    ],
+    [
+     -27.921,
+     -67.38
+    ],
+    [
+     -23.383,
+     -63.678
+    ],
+    [
+     -19.301,
+     -59.618
+    ],
+    [
+     -15.815,
+     -55.338
+    ],
+    [
+     -13.043,
+     -50.984
+    ],
+    [
+     -11.079,
+     -46.704
+    ],
+    [
+     -9.991,
+     -42.644
+    ],
+    [
+     -9.815,
+     -38.942
+    ],
+    [
+     -10.557,
+     -35.724
+    ],
+    [
+     -31.878,
+     2.569
+    ],
+    [
+     -33.946,
+     5.421
+    ]
+   ],
+   "stage_fixed_bbox_optimal": [
+    -70.2,
+    -89.3,
+    -174.8,
+    19.8,
+    -45.3,
+    48.2
+   ],
+   "db9_bbox_optimal": [
+    -66.842,
+    -80.906,
+    -284.575,
+    -49.503,
+    -41.3,
+    -117.353
+   ],
+   "holes_x_lt_-77": [
+    {
+     "x": -137.7,
+     "z": -206.8,
+     "plan_dist_to_clamp_origin": 205.835,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 74.701,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 70.858,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 159.19,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 153.42,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -137.7,
+     "z": -181.8,
+     "plan_dist_to_clamp_origin": 182.493,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 67.862,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 70.858,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 138.579,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 132.592,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -137.7,
+     "z": -156.8,
+     "plan_dist_to_clamp_origin": 159.654,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 67.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 70.858,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 119.318,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 113.185,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -137.7,
+     "z": -131.8,
+     "plan_dist_to_clamp_origin": 137.568,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 67.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 70.858,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 102.414,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 94.855,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -137.7,
+     "z": -106.8,
+     "plan_dist_to_clamp_origin": 116.664,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 67.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 71.639,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 89.113,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 76.529,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -137.7,
+     "z": -81.8,
+     "plan_dist_to_clamp_origin": 97.705,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 67.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 79.277,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 81.007,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 58.67,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -137.7,
+     "z": -56.8,
+     "plan_dist_to_clamp_origin": 82.048,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 67.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 93.207,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 79.463,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 43.848,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -137.7,
+     "z": -31.8,
+     "plan_dist_to_clamp_origin": 71.886,
+     "within_80": true,
+     "gap_to_stage_fixed_bbox": 67.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 111.086,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 84.527,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 31.686,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -137.7,
+     "z": -6.8,
+     "plan_dist_to_clamp_origin": 69.665,
+     "within_80": true,
+     "gap_to_stage_fixed_bbox": 67.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 131.312,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 94.93,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 19.524,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -137.7,
+     "z": 18.2,
+     "plan_dist_to_clamp_origin": 76.084,
+     "within_80": true,
+     "gap_to_stage_fixed_bbox": 67.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 152.956,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 109.084,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 17.906,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -137.7,
+     "z": 43.2,
+     "plan_dist_to_clamp_origin": 89.3,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 67.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 175.494,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 125.85,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 30.166,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -137.7,
+     "z": 68.2,
+     "plan_dist_to_clamp_origin": 106.818,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 70.401,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 198.622,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 144.426,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 47.637,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -112.7,
+     "z": -206.8,
+     "plan_dist_to_clamp_origin": 198.805,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 53.2,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 45.858,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 145.282,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 142.207,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -112.7,
+     "z": -181.8,
+     "plan_dist_to_clamp_origin": 174.526,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 43.073,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 45.858,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 124.508,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 119.44,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -112.7,
+     "z": -156.8,
+     "plan_dist_to_clamp_origin": 150.482,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 42.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 45.858,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 103.734,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 97.77,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -112.7,
+     "z": -131.8,
+     "plan_dist_to_clamp_origin": 126.809,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 42.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 45.858,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 83.988,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 77.883,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -112.7,
+     "z": -106.8,
+     "plan_dist_to_clamp_origin": 103.76,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 42.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 47.056,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 67.475,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 59.525,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -112.7,
+     "z": -81.8,
+     "plan_dist_to_clamp_origin": 81.865,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 42.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 58.025,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 56.713,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 41.198,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -112.7,
+     "z": -56.8,
+     "plan_dist_to_clamp_origin": 62.35,
+     "within_80": true,
+     "gap_to_stage_fixed_bbox": 42.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 75.958,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 54.574,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 23.54,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -112.7,
+     "z": -31.8,
+     "plan_dist_to_clamp_origin": 48.199,
+     "within_80": true,
+     "gap_to_stage_fixed_bbox": 42.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 97.068,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 61.223,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 9.843,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -112.7,
+     "z": -6.8,
+     "plan_dist_to_clamp_origin": 44.82,
+     "within_80": true,
+     "gap_to_stage_fixed_bbox": 42.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 119.687,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 74.023,
+     "under_trap_plan": true,
+     "plan_dist_to_trap_outline": 0.0,
+     "trap_lowest_y_above": 80.591,
+     "vertical_clear_above_board": 169.891
+    },
+    {
+     "x": -112.7,
+     "z": 18.2,
+     "plan_dist_to_clamp_origin": 54.263,
+     "within_80": true,
+     "gap_to_stage_fixed_bbox": 42.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 143.1,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 90.495,
+     "under_trap_plan": true,
+     "plan_dist_to_trap_outline": 0.0,
+     "trap_lowest_y_above": 67.925,
+     "vertical_clear_above_board": 157.225
+    },
+    {
+     "x": -112.7,
+     "z": 43.2,
+     "plan_dist_to_clamp_origin": 71.625,
+     "within_80": true,
+     "gap_to_stage_fixed_bbox": 42.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 166.974,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 109.261,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 12.463,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -112.7,
+     "z": 68.2,
+     "plan_dist_to_clamp_origin": 92.552,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 46.971,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 191.136,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 129.578,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 33.392,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -87.7,
+     "z": -206.8,
+     "plan_dist_to_clamp_origin": 194.754,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 36.473,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 20.858,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 131.374,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 134.319,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -87.7,
+     "z": -181.8,
+     "plan_dist_to_clamp_origin": 169.897,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 18.848,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 20.858,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 110.6,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 110.202,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -87.7,
+     "z": -156.8,
+     "plan_dist_to_clamp_origin": 145.088,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 17.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 20.858,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 89.826,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 86.559,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -87.7,
+     "z": -131.8,
+     "plan_dist_to_clamp_origin": 120.359,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 17.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 20.858,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 69.052,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 63.539,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -87.7,
+     "z": -106.8,
+     "plan_dist_to_clamp_origin": 95.77,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 17.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 23.375,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 48.695,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 42.668,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -87.7,
+     "z": -81.8,
+     "plan_dist_to_clamp_origin": 71.467,
+     "within_80": true,
+     "gap_to_stage_fixed_bbox": 17.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 41.22,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 33.223,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 24.194,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -87.7,
+     "z": -56.8,
+     "plan_dist_to_clamp_origin": 47.887,
+     "within_80": true,
+     "gap_to_stage_fixed_bbox": 17.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 64.045,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 29.769,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 5.868,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -87.7,
+     "z": -31.8,
+     "plan_dist_to_clamp_origin": 26.997,
+     "within_80": true,
+     "gap_to_stage_fixed_bbox": 17.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 88.059,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 39.209,
+     "under_trap_plan": true,
+     "plan_dist_to_trap_outline": 0.0,
+     "trap_lowest_y_above": 46.668,
+     "vertical_clear_above_board": 135.968
+    },
+    {
+     "x": -87.7,
+     "z": -6.8,
+     "plan_dist_to_clamp_origin": 20.358,
+     "within_80": true,
+     "gap_to_stage_fixed_bbox": 17.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 112.503,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 55.14,
+     "under_trap_plan": true,
+     "plan_dist_to_trap_outline": 0.0,
+     "trap_lowest_y_above": 35.508,
+     "vertical_clear_above_board": 124.808
+    },
+    {
+     "x": -87.7,
+     "z": 18.2,
+     "plan_dist_to_clamp_origin": 36.744,
+     "within_80": true,
+     "gap_to_stage_fixed_bbox": 17.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 137.148,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 74.231,
+     "under_trap_plan": true,
+     "plan_dist_to_trap_outline": 0.0,
+     "trap_lowest_y_above": 53.854,
+     "vertical_clear_above_board": 143.154
+    },
+    {
+     "x": -87.7,
+     "z": 43.2,
+     "plan_dist_to_clamp_origin": 59.462,
+     "within_80": true,
+     "gap_to_stage_fixed_bbox": 17.5,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 161.902,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 95.15,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 0.491,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    },
+    {
+     "x": -87.7,
+     "z": 68.2,
+     "plan_dist_to_clamp_origin": 83.495,
+     "within_80": false,
+     "gap_to_stage_fixed_bbox": 26.575,
+     "blocked_by_stage_3mm": false,
+     "gap_to_db9_bbox": 186.722,
+     "blocked_by_db9_5mm": false,
+     "under_beam_plan": false,
+     "plan_dist_to_beam": 117.244,
+     "under_trap_plan": false,
+     "plan_dist_to_trap_outline": 24.849,
+     "trap_lowest_y_above": null,
+     "vertical_clear_above_board": null
+    }
+   ],
+   "ring_top_height_table": [
+    {
+     "clamp_width_from_flank": 10.0,
+     "s_end": 70.0,
+     "ring_top_y": 107.387,
+     "height_above_board": 196.687
+    },
+    {
+     "clamp_width_from_flank": 15.0,
+     "s_end": 75.0,
+     "ring_top_y": 110.014,
+     "height_above_board": 199.314
+    },
+    {
+     "clamp_width_from_flank": 20.0,
+     "s_end": 80.0,
+     "ring_top_y": 112.642,
+     "height_above_board": 201.942
+    },
+    {
+     "clamp_width_from_flank": 25.0,
+     "s_end": 85.0,
+     "ring_top_y": 115.269,
+     "height_above_board": 204.569
+    },
+    {
+     "clamp_width_from_flank": 30.0,
+     "s_end": 90.0,
+     "ring_top_y": 117.897,
+     "height_above_board": 207.197
+    },
+    {
+     "clamp_width_from_flank": 40.0,
+     "s_end": 100.0,
+     "ring_top_y": 123.152,
+     "height_above_board": 212.452
+    },
+    {
+     "clamp_width_from_flank": 50.0,
+     "s_end": 110.0,
+     "ring_top_y": 128.406,
+     "height_above_board": 217.706
+    }
+   ],
+   "ring_outer_radius_used": 39.75,
+   "ring_top_formula": "y_top = y_axis(s_end) + R_ring * sqrt(1 - a_y^2) = y_axis(s_end) + 0.8508 * R_ring",
+   "trap_top_y": 121.6,
+   "trap_top_above_board": 210.9,
+   "collar_top_y": 101.069,
+   "ring_lowest_point_(phi=180)": [
+    {
+     "s": 60.0,
+     "point": [
+      -81.214,
+      34.493,
+      3.415
+     ],
+     "height_above_board": 123.793
+    },
+    {
+     "s": 75.0,
+     "point": [
+      -89.096,
+      42.376,
+      13.452
+     ],
+     "height_above_board": 131.676
+    },
+    {
+     "s": 90.0,
+     "point": [
+      -96.978,
+      50.258,
+      23.489
+     ],
+     "height_above_board": 139.558
+    }
+   ],
+   "ring_extreme_x_(phi=90, -x side)": [
+    {
+     "s": 60.0,
+     "point": [
+      -99.575,
+      68.313,
+      -37.564
+     ]
+    },
+    {
+     "s": 75.0,
+     "point": [
+      -107.457,
+      76.195,
+      -27.527
+     ]
+    },
+    {
+     "s": 90.0,
+     "point": [
+      -115.339,
+      84.077,
+      -17.49
+     ]
+    }
+   ],
+   "ring_note": "ring = disc of outer radius R_ring perpendicular to a; phi=180 (-u) is its lowest point, phi=90 (+v, horizontal) its -x extreme"
+  },
+  "clamp_band": {
+   "band_s": [
+    60.0,
+    90.0
+   ],
+   "envelope_r": [
+    31.75,
+    64.75
+   ],
+   "exact_min_distance_envelope_cylinder_to_parts": {
+    "top_slide s=-5": {
+     "node_min_distance": 74.613,
+     "node_solid": "top_slide#0",
+     "node_point": [
+      -66.7,
+      -59.3,
+      18.2
+     ]
+    },
+    "lens_a s=-5": {
+     "node_min_distance": 35.167,
+     "node_solid": "lens_a#0",
+     "node_point": [
+      -17.324,
+      17.324,
+      14.9
+     ]
+    },
+    "lens_b s=-5": {
+     "node_min_distance": 46.602,
+     "node_solid": "lens_b#0",
+     "node_point": [
+      -17.324,
+      17.324,
+      -2.573
+     ]
+    },
+    "stage_fixed": {
+     "node_min_distance": 88.004,
+     "node_solid": "stage_fixed#19",
+     "node_point": [
+      -54.613,
+      -70.3,
+      27.482
+     ]
+    },
+    "mirror": {
+     "node_min_distance": 92.011,
+     "node_solid": "mirror#0",
+     "node_point": [
+      22.313,
+      -19.749,
+      -4.541
+     ]
+    },
+    "evm": {
+     "node_min_distance": 61.684,
+     "node_solid": "Part__Feature080 dlplcr90evm_mech_ptc",
+     "node_point": [
+      -55.5,
+      82.45,
+      -105.6
+     ]
+    },
+    "db9": {
+     "node_min_distance": 138.055,
+     "node_solid": "db9#13",
+     "node_point": [
+      -64.233,
+      -47.886,
+      -123.048
+     ]
+    },
+    "llg": {
+     "node_min_distance": 125.319,
+     "node_solid": "llg#0",
+     "node_point": [
+      50.531,
+      -21.343,
+      -33.946
+     ]
+    },
+    "condenser": {
+     "node_min_distance": 108.838,
+     "node_solid": "condenser#0",
+     "node_point": [
+      33.733,
+      -17.575,
+      -26.54
+     ]
+    },
+    "top_slide s=+0": {
+     "node_min_distance": 74.625,
+     "node_solid": "top_slide#0",
+     "node_point": [
+      -66.584,
+      -59.3,
+      22.243
+     ]
+    },
+    "lens_a s=+0": {
+     "node_min_distance": 32.552,
+     "node_solid": "lens_a#0",
+     "node_point": [
+      -17.324,
+      17.324,
+      19.9
+     ]
+    },
+    "lens_b s=+0": {
+     "node_min_distance": 43.256,
+     "node_solid": "lens_b#0",
+     "node_point": [
+      -17.324,
+      17.324,
+      2.427
+     ]
+    },
+    "top_slide s=+25": {
+     "node_min_distance": 74.625,
+     "node_solid": "top_slide#0",
+     "node_point": [
+      -66.584,
+      -59.3,
+      22.243
+     ]
+    },
+    "lens_a s=+25": {
+     "node_min_distance": 28.798,
+     "node_solid": "lens_a#0",
+     "node_point": [
+      -17.324,
+      17.324,
+      34.173
+     ]
+    },
+    "lens_b s=+25": {
+     "node_min_distance": 29.789,
+     "node_solid": "lens_b#0",
+     "node_point": [
+      -17.324,
+      17.324,
+      27.427
+     ]
+    },
+    "offstate_beam_hull": 60.0,
+    "spreader_bbox_gap": 43.483,
+    "breadboard_gap_to_top_face": 102.523
+   },
+   "per_direction": [
+    {
+     "phi": 0,
+     "radial_dir": [
+      0.3246,
+      0.8508,
+      -0.4133
+     ],
+     "free_reach_from_barrel": "unbounded",
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": null,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 15,
+     "radial_dir": [
+      0.1099,
+      0.8218,
+      -0.559
+     ],
+     "free_reach_from_barrel": "unbounded",
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": null,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 30,
+     "radial_dir": [
+      -0.1122,
+      0.7368,
+      -0.6667
+     ],
+     "free_reach_from_barrel": "unbounded",
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": null,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 45,
+     "radial_dir": [
+      -0.3266,
+      0.6016,
+      -0.729
+     ],
+     "free_reach_from_barrel": "unbounded",
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": null,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 60,
+     "radial_dir": [
+      -0.5188,
+      0.4254,
+      -0.7415
+     ],
+     "free_reach_from_barrel": "unbounded",
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": null,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 75,
+     "radial_dir": [
+      -0.6757,
+      0.2202,
+      -0.7035
+     ],
+     "free_reach_from_barrel": "unbounded",
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": null,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 90,
+     "radial_dir": [
+      -0.7865,
+      0.0,
+      -0.6176
+     ],
+     "free_reach_from_barrel": "unbounded",
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": null,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 105,
+     "radial_dir": [
+      -0.8437,
+      -0.2202,
+      -0.4896
+     ],
+     "free_reach_from_barrel": 719.8,
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": 751.6,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 120,
+     "radial_dir": [
+      -0.8434,
+      -0.4254,
+      -0.3282
+     ],
+     "free_reach_from_barrel": 357.3,
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": 389.0,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 135,
+     "radial_dir": [
+      -0.7856,
+      -0.6016,
+      -0.1445
+     ],
+     "free_reach_from_barrel": 243.3,
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": 275.1,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 150,
+     "radial_dir": [
+      -0.6743,
+      -0.7368,
+      0.0491
+     ],
+     "free_reach_from_barrel": 192.9,
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": 224.6,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 165,
+     "radial_dir": [
+      -0.517,
+      -0.8218,
+      0.2393
+     ],
+     "free_reach_from_barrel": 169.6,
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": 201.4,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 180,
+     "radial_dir": [
+      -0.3246,
+      -0.8508,
+      0.4133
+     ],
+     "free_reach_from_barrel": 162.8,
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": 194.5,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 195,
+     "radial_dir": [
+      -0.1099,
+      -0.8218,
+      0.559
+     ],
+     "free_reach_from_barrel": 169.6,
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": 201.4,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 210,
+     "radial_dir": [
+      0.1122,
+      -0.7368,
+      0.6667
+     ],
+     "free_reach_from_barrel": 192.9,
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": 224.6,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 225,
+     "radial_dir": [
+      0.3266,
+      -0.6016,
+      0.729
+     ],
+     "free_reach_from_barrel": 243.3,
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": 275.1,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 240,
+     "radial_dir": [
+      0.5188,
+      -0.4254,
+      0.7415
+     ],
+     "free_reach_from_barrel": 357.3,
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": 389.0,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 255,
+     "radial_dir": [
+      0.6757,
+      -0.2202,
+      0.7035
+     ],
+     "free_reach_from_barrel": 719.8,
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": 751.6,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 270,
+     "radial_dir": [
+      0.7865,
+      -0.0,
+      0.6176
+     ],
+     "free_reach_from_barrel": "unbounded",
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": null,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 285,
+     "radial_dir": [
+      0.8437,
+      0.2202,
+      0.4896
+     ],
+     "free_reach_from_barrel": "unbounded",
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": null,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 300,
+     "radial_dir": [
+      0.8434,
+      0.4254,
+      0.3282
+     ],
+     "free_reach_from_barrel": "unbounded",
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": null,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 315,
+     "radial_dir": [
+      0.7856,
+      0.6016,
+      0.1445
+     ],
+     "free_reach_from_barrel": "unbounded",
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": null,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 330,
+     "radial_dir": [
+      0.6743,
+      0.7368,
+      -0.0491
+     ],
+     "free_reach_from_barrel": "unbounded",
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": null,
+     "free_25mm_beyond_8mm_wall": true
+    },
+    {
+     "phi": 345,
+     "radial_dir": [
+      0.517,
+      0.8218,
+      -0.2393
+     ],
+     "free_reach_from_barrel": "unbounded",
+     "nearest_part_node_r": null,
+     "breadboard_hit_r": null,
+     "free_25mm_beyond_8mm_wall": true
+    }
+   ],
+   "how": "envelope: solid cylinder r 64.75 over s 60.0..90.0 vs each part (all shifts): mesh-node distances, BRepExtrema for solids whose node distance is < 15 mm; per direction: part mesh nodes within s band +-3 mm and +-7.5 deg of the direction, plus the breadboard top plane"
+  }
+ }
+}

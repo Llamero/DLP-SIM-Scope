@@ -1,0 +1,3065 @@
+{
+ "source": {
+  "size": 4496752,
+  "sha256": "091c6d8e32e648b911b58a492eeb3df6e58992c91b76dc2495472dca7dcb11a9"
+ },
+ "code": "eca4aa52b2e12408f40004af30086234",
+ "topic": "mirror",
+ "seconds": 204.4,
+ "result": {
+  "topic": "mirror",
+  "label": "TL MPD139-P01",
+  "object": "Part__Feature495",
+  "frame_convention": "mount frame: origin O = centre dowel axis on the back plane; n = outward normal of the back plane (away from the body); u = toward the outer dowel; v = n x u; local coordinates (a, b, c) = ((p-O).u, (p-O).v, (p-O).n); angles atan2(b, a) = CCW as seen from behind (viewer on +n looking along -n)",
+  "body": {
+   "n_solids": 1,
+   "n_faces": 90,
+   "face_types": {
+    "bspline": 4,
+    "cylinder": 70,
+    "cone": 12,
+    "plane": 4
+   },
+   "volume_mm3": 9146.3789,
+   "area_mm2": 2944.7262,
+   "bbox_global": {
+    "x": [
+     8.3632,
+     41.6864
+    ],
+    "y": [
+     -41.0189,
+     -10.7673
+    ],
+    "z": [
+     -35.3687,
+     -4.5123
+    ]
+   },
+   "bbox_local_abc": {
+    "a": [
+     -12.7,
+     12.7
+    ],
+    "b": [
+     -12.7,
+     12.7
+    ],
+    "c": [
+     -31.4116,
+     2.593e-09
+    ]
+   },
+   "composition": {
+    "cylinder_body": "58 coaxial fragments of one cylinder r 12.700 (faces [14, 15, 16, 17]...)",
+    "back_flat": "face 71 (plane)",
+    "reflective_surface": "B-spline faces 1 and 72 (paraboloid, see reflective_surface)",
+    "rim_bevel": "B-spline ruled faces 0 and 73: a 0.05-0.25 mm bevel between paraboloid and cylinder",
+    "other_flats": "only the bottoms of the recess and of the two dowel holes (no side flats)",
+    "chamfers": "none on the back edge or on bore mouths; only the front rim bevel",
+    "side_holes": "none (no bore except the 6 axial ones in the back)"
+   },
+   "cylinder": {
+    "how": "cylinder faces r = 12.7, is_hole False, all coaxial",
+    "diameter_mm": 25.4,
+    "axis_dir_global": [
+     0.2876,
+     -0.2876,
+     0.9135
+    ],
+    "axis_point_global": [
+     29.523,
+     -28.8555,
+     -9.6779
+    ],
+    "centre_dowel_offset_from_axis_mm": 5.631e-09,
+    "axis_angle_to_back_normal_deg": 0.0,
+    "side_length_below_back_plane_mm": {
+     "+u (thin side, toward the outer dowel)": 6.3426,
+     "-u (thick side)": 31.32,
+     "+v": 18.7767,
+     "-v": 18.7767
+    }
+   },
+   "back_plane": {
+    "face": 71,
+    "how": "largest planar face, surface_info normal (out of material)",
+    "point_global": [
+     29.523,
+     -28.8555,
+     -9.6779
+    ],
+    "outward_normal_global": [
+     0.2876,
+     -0.2876,
+     0.9135
+    ],
+    "area_mm2": 358.4995,
+    "outline": "outer circle D 25.400 centred on the body axis (= O); inner boundaries: the recess D 12.700, the outer dowel D 3.188, three tapped holes D 2.261, three dimples D 0.800",
+    "boundary_circles_local": [
+     {
+      "type": "Circle",
+      "centre_local": [
+       -9.525,
+       0.0,
+       1.441e-09
+      ],
+      "radius": 1.1303
+     },
+     {
+      "type": "Circle",
+      "centre_local": [
+       4.7625,
+       8.2489,
+       0.0
+      ],
+      "radius": 1.1303
+     },
+     {
+      "type": "Circle",
+      "centre_local": [
+       4.7625,
+       -8.2489,
+       -1.594e-09
+      ],
+      "radius": 1.1303
+     },
+     {
+      "type": "Circle",
+      "centre_local": [
+       -5.9073,
+       -7.4719,
+       0.0
+      ],
+      "radius": 0.4
+     },
+     {
+      "type": "Circle",
+      "centre_local": [
+       -7.8024,
+       5.4633,
+       1.62e-09
+      ],
+      "radius": 0.4
+     },
+     {
+      "type": "Circle",
+      "centre_local": [
+       -7.8024,
+       -5.4633,
+       1.058e-09
+      ],
+      "radius": 0.4
+     },
+     {
+      "type": "Circle",
+      "centre_local": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "radius": 6.35
+     },
+     {
+      "type": "Circle",
+      "centre_local": [
+       9.525,
+       0.0,
+       -1.441e-09
+      ],
+      "radius": 1.594
+     },
+     {
+      "type": "Circle",
+      "centre_local": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "radius": 12.7
+     }
+    ]
+   },
+   "other_planar_faces": [
+    {
+     "face": 75,
+     "c_local": -3.18,
+     "area_mm2": 7.9823
+    },
+    {
+     "face": 76,
+     "c_local": -0.64,
+     "area_mm2": 118.6946
+    },
+    {
+     "face": 78,
+     "c_local": -3.18,
+     "area_mm2": 7.9823
+    }
+   ]
+  },
+  "reflective_surface": {
+   "faces": {
+    "reflective_bspline": [
+     1,
+     72
+    ],
+    "rim_bevel_bspline": [
+     0,
+     73
+    ]
+   },
+   "reflective_area_mm2": 701.5805,
+   "bevel_area_mm2": 19.4782,
+   "fit_points": 380,
+   "fit_paraboloid_axis_parallel_n": {
+    "model": "c = q (a^2+b^2) + p1 a + p2 b + p0  (mount-frame coordinates a, b, c)",
+    "q": -0.006562,
+    "p1": 1.0,
+    "p2": -8.296e-08,
+    "p0": -17.9417,
+    "rms_residual_mm": 6.132e-06,
+    "max_abs_residual_mm": 5.601e-05,
+    "parent_focal_length_mm": 38.1001,
+    "vertex_local": [
+     76.2002,
+     -6.322e-06,
+     20.1584
+    ],
+    "vertex_global": [
+     108.0025,
+     -34.6699,
+     -14.1495
+    ],
+    "focus_local": [
+     76.2002,
+     -6.322e-06,
+     -17.9417
+    ],
+    "focus_global": [
+     97.0447,
+     -23.7121,
+     -48.9557
+    ],
+    "off_axis_distance_mm": 76.2002
+   },
+   "fit_general_quadric": {
+    "coeffs_a2_b2_ab_a_b_1": [
+     -0.006562,
+     -0.006562,
+     9.571e-09,
+     1.0,
+     -8.466e-08,
+     -17.9417
+    ],
+    "rms_residual_mm": 6.114e-06,
+    "note": "a2 = b2 and ab = 0 would mean a paraboloid of revolution with axis parallel to n"
+   },
+   "aperture_centre": {
+    "how": "body-cylinder axis (through O along -n) intersected with the reflective B-spline face (BRepIntCurveSurface)",
+    "global": [
+     24.3629,
+     -23.6953,
+     -26.0684
+    ],
+    "local": [
+     0.0,
+     0.0,
+     -17.9417
+    ],
+    "depth_below_back_plane_mm": 17.9417,
+    "face": 72,
+    "surface_normal_global_cad": [
+     0.4711,
+     0.2032,
+     -0.8584
+    ],
+    "surface_normal_global_fit": [
+     0.4711,
+     0.2032,
+     -0.8584
+    ],
+    "normal_angle_cad_vs_fit_deg": 3.52e-06
+   },
+   "optical_axes": {
+    "collimated_side_dir_global": [
+     -0.2876,
+     0.2876,
+     -0.9135
+    ],
+    "collimated_side_note": "collimated beam axis = body axis; light on this side travels along -n away from the mirror (or +n toward it). Parent paraboloid axis is parallel to n.",
+    "focus_side_dir_global_reflection_law": [
+     0.9538,
+     -0.0002193,
+     -0.3004
+    ],
+    "focus_side_dir_global_fit": [
+     0.9538,
+     -0.0002194,
+     -0.3004
+    ],
+    "angle_reflection_law_vs_fit_deg": 4.978e-06,
+    "deflection_angle_deg": 90.0,
+    "reflected_focal_length_mm": 76.2002,
+    "focus_side_dir_local": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "rim_local_c_range": [
+    -31.4116,
+    -6.3425
+   ],
+   "rim_thin_side_local": [
+    12.649,
+    0.0,
+    -6.3425
+   ],
+   "rim_thick_side_local": [
+    -12.4524,
+    4.251e-09,
+    -31.4116
+   ]
+  },
+  "holes": [
+   {
+    "faces": [
+     2,
+     88
+    ],
+    "centre_on_back_plane_global": [
+     20.4378,
+     -28.8534,
+     -6.817
+    ],
+    "centre_local_ab": [
+     -9.525,
+     0.0
+    ],
+    "axis_dir_global": [
+     0.2876,
+     -0.2876,
+     0.9135
+    ],
+    "modelled_diameter_mm": 2.2606,
+    "mouth_c_mm": 1.552e-09,
+    "full_diameter_depth_mm": 6.35,
+    "deepest_point_depth_mm": 7.0292,
+    "bottom": "drill point 118.0 deg included",
+    "blind": true,
+    "material_exit_along_axis_c_mm": -28.062,
+    "material_below_deepest_point_mm": 21.0328,
+    "chamfer_at_mouth": "none (no cone/torus coaxial with the bore at the mouth)",
+    "bolt_circle_radius_mm": 9.525,
+    "angle_deg": 180.0,
+    "class": "#4-40 tapped (modelled at tap-drill diameter, thread not modelled)"
+   },
+   {
+    "faces": [
+     11,
+     79
+    ],
+    "centre_on_back_plane_global": [
+     29.523,
+     -28.8555,
+     -9.6779
+    ],
+    "centre_local_ab": [
+     0.0,
+     0.0
+    ],
+    "axis_dir_global": [
+     0.2876,
+     -0.2876,
+     0.9135
+    ],
+    "modelled_diameter_mm": 3.188,
+    "mouth_c_mm": -0.64,
+    "full_diameter_depth_mm": 2.54,
+    "deepest_point_depth_mm": 3.18,
+    "bottom": "flat",
+    "blind": true,
+    "material_exit_along_axis_c_mm": -17.9417,
+    "material_below_deepest_point_mm": 14.7617,
+    "chamfer_at_mouth": "none (no cone/torus coaxial with the bore at the mouth)",
+    "bolt_circle_radius_mm": 0.0,
+    "angle_deg": null,
+    "class": "dowel (centre)"
+   },
+   {
+    "faces": [
+     12,
+     77
+    ],
+    "centre_on_back_plane_global": [
+     29.523,
+     -28.8555,
+     -9.6779
+    ],
+    "centre_local_ab": [
+     0.0,
+     0.0
+    ],
+    "axis_dir_global": [
+     0.2876,
+     -0.2876,
+     0.9135
+    ],
+    "modelled_diameter_mm": 12.7,
+    "mouth_c_mm": 1.553e-09,
+    "full_diameter_depth_mm": 0.64,
+    "deepest_point_depth_mm": 0.64,
+    "bottom": "flat",
+    "blind": true,
+    "material_exit_along_axis_c_mm": -17.9417,
+    "material_below_deepest_point_mm": 17.3017,
+    "chamfer_at_mouth": "none (no cone/torus coaxial with the bore at the mouth)",
+    "bolt_circle_radius_mm": 1.249e-09,
+    "angle_deg": null,
+    "class": "central recess (counterbore-like pocket, not a hole)"
+   },
+   {
+    "faces": [
+     6,
+     84
+    ],
+    "centre_on_back_plane_global": [
+     33.3514,
+     -36.7569,
+     -13.3707
+    ],
+    "centre_local_ab": [
+     4.7625,
+     -8.2489
+    ],
+    "axis_dir_global": [
+     0.2876,
+     -0.2876,
+     0.9135
+    ],
+    "modelled_diameter_mm": 2.2606,
+    "mouth_c_mm": -1.706e-09,
+    "full_diameter_depth_mm": 6.35,
+    "deepest_point_depth_mm": 7.0292,
+    "bottom": "drill point 118.0 deg included",
+    "blind": true,
+    "material_exit_along_axis_c_mm": -13.7745,
+    "material_below_deepest_point_mm": 6.7453,
+    "chamfer_at_mouth": "none (no cone/torus coaxial with the bore at the mouth)",
+    "bolt_circle_radius_mm": 9.525,
+    "angle_deg": 300.0,
+    "class": "#4-40 tapped (modelled at tap-drill diameter, thread not modelled)"
+   },
+   {
+    "faces": [
+     4,
+     86
+    ],
+    "centre_on_back_plane_global": [
+     34.7798,
+     -20.9562,
+     -8.846
+    ],
+    "centre_local_ab": [
+     4.7625,
+     8.2489
+    ],
+    "axis_dir_global": [
+     0.2876,
+     -0.2876,
+     0.9135
+    ],
+    "modelled_diameter_mm": 2.2606,
+    "mouth_c_mm": 0.0,
+    "full_diameter_depth_mm": 6.35,
+    "deepest_point_depth_mm": 7.0292,
+    "bottom": "drill point 118.0 deg included",
+    "blind": true,
+    "material_exit_along_axis_c_mm": -13.7745,
+    "material_below_deepest_point_mm": 6.7453,
+    "chamfer_at_mouth": "none (no cone/torus coaxial with the bore at the mouth)",
+    "bolt_circle_radius_mm": 9.525,
+    "angle_deg": 60.0,
+    "class": "#4-40 tapped (modelled at tap-drill diameter, thread not modelled)"
+   },
+   {
+    "faces": [
+     13,
+     74
+    ],
+    "centre_on_back_plane_global": [
+     38.6082,
+     -28.8576,
+     -12.5388
+    ],
+    "centre_local_ab": [
+     9.525,
+     0.0
+    ],
+    "axis_dir_global": [
+     0.2876,
+     -0.2876,
+     0.9135
+    ],
+    "modelled_diameter_mm": 3.188,
+    "mouth_c_mm": -1.33e-09,
+    "full_diameter_depth_mm": 3.18,
+    "deepest_point_depth_mm": 3.18,
+    "bottom": "flat",
+    "blind": true,
+    "material_exit_along_axis_c_mm": -9.012,
+    "material_below_deepest_point_mm": 5.832,
+    "chamfer_at_mouth": "none (no cone/torus coaxial with the bore at the mouth)",
+    "bolt_circle_radius_mm": 9.525,
+    "angle_deg": 0.0,
+    "class": "dowel (outer)"
+   }
+  ],
+  "dimples": [
+   {
+    "faces": [
+     10,
+     80
+    ],
+    "semi_angle_deg": 45.0,
+    "mouth_diameter_mm": 0.8,
+    "depth_mm": 0.4,
+    "centre_local_ab": [
+     -7.8024,
+     -5.4633
+    ],
+    "centre_global": [
+     21.6078,
+     -34.0863,
+     -8.8328
+    ],
+    "radius_from_O_mm": 9.525,
+    "angle_deg": 215.0
+   },
+   {
+    "faces": [
+     9,
+     81
+    ],
+    "semi_angle_deg": 45.0,
+    "mouth_diameter_mm": 0.8,
+    "depth_mm": 0.4,
+    "centre_local_ab": [
+     -7.8024,
+     5.4633
+    ],
+    "centre_global": [
+     22.5539,
+     -23.6213,
+     -5.836
+    ],
+    "radius_from_O_mm": 9.525,
+    "angle_deg": 145.0
+   },
+   {
+    "faces": [
+     8,
+     82
+    ],
+    "semi_angle_deg": 45.0,
+    "mouth_diameter_mm": 0.8,
+    "depth_mm": 0.4,
+    "centre_local_ab": [
+     -5.9073,
+     -7.4719
+    ],
+    "centre_global": [
+     23.2415,
+     -36.0104,
+     -9.9529
+    ],
+    "radius_from_O_mm": 9.525,
+    "angle_deg": 231.67
+   }
+  ],
+  "bolt_circle": {
+   "tapped_radii_mm": [
+    9.525,
+    9.525,
+    9.525
+   ],
+   "tapped_angles_deg": [
+    60.0,
+    180.0,
+    300.0
+   ],
+   "outer_dowel_radius_mm": [
+    9.525
+   ],
+   "convention": "origin = centre dowel axis on the back plane; 0 deg = toward the outer dowel; positive = counter-clockwise as seen from behind (viewer on +n looking along -n), i.e. right-handed about n",
+   "pairwise_spacing_mm": [
+    16.4978,
+    16.4978,
+    16.4978
+   ],
+   "dimple_angles_deg": [
+    215.0,
+    145.0,
+    231.67
+   ]
+  },
+  "mount_frame": {
+   "origin_global": [
+    29.523,
+    -28.8555,
+    -9.6779
+   ],
+   "n": [
+    0.2876,
+    -0.2876,
+    0.9135
+   ],
+   "u": [
+    0.9538,
+    -0.0002193,
+    -0.3004
+   ],
+   "v": [
+    0.0866,
+    0.9577,
+    0.2743
+   ],
+   "n_angles_to_global_axes_deg": [
+    73.2853,
+    106.7147,
+    24.0
+   ],
+   "u_angles_to_global_axes_deg": [
+    17.479,
+    90.0126,
+    107.479
+   ],
+   "v_angles_to_global_axes_deg": [
+    85.0328,
+    16.7147,
+    74.0819
+   ],
+   "n_elevation_above_horizontal_deg": -16.7147,
+   "n_azimuth_in_XZ_from_+Z_toward_+X_deg": 17.4753,
+   "u_elevation_above_horizontal_deg": -0.0126,
+   "origin_height_above_board_top_mm": 60.4445,
+   "board_top_y_from_cad": -89.3
+  },
+  "optics_crosscheck": {
+   "condenser_axis_minimal": {
+    "point_flat_face_centroid": [
+     42.8385,
+     -23.3666,
+     -33.049
+    ],
+    "dir_flat_to_dome": [
+     -0.954,
+     -0.0002211,
+     0.2997
+    ],
+    "outer_radius": 12.7003,
+    "t_range_mm": [
+     -0.5809,
+     13.4191
+    ],
+    "flat_face_plane_fit_rms_mm": 0.348,
+    "faces_t_r_ranges": {
+     "0": {
+      "t_range": [
+       -0.5809,
+       0.5913
+      ],
+      "r_range": [
+       0.0008269,
+       12.7003
+      ],
+      "area_mm2": 510.9686
+     },
+     "1": {
+      "t_range": [
+       1.9804,
+       13.4191
+      ],
+      "r_range": [
+       0.0108,
+       12.7014
+      ],
+      "area_mm2": 827.8886
+     },
+     "2": {
+      "t_range": [
+       0.5704,
+       2.0013
+      ],
+      "r_range": [
+       12.6983,
+       12.7014
+      ],
+      "area_mm2": 112.5212
+     }
+    },
+    "how": "SVD plane fit of the flattest condenser face; cross-check only (topic condenser_llg)"
+   },
+   "angle_focus_side_ray_vs_condenser_axis_deg": 0.0472,
+   "focus_side_ray_to_condenser_axis_min_distance_mm": 0.8739,
+   "fit_focus_t_on_condenser_axis_mm": -56.4817,
+   "fit_focus_distance_from_condenser_axis_mm": 1.1279,
+   "aperture_centre_t_on_condenser_axis_mm": 19.7185,
+   "collimated_axis_closest_approach_to_global_Z_axis_mm": 0.472,
+   "collimated_axis_point_nearest_Z_axis_global": [
+    0.3338,
+    0.3338,
+    -102.3939
+   ],
+   "collimated_axis_angle_to_global_Z_deg": 24.0
+  },
+  "proximity": {
+   "condenser": {
+    "with": "condenser",
+    "min_distance_mm": 2.0951,
+    "closest_point_on_mirror": [
+     35.4427,
+     -26.1455,
+     -21.0103
+    ],
+    "closest_point_on_other": [
+     36.3119,
+     -25.6937,
+     -22.8623
+    ],
+    "closest_point_on_mirror_local": [
+     9.0495,
+     0.0,
+     -9.4295
+    ],
+    "how": "BRepExtrema between the shells (no inside test), per solid with bbox pruning",
+    "method2_mesh_node_pairs": {
+     "min_mm": 2.0966,
+     "mirror_node": [
+      35.2145,
+      -26.0975,
+      -21.1059
+     ],
+     "other_node": [
+      36.1004,
+      -25.6488,
+      -22.9524
+     ],
+     "nodes": [
+      12870,
+      17863
+     ],
+     "deflection_mm": 0.005
+    },
+    "method3_analytic_samples_projected": {
+     "samples": 94047,
+     "min_mm": 2.0955
+    },
+    "overlap_volume_mm3": 0.0,
+    "point_sampling": {
+     "points": 770,
+     "grid": "9x9x9 at 0.1 mm round the midpoint + 41 on the closest-point segment; mirror by the analytic model, other part by the 3-way vote",
+     "in_mirror": 0,
+     "near_mirror_boundary": 0,
+     "in_other": 0,
+     "in_both": 0
+    },
+    "closest_point_on_condenser_cyl_coords": {
+     "t_mm_from_flat_face_toward_dome": 9.28,
+     "r_mm_from_axis": 8.1033,
+     "condenser_t_range_mm": [
+      -0.5809,
+      13.4191
+     ]
+    },
+    "condenser_face_of_closest_point": 1,
+    "mirror_region_of_closest_point": "reflective surface (a 9.050, b 0.000, r 9.050 from the body axis)"
+   },
+   "condenser_interface": {
+    "envelope_r0_to_12.7": {
+     "boolean_volume_mm3": 218.5081,
+     "mirror_t_range_mm": [
+      7.1363,
+      13.4191
+     ],
+     "azimuth_range_deg_from_up_about_axis": [
+      -166.172,
+      -47.1487
+     ],
+     "montecarlo_volume_mm3": 220.1478,
+     "montecarlo_points": 60000,
+     "montecarlo_t_range_mm": [
+      7.4081,
+      13.4178
+     ]
+    },
+    "annulus_r12.7_to_15.7": {
+     "boolean_volume_mm3": 326.8059,
+     "mirror_t_range_mm": [
+      7.0107,
+      13.4191
+     ],
+     "azimuth_range_deg_from_up_about_axis": [
+      -166.1083,
+      -47.1951
+     ],
+     "montecarlo_volume_mm3": 320.5812,
+     "montecarlo_points": 60000,
+     "montecarlo_t_range_mm": [
+      7.0306,
+      13.4178
+     ]
+    },
+    "annulus_r12.7_to_20": {
+     "boolean_volume_mm3": 710.6272,
+     "mirror_t_range_mm": [
+      7.0122,
+      13.4191
+     ],
+     "azimuth_range_deg_from_up_about_axis": [
+      -166.1083,
+      -47.1951
+     ],
+     "montecarlo_volume_mm3": 703.2599,
+     "montecarlo_points": 60000,
+     "montecarlo_t_range_mm": [
+      7.0306,
+      13.4178
+     ]
+    }
+   },
+   "lens_b@s=-5": {
+    "min_distance_mm": 1.1585,
+    "closest_point_on_mirror": [
+     18.3006,
+     -17.8415,
+     -13.7714
+    ],
+    "closest_point_on_lens": [
+     17.5428,
+     -17.1027,
+     -13.3002
+    ],
+    "closest_point_on_mirror_local": [
+     -9.4771,
+     8.4542,
+     -10.1349
+    ],
+    "mirror_region": "cylindrical body (a -9.477, b 8.454, c -10.135)",
+    "overlap_volume_mm3": 0.0
+   },
+   "lens_b@s=+0": {
+    "min_distance_mm": 3.1921,
+    "closest_point_on_mirror": [
+     19.6193,
+     -19.1502,
+     -9.5985
+    ],
+    "closest_point_on_lens": [
+     17.5324,
+     -17.1133,
+     -8.3002
+    ],
+    "closest_point_on_mirror_local": [
+     -9.4725,
+     8.4595,
+     -5.5671
+    ],
+    "mirror_region": "cylindrical body (a -9.472, b 8.459, c -5.567)"
+   },
+   "lens_b@s=+25": {
+    "min_distance_mm": 21.8357,
+    "closest_point_on_mirror": [
+     21.2718,
+     -20.6992,
+     -4.5124
+    ],
+    "closest_point_on_lens": [
+     17.5588,
+     -17.0862,
+     16.6998
+    ],
+    "closest_point_on_mirror_local": [
+     -9.4235,
+     8.5139,
+     0.0
+    ],
+    "mirror_region": "cylindrical body (a -9.424, b 8.514, c -0.000)"
+   },
+   "lens_a@s=-5": {
+    "min_distance_mm": 10.1134,
+    "closest_point_on_mirror": [
+     21.2488,
+     -20.7224,
+     -4.5125
+    ],
+    "closest_point_on_lens": [
+     17.54,
+     -17.1055,
+     4.1733
+    ],
+    "closest_point_on_mirror_local": [
+     -9.4454,
+     8.4897,
+     0.0
+    ],
+    "mirror_region": "cylindrical body (a -9.445, b 8.490, c -0.000)"
+   },
+   "lens_a@s=+0": {
+    "min_distance_mm": 14.6335,
+    "closest_point_on_mirror": [
+     21.2602,
+     -20.7109,
+     -4.5125
+    ],
+    "closest_point_on_lens": [
+     17.5493,
+     -17.0959,
+     9.1733
+    ],
+    "closest_point_on_mirror_local": [
+     -9.4346,
+     8.5017,
+     0.0
+    ],
+    "mirror_region": "cylindrical body (a -9.435, b 8.502, c -0.000)"
+   },
+   "lens_a@s=+25": {
+    "min_distance_mm": 38.8875,
+    "closest_point_on_mirror": [
+     21.2757,
+     -20.6952,
+     -4.5124
+    ],
+    "closest_point_on_lens": [
+     15.561,
+     -15.1364,
+     33.5491
+    ],
+    "closest_point_on_mirror_local": [
+     -9.4198,
+     8.5181,
+     0.0
+    ],
+    "mirror_region": "cylindrical body (a -9.420, b 8.518, c 0.000)"
+   },
+   "lens_b_min_over_s_-5_to_0": {
+    "min_distance_mm": 1.1585,
+    "at_s": -5.0
+   },
+   "llg": {
+    "min_distance_mm": 17.8819,
+    "closest_point_on_mirror": [
+     39.7626,
+     -27.0475,
+     -19.2751
+    ],
+    "closest_point_on_other": [
+     50.8241,
+     -24.1175,
+     -33.0164
+    ],
+    "solid_index": 0
+   },
+   "top_slide": {
+    "min_distance_mm": 19.7398,
+    "closest_point_on_mirror": [
+     24.9715,
+     -40.4997,
+     -11.9109
+    ],
+    "closest_point_on_other": [
+     19.0976,
+     -59.3453,
+     -11.9109
+    ],
+    "solid_index": 0
+   },
+   "stage_fixed": {
+    "min_distance_mm": 34.9843,
+    "closest_point_on_mirror": [
+     22.9492,
+     -39.6405,
+     -11.0037
+    ],
+    "closest_point_on_other": [
+     6.1,
+     -70.3,
+     -11.0037
+    ],
+    "solid_index": 0
+   },
+   "trap": {
+    "min_distance_mm": 48.7336,
+    "closest_point_on_mirror": [
+     11.3193,
+     -13.9971,
+     -31.509
+    ],
+    "closest_point_on_other": [
+     -22.4439,
+     21.0925,
+     -29.5767
+    ],
+    "solid_index": 0
+   },
+   "evm": {
+    "min_distance_mm": 62.6777,
+    "closest_point_on_mirror": [
+     8.8119,
+     -22.8349,
+     -35.238
+    ],
+    "closest_point_on_other": [
+     8.8119,
+     -15.494,
+     -97.4843
+    ],
+    "solid_index": 189
+   },
+   "spreader": {
+    "min_distance_mm": 71.0189,
+    "closest_point_on_mirror": [
+     8.5941,
+     -21.2943,
+     -34.9926
+    ],
+    "closest_point_on_other": [
+     8.5941,
+     -7.28,
+     -104.615
+    ],
+    "solid_index": 4
+   },
+   "db9": {
+    "min_distance_mm": 109.1083,
+    "closest_point_on_mirror": [
+     9.2707,
+     -25.0032,
+     -35.2305
+    ],
+    "closest_point_on_other": [
+     -50.7706,
+     -49.1558,
+     -123.0731
+    ],
+    "solid_index": 13
+   },
+   "breadboard": {
+    "min_distance_mm": 48.2811,
+    "closest_point_on_mirror": [
+     28.4262,
+     -41.0189,
+     -13.1619
+    ],
+    "closest_point_on_other": [
+     28.4262,
+     -89.3,
+     -13.1619
+    ],
+    "solid_index": 0
+   },
+   "note": "distances are shell-to-shell (BRepExtrema), per solid with bbox pruning; the solid-to-solid call gave false 0.000 for top_slide and stage_fixed (classifier artefact, see mirror.md)"
+  },
+  "room": {
+   "behind_boolean": {
+    "R=12.7": {
+     "parts_met_within_300mm": {},
+     "moving_parts_over_travel_2p5mm_steps": {
+      "top_slide": {
+       "min_first_contact_c_mm": null,
+       "at_s": null
+      },
+      "lens_a": {
+       "min_first_contact_c_mm": null,
+       "at_s": null
+      },
+      "lens_b": {
+       "min_first_contact_c_mm": null,
+       "at_s": null
+      }
+     }
+    },
+    "R=20.0": {
+     "parts_met_within_300mm": {
+      "lens_b@s=+0": {
+       "first_contact_c_mm": -1e-07,
+       "overlap_volume_in_corridor_mm3": 18.5886
+      }
+     },
+     "moving_parts_over_travel_2p5mm_steps": {
+      "top_slide": {
+       "min_first_contact_c_mm": null,
+       "at_s": null
+      },
+      "lens_a": {
+       "min_first_contact_c_mm": null,
+       "at_s": null
+      },
+      "lens_b": {
+       "min_first_contact_c_mm": -1e-07,
+       "at_s": 5.0
+      }
+     }
+    },
+    "R=30.0": {
+     "parts_met_within_300mm": {
+      "lens_a@s=-5": {
+       "first_contact_c_mm": -1e-07,
+       "overlap_volume_in_corridor_mm3": 1669.7437
+      },
+      "lens_b@s=+0": {
+       "first_contact_c_mm": -1e-07,
+       "overlap_volume_in_corridor_mm3": 698.389
+      },
+      "lens_a@s=+0": {
+       "first_contact_c_mm": 5.4821,
+       "overlap_volume_in_corridor_mm3": 991.9833
+      },
+      "lens_b@s=+25": {
+       "first_contact_c_mm": 15.192,
+       "overlap_volume_in_corridor_mm3": 240.7476
+      },
+      "top_slide@s=-5": {
+       "first_contact_c_mm": 16.9119,
+       "overlap_volume_in_corridor_mm3": 50.7765
+      },
+      "top_slide@s=+0": {
+       "first_contact_c_mm": 16.9119,
+       "overlap_volume_in_corridor_mm3": 54.9509
+      },
+      "top_slide@s=+25": {
+       "first_contact_c_mm": 16.9119,
+       "overlap_volume_in_corridor_mm3": 56.015
+      }
+     },
+     "moving_parts_over_travel_2p5mm_steps": {
+      "top_slide": {
+       "min_first_contact_c_mm": 16.9119,
+       "at_s": -5.0
+      },
+      "lens_a": {
+       "min_first_contact_c_mm": -1e-07,
+       "at_s": -5.0
+      },
+      "lens_b": {
+       "min_first_contact_c_mm": -1e-07,
+       "at_s": -2.5
+      }
+     }
+    }
+   },
+   "behind_rays_R12.7": {
+    "rays": 61,
+    "by_shift": {
+     "s=-5": {
+      "min_free_c_mm": null,
+      "part": null,
+      "ray_start_ab": null
+     },
+     "s=+0": {
+      "min_free_c_mm": null,
+      "part": null,
+      "ray_start_ab": null
+     },
+     "s=+25": {
+      "min_free_c_mm": null,
+      "part": null,
+      "ray_start_ab": null
+     }
+    }
+   },
+   "sideways_swept_footprint": {
+    "behind_back_plane_c0_to_20": {
+     "+u": {},
+     "-u": {
+      "lens_b@min_over_travel": {
+       "travel_until_contact_mm": 8.167,
+       "contact_point_local": [
+        -16.1838,
+        9.8499,
+        0.0
+       ],
+       "contact_point_global": [
+        14.9393,
+        -19.4182,
+        -2.1155
+       ],
+       "at_s": 2.5
+      },
+      "lens_b@s=+0": {
+       "travel_until_contact_mm": 8.1709,
+       "contact_point_local": [
+        -16.3816,
+        9.6889,
+        0.0
+       ],
+       "contact_point_global": [
+        14.7367,
+        -19.5724,
+        -2.1003
+       ]
+      },
+      "lens_a@min_over_travel": {
+       "travel_until_contact_mm": 12.2397,
+       "contact_point_local": [
+        -19.8387,
+        10.1757,
+        5.5845
+       ],
+       "contact_point_global": [
+        13.0876,
+        -20.7115,
+        4.1733
+       ],
+       "at_s": -5.0
+      },
+      "lens_a@s=-5": {
+       "travel_until_contact_mm": 12.2397,
+       "contact_point_local": [
+        -19.8387,
+        10.1757,
+        5.5845
+       ],
+       "contact_point_global": [
+        13.0876,
+        -20.7115,
+        4.1733
+       ]
+      },
+      "lens_a@s=+0": {
+       "travel_until_contact_mm": 15.7626,
+       "contact_point_local": [
+        -22.994,
+        10.4401,
+        9.9408
+       ],
+       "contact_point_global": [
+        11.3537,
+        -21.7105,
+        9.1733
+       ]
+      },
+      "lens_b@s=+25": {
+       "travel_until_contact_mm": 21.64,
+       "contact_point_local": [
+        -27.4252,
+        11.3058,
+        16.4628
+       ],
+       "contact_point_global": [
+        9.0778,
+        -22.7562,
+        16.6998
+       ]
+      }
+     },
+     "+v": {
+      "lens_b@min_over_travel": {
+       "travel_until_contact_mm": 9.6405,
+       "contact_point_local": [
+        -11.108,
+        15.797,
+        0.0
+       ],
+       "contact_point_global": [
+        20.2957,
+        -13.7235,
+        -2.009
+       ],
+       "at_s": 5.0
+      },
+      "lens_b@s=+0": {
+       "travel_until_contact_mm": 9.6405,
+       "contact_point_local": [
+        -11.108,
+        15.7969,
+        0.0
+       ],
+       "contact_point_global": [
+        20.2956,
+        -13.7236,
+        -2.009
+       ]
+      },
+      "lens_a@min_over_travel": {
+       "travel_until_contact_mm": 14.7365,
+       "contact_point_local": [
+        -11.3594,
+        20.4157,
+        5.2981
+       ],
+       "contact_point_global": [
+        21.9795,
+        -10.8236,
+        4.1733
+       ],
+       "at_s": -5.0
+      },
+      "lens_a@s=-5": {
+       "travel_until_contact_mm": 14.7365,
+       "contact_point_local": [
+        -11.3594,
+        20.4157,
+        5.2981
+       ],
+       "contact_point_global": [
+        21.9795,
+        -10.8236,
+        4.1733
+       ]
+      },
+      "lens_a@s=+0": {
+       "travel_until_contact_mm": 19.686,
+       "contact_point_local": [
+        -11.9674,
+        23.937,
+        9.5142
+       ],
+       "contact_point_global": [
+        22.9171,
+        -8.6636,
+        9.1733
+       ]
+      }
+     },
+     "-v": {
+      "top_slide@min_over_travel": {
+       "travel_until_contact_mm": 21.9039,
+       "contact_point_local": [
+        -7.6673,
+        -32.0282,
+        0.0
+       ],
+       "contact_point_global": [
+        19.4365,
+        -59.5288,
+        -16.1591
+       ],
+       "at_s": -5.0
+      },
+      "top_slide@s=-5": {
+       "travel_until_contact_mm": 21.9039,
+       "contact_point_local": [
+        -7.6673,
+        -32.0282,
+        0.0
+       ],
+       "contact_point_global": [
+        19.4365,
+        -59.5288,
+        -16.1591
+       ]
+      },
+      "top_slide@s=+0": {
+       "travel_until_contact_mm": 21.9039,
+       "contact_point_local": [
+        -7.6673,
+        -32.0282,
+        0.0
+       ],
+       "contact_point_global": [
+        19.4365,
+        -59.5288,
+        -16.1591
+       ]
+      },
+      "top_slide@s=+25": {
+       "travel_until_contact_mm": 21.9039,
+       "contact_point_local": [
+        -7.6673,
+        -32.0282,
+        0.0
+       ],
+       "contact_point_global": [
+        19.4365,
+        -59.5288,
+        -16.1591
+       ]
+      },
+      "stage_fixed": {
+       "travel_until_contact_mm": 41.1822,
+       "contact_point_local": [
+        -5.4124,
+        -52.6711,
+        0.0
+       ],
+       "contact_point_global": [
+        19.8,
+        -79.3,
+        -22.498
+       ]
+      },
+      "breadboard": {
+       "travel_until_contact_mm": 45.0415,
+       "contact_point_local": [
+        3.9725,
+        -57.1042,
+        20.0
+       ],
+       "contact_point_global": [
+        34.1199,
+        -89.3,
+        -8.2618
+       ]
+      }
+     }
+    },
+    "beside_body_c-31.412_to_0": {
+     "+u": {
+      "condenser": {
+       "travel_until_contact_mm": 0.0,
+       "contact_point_local": [
+        10.1077,
+        -7.6892,
+        -17.7728
+       ],
+       "contact_point_global": [
+        33.3867,
+        -31.1105,
+        -31.0589
+       ]
+      },
+      "llg": {
+       "travel_until_contact_mm": 14.6243,
+       "contact_point_local": [
+        27.3243,
+        -0.0133,
+        -21.5571
+       ],
+       "contact_point_global": [
+        49.3845,
+        -22.6743,
+        -37.582
+       ]
+      }
+     },
+     "-u": {
+      "lens_b@min_over_travel": {
+       "travel_until_contact_mm": 1.5734,
+       "contact_point_local": [
+        -10.7055,
+        8.8258,
+        -10.1346
+       ],
+       "contact_point_global": [
+        17.1613,
+        -17.4854,
+        -13.3002
+       ],
+       "at_s": -5.0
+      },
+      "lens_b@s=-5": {
+       "travel_until_contact_mm": 1.5734,
+       "contact_point_local": [
+        -10.7055,
+        8.8258,
+        -10.1346
+       ],
+       "contact_point_global": [
+        17.1613,
+        -17.4854,
+        -13.3002
+       ]
+      },
+      "lens_b@s=+0": {
+       "travel_until_contact_mm": 4.4315,
+       "contact_point_local": [
+        -13.4005,
+        8.9914,
+        -5.5972
+       ],
+       "contact_point_global": [
+        15.91,
+        -18.6312,
+        -8.3002
+       ]
+      },
+      "lens_a@min_over_travel": {
+       "travel_until_contact_mm": 25.4182,
+       "contact_point_local": [
+        -32.3688,
+        10.6291,
+        0.0
+       ],
+       "contact_point_global": [
+        -0.4309,
+        -18.6683,
+        2.9595
+       ],
+       "at_s": -5.0
+      },
+      "lens_a@s=-5": {
+       "travel_until_contact_mm": 25.4182,
+       "contact_point_local": [
+        -32.3688,
+        10.6291,
+        0.0
+       ],
+       "contact_point_global": [
+        -0.4309,
+        -18.6683,
+        2.9595
+       ]
+      }
+     },
+     "+v": {
+      "condenser": {
+       "travel_until_contact_mm": 0.0,
+       "contact_point_local": [
+        12.695,
+        0.3555,
+        -9.2888
+       ],
+       "contact_point_global": [
+        38.9911,
+        -25.8463,
+        -21.8792
+       ]
+      },
+      "lens_b@min_over_travel": {
+       "travel_until_contact_mm": 1.7802,
+       "contact_point_local": [
+        -9.9259,
+        9.7027,
+        -10.1415
+       ],
+       "contact_point_global": [
+        17.9787,
+        -16.6438,
+        -13.3002
+       ],
+       "at_s": -5.0
+      },
+      "lens_b@s=-5": {
+       "travel_until_contact_mm": 1.7802,
+       "contact_point_local": [
+        -9.9259,
+        9.7027,
+        -10.1415
+       ],
+       "contact_point_global": [
+        17.9787,
+        -16.6438,
+        -13.3002
+       ]
+      },
+      "lens_b@s=+0": {
+       "travel_until_contact_mm": 5.0656,
+       "contact_point_local": [
+        -10.1612,
+        12.6841,
+        -5.6407
+       ],
+       "contact_point_global": [
+        19.307,
+        -15.0828,
+        -8.3002
+       ]
+      },
+      "lens_a@min_over_travel": {
+       "travel_until_contact_mm": 30.79,
+       "contact_point_local": [
+        -11.7215,
+        35.6784,
+        0.0
+       ],
+       "contact_point_global": [
+        21.4319,
+        5.3181,
+        3.628
+       ],
+       "at_s": -5.0
+      },
+      "lens_a@s=-5": {
+       "travel_until_contact_mm": 30.79,
+       "contact_point_local": [
+        -11.7215,
+        35.6784,
+        0.0
+       ],
+       "contact_point_global": [
+        21.4319,
+        5.3181,
+        3.628
+       ]
+      }
+     },
+     "-v": {
+      "condenser": {
+       "travel_until_contact_mm": 0.0,
+       "contact_point_local": [
+        12.695,
+        -0.3575,
+        -28.9111
+       ],
+       "contact_point_global": [
+        33.2859,
+        -20.8856,
+        -40.0005
+       ]
+      },
+      "top_slide@min_over_travel": {
+       "travel_until_contact_mm": 21.9039,
+       "contact_point_local": [
+        -7.6673,
+        -32.0282,
+        0.0
+       ],
+       "contact_point_global": [
+        19.4365,
+        -59.5288,
+        -16.1591
+       ],
+       "at_s": -5.0
+      },
+      "top_slide@s=-5": {
+       "travel_until_contact_mm": 21.9039,
+       "contact_point_local": [
+        -7.6673,
+        -32.0282,
+        0.0
+       ],
+       "contact_point_global": [
+        19.4365,
+        -59.5288,
+        -16.1591
+       ]
+      },
+      "top_slide@s=+0": {
+       "travel_until_contact_mm": 21.9039,
+       "contact_point_local": [
+        -7.6673,
+        -32.0282,
+        0.0
+       ],
+       "contact_point_global": [
+        19.4365,
+        -59.5288,
+        -16.1591
+       ]
+      },
+      "top_slide@s=+25": {
+       "travel_until_contact_mm": 21.9039,
+       "contact_point_local": [
+        -7.6673,
+        -32.0282,
+        0.0
+       ],
+       "contact_point_global": [
+        19.4365,
+        -59.5288,
+        -16.1591
+       ]
+      },
+      "stage_fixed": {
+       "travel_until_contact_mm": 41.1822,
+       "contact_point_local": [
+        -5.4124,
+        -52.6711,
+        0.0
+       ],
+       "contact_point_global": [
+        19.8,
+        -79.3,
+        -22.498
+       ]
+      },
+      "breadboard": {
+       "travel_until_contact_mm": 54.1733,
+       "contact_point_local": [
+        -6.5507,
+        -65.0535,
+        -6.4636
+       ],
+       "contact_point_global": [
+        15.7831,
+        -89.3,
+        -31.4569
+       ]
+      }
+     }
+    }
+   },
+   "notes": [
+    "behind_boolean: corridor = cylinder of radius R on the body axis from c = 0 (back plane) to c = 300 along n; first_contact_c = smallest c of (corridor AND part), exact bbox of the boolean result. Parts not listed are not met within 300 mm.",
+    "sideways_swept_footprint: travel of the D 25.4 body footprint (prism over the c slab) along the direction until it touches the part; mesh-node minimum (0.01 mm deflection) of (slab box minus body cylinder) AND part.",
+    "the plossl holder (not yet designed) rides with the slide on the -u side; it is not in these numbers."
+   ]
+  },
+  "below": {
+   "how": "vertical rays on a 1 mm XZ grid over the mirror bbox (603 rays meet the mirror): lowest mirror point per ray, then the first other part below (IntCurvesFace; moving parts over s = -5..+25 in 2.5 mm steps; the board top plane as floor because rays can pass down an M6 bore)",
+   "mirror_lowest_y": -41.0189,
+   "mirror_lowest_height_above_board_top_mm": 48.2811,
+   "min_vertical_gap_mm": 23.0288,
+   "min_gap_part": "top_slide@s=+17.5",
+   "min_gap_at_mirror_point": [
+    19.0,
+    -36.2914,
+    -15.0
+   ],
+   "first_part_below_ray_counts": {
+    "breadboard": 410,
+    "breadboard top plane y=-89.30": 7,
+    "top_slide": 186
+   }
+  },
+  "breadboard_holes": {
+   "n_board_bores_found": 144,
+   "slide_swept_bbox_xz": [
+    -70.2,
+    19.8,
+    -51.8,
+    68.2
+   ],
+   "footprint_hull_xz": [
+    [
+     8.4016,
+     -34.4756
+    ],
+    [
+     8.3632,
+     -34.6989
+    ],
+    [
+     8.3754,
+     -34.8096
+    ],
+    [
+     8.4285,
+     -34.935
+    ],
+    [
+     8.5239,
+     -35.0388
+    ],
+    [
+     8.7784,
+     -35.2184
+    ],
+    [
+     8.9911,
+     -35.3086
+    ],
+    [
+     9.2716,
+     -35.3576
+    ],
+    [
+     9.6161,
+     -35.3676
+    ],
+    [
+     10.0621,
+     -35.3356
+    ],
+    [
+     10.6241,
+     -35.2518
+    ],
+    [
+     11.2516,
+     -35.1213
+    ],
+    [
+     11.9392,
+     -34.9476
+    ],
+    [
+     12.673,
+     -34.7362
+    ],
+    [
+     13.3662,
+     -34.5171
+    ],
+    [
+     14.4416,
+     -34.1478
+    ],
+    [
+     15.5736,
+     -33.7277
+    ],
+    [
+     16.7545,
+     -33.2615
+    ],
+    [
+     17.9621,
+     -32.7594
+    ],
+    [
+     19.1925,
+     -32.2246
+    ],
+    [
+     20.4448,
+     -31.6586
+    ],
+    [
+     21.7185,
+     -31.062
+    ],
+    [
+     23.0127,
+     -30.4353
+    ],
+    [
+     24.3104,
+     -29.7866
+    ],
+    [
+     25.6047,
+     -29.1197
+    ],
+    [
+     26.8956,
+     -28.4345
+    ],
+    [
+     28.1829,
+     -27.7305
+    ],
+    [
+     29.4669,
+     -27.0065
+    ],
+    [
+     30.736,
+     -26.2679
+    ],
+    [
+     31.9731,
+     -25.5232
+    ],
+    [
+     33.0434,
+     -24.8564
+    ],
+    [
+     33.8272,
+     -24.3527
+    ],
+    [
+     34.5923,
+     -23.8466
+    ],
+    [
+     35.3302,
+     -23.3426
+    ],
+    [
+     36.0328,
+     -22.8452
+    ],
+    [
+     36.6968,
+     -22.3554
+    ],
+    [
+     37.2527,
+     -21.9268
+    ],
+    [
+     37.6463,
+     -21.61
+    ],
+    [
+     38.0137,
+     -21.3016
+    ],
+    [
+     38.3521,
+     -21.0033
+    ],
+    [
+     38.6601,
+     -20.7158
+    ],
+    [
+     38.9365,
+     -20.4394
+    ],
+    [
+     39.2669,
+     -20.0844
+    ],
+    [
+     39.5253,
+     -19.7639
+    ],
+    [
+     39.6986,
+     -19.5025
+    ],
+    [
+     39.7834,
+     -19.3412
+    ],
+    [
+     39.8423,
+     -19.1919
+    ],
+    [
+     41.6366,
+     -13.4924
+    ],
+    [
+     41.6861,
+     -13.1327
+    ],
+    [
+     41.6184,
+     -12.7396
+    ],
+    [
+     41.4342,
+     -12.3171
+    ],
+    [
+     41.1353,
+     -11.8691
+    ],
+    [
+     40.7246,
+     -11.4001
+    ],
+    [
+     40.206,
+     -10.9144
+    ],
+    [
+     39.5845,
+     -10.4169
+    ],
+    [
+     38.8662,
+     -9.9122
+    ],
+    [
+     38.0578,
+     -9.4053
+    ],
+    [
+     37.1673,
+     -8.901
+    ],
+    [
+     36.2031,
+     -8.4042
+    ],
+    [
+     35.1746,
+     -7.9196
+    ],
+    [
+     34.0917,
+     -7.452
+    ],
+    [
+     32.9648,
+     -7.0059
+    ],
+    [
+     31.8047,
+     -6.5854
+    ],
+    [
+     30.6226,
+     -6.1947
+    ],
+    [
+     29.43,
+     -5.8376
+    ],
+    [
+     28.2383,
+     -5.5175
+    ],
+    [
+     27.0589,
+     -5.2374
+    ],
+    [
+     25.9033,
+     -5.0001
+    ],
+    [
+     24.7825,
+     -4.8079
+    ],
+    [
+     23.7074,
+     -4.6625
+    ],
+    [
+     22.6882,
+     -4.5655
+    ],
+    [
+     21.735,
+     -4.5177
+    ],
+    [
+     20.8567,
+     -4.5195
+    ],
+    [
+     20.0618,
+     -4.5711
+    ],
+    [
+     19.3581,
+     -4.6718
+    ],
+    [
+     18.7523,
+     -4.8208
+    ],
+    [
+     18.2502,
+     -5.0165
+    ],
+    [
+     17.8567,
+     -5.2571
+    ],
+    [
+     17.5755,
+     -5.5403
+    ],
+    [
+     17.4094,
+     -5.8634
+    ],
+    [
+     14.0721,
+     -16.4638
+    ]
+   ],
+   "how": "bores = breadboard cylinder faces r 2.5 along Y; footprint = convex hull of the mirror mesh nodes projected on XZ; clearances = exact distance from the vertical line through the bore (board top to y = 300) to each part (moving parts: the line swept over the travel). Flags assume an M6 counterbore of D 11 (radius 5.5); SPEC keep-out = 3 mm radial on stage/slide and 10 mm axial beyond the slide travel. nothing_overhead: no part (incl. mirror, condenser, LLG) within 5.5 mm of the vertical axis anywhere above the board, i.e. a bolt and key can come from above.",
+   "holes_within_60mm_of_footprint": [
+    {
+     "x": 12.3,
+     "z": -31.8,
+     "kx": 3,
+     "kz": 3,
+     "dist_to_mirror_footprint_mm": 0.0,
+     "dist_to_origin_projection_mm": 28.036,
+     "under_mirror": true,
+     "stage_bbox_footprint_clearance_mm": -7.5,
+     "slide_swept_bbox_clearance_mm": -7.5,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 3.25,
+      "mirror": 0.0,
+      "condenser": 17.3266,
+      "llg": 37.5166,
+      "trap": 23.0293,
+      "evm": 65.6843,
+      "db9": 108.6261,
+      "top_slide_over_travel": 0.0,
+      "lens_a_over_travel": 33.6432,
+      "lens_b_over_travel": 17.8151,
+      "top_slide_over_travel_plus_10_axial": 0.0
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_with_SPEC_keepout": false,
+      "nothing_overhead_within_5.5": false
+     }
+    },
+    {
+     "x": 37.3,
+     "z": -6.8,
+     "kx": 4,
+     "kz": 4,
+     "dist_to_mirror_footprint_mm": 1.9284,
+     "dist_to_origin_projection_mm": 8.2924,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": 17.5,
+     "slide_swept_bbox_clearance_mm": 17.5,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 17.5,
+      "mirror": 1.9249,
+      "condenser": 14.7526,
+      "llg": 29.4246,
+      "trap": 55.8204,
+      "evm": 93.2692,
+      "db9": 143.776,
+      "top_slide_over_travel": 17.5,
+      "lens_a_over_travel": 16.8598,
+      "lens_b_over_travel": 12.8,
+      "top_slide_over_travel_plus_10_axial": 17.5
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_with_SPEC_keepout": true,
+      "nothing_overhead_within_5.5": false
+     }
+    },
+    {
+     "x": 12.3,
+     "z": -6.8,
+     "kx": 3,
+     "kz": 4,
+     "dist_to_mirror_footprint_mm": 4.5923,
+     "dist_to_origin_projection_mm": 17.4618,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": -7.5,
+     "slide_swept_bbox_clearance_mm": -7.5,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 2.5,
+      "mirror": 4.5923,
+      "condenser": 27.2426,
+      "llg": 46.5681,
+      "trap": 35.4867,
+      "evm": 90.6843,
+      "db9": 129.265,
+      "top_slide_over_travel": 0.0,
+      "lens_a_over_travel": 8.7617,
+      "lens_b_over_travel": 0.0,
+      "top_slide_over_travel_plus_10_axial": 0.0
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_with_SPEC_keepout": false,
+      "nothing_overhead_within_5.5": false
+     }
+    },
+    {
+     "x": 37.3,
+     "z": -31.8,
+     "kx": 4,
+     "kz": 3,
+     "dist_to_mirror_footprint_mm": 8.1443,
+     "dist_to_origin_projection_mm": 23.4493,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": 17.5,
+     "slide_swept_bbox_clearance_mm": 17.5,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 17.5,
+      "mirror": 8.1437,
+      "condenser": 0.0,
+      "llg": 13.2639,
+      "trap": 47.6297,
+      "evm": 69.1758,
+      "db9": 125.5314,
+      "top_slide_over_travel": 17.5,
+      "lens_a_over_travel": 38.1827,
+      "lens_b_over_travel": 22.4963,
+      "top_slide_over_travel_plus_10_axial": 17.5
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_with_SPEC_keepout": true,
+      "nothing_overhead_within_5.5": false
+     }
+    },
+    {
+     "x": -12.7,
+     "z": -31.8,
+     "kx": 2,
+     "kz": 3,
+     "dist_to_mirror_footprint_mm": 21.2617,
+     "dist_to_origin_projection_mm": 47.6673,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": -32.5,
+     "slide_swept_bbox_clearance_mm": -20.0,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 0.0,
+      "mirror": 21.2565,
+      "condenser": 42.3266,
+      "llg": 62.3306,
+      "trap": 0.3843,
+      "evm": 65.6843,
+      "db9": 95.3191,
+      "top_slide_over_travel": 0.0,
+      "lens_a_over_travel": 33.679,
+      "lens_b_over_travel": 17.8293,
+      "top_slide_over_travel_plus_10_axial": 0.0
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_with_SPEC_keepout": false,
+      "nothing_overhead_within_5.5": false
+     }
+    },
+    {
+     "x": 62.3,
+     "z": -6.8,
+     "kx": 5,
+     "kz": 4,
+     "dist_to_mirror_footprint_mm": 21.5176,
+     "dist_to_origin_projection_mm": 32.9031,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": 42.5,
+     "slide_swept_bbox_clearance_mm": 42.5,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 42.5,
+      "mirror": 21.5173,
+      "condenser": 21.3868,
+      "llg": 28.3487,
+      "trap": 78.3883,
+      "evm": 98.3636,
+      "db9": 160.8719,
+      "top_slide_over_travel": 42.5,
+      "lens_a_over_travel": 39.3606,
+      "lens_b_over_travel": 37.8,
+      "top_slide_over_travel_plus_10_axial": 42.5
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_with_SPEC_keepout": true,
+      "nothing_overhead_within_5.5": true
+     }
+    },
+    {
+     "x": 12.3,
+     "z": -56.8,
+     "kx": 3,
+     "kz": 2,
+     "dist_to_mirror_footprint_mm": 21.5808,
+     "dist_to_origin_projection_mm": 50.171,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": -7.5,
+     "slide_swept_bbox_clearance_mm": 5.0,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 2.5,
+      "mirror": 21.5806,
+      "condenser": 26.6171,
+      "llg": 41.6925,
+      "trap": 25.4447,
+      "evm": 40.6843,
+      "db9": 90.2025,
+      "top_slide_over_travel": 5.0,
+      "lens_a_over_travel": 58.5606,
+      "lens_b_over_travel": 42.8008,
+      "top_slide_over_travel_plus_10_axial": 0.0
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_with_SPEC_keepout": false,
+      "nothing_overhead_within_5.5": false
+     }
+    },
+    {
+     "x": 12.3,
+     "z": 18.2,
+     "kx": 3,
+     "kz": 5,
+     "dist_to_mirror_footprint_mm": 23.9079,
+     "dist_to_origin_projection_mm": 32.769,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": -7.5,
+     "slide_swept_bbox_clearance_mm": -7.5,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 0.0,
+      "mirror": 23.9064,
+      "condenser": 47.2553,
+      "llg": 64.0265,
+      "trap": 46.7923,
+      "evm": 115.6843,
+      "db9": 151.2193,
+      "top_slide_over_travel": 0.0,
+      "lens_a_over_travel": 0.0,
+      "lens_b_over_travel": 0.0,
+      "top_slide_over_travel_plus_10_axial": 0.0
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_with_SPEC_keepout": false,
+      "nothing_overhead_within_5.5": false
+     }
+    },
+    {
+     "x": 37.3,
+     "z": 18.2,
+     "kx": 4,
+     "kz": 5,
+     "dist_to_mirror_footprint_mm": 25.285,
+     "dist_to_origin_projection_mm": 28.9423,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": 17.5,
+     "slide_swept_bbox_clearance_mm": 17.5,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 17.5,
+      "mirror": 25.2806,
+      "condenser": 39.2521,
+      "llg": 52.883,
+      "trap": 70.5892,
+      "evm": 117.7215,
+      "db9": 163.8055,
+      "top_slide_over_travel": 17.5,
+      "lens_a_over_travel": 12.8,
+      "lens_b_over_travel": 12.8,
+      "top_slide_over_travel_plus_10_axial": 17.5
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_with_SPEC_keepout": true,
+      "nothing_overhead_within_5.5": true
+     }
+    },
+    {
+     "x": 62.3,
+     "z": -31.8,
+     "kx": 5,
+     "kz": 3,
+     "dist_to_mirror_footprint_mm": 25.7304,
+     "dist_to_origin_projection_mm": 39.5439,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": 42.5,
+     "slide_swept_bbox_clearance_mm": 42.5,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 42.5,
+      "mirror": 25.7294,
+      "condenser": 17.8891,
+      "llg": 4.5058,
+      "trap": 72.466,
+      "evm": 74.1126,
+      "db9": 144.7864,
+      "top_slide_over_travel": 42.5,
+      "lens_a_over_travel": 52.1816,
+      "lens_b_over_travel": 42.0842,
+      "top_slide_over_travel_plus_10_axial": 42.5
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_with_SPEC_keepout": true,
+      "nothing_overhead_within_5.5": false
+     }
+    },
+    {
+     "x": -12.7,
+     "z": -6.8,
+     "kx": 2,
+     "kz": 4,
+     "dist_to_mirror_footprint_mm": 28.4385,
+     "dist_to_origin_projection_mm": 42.321,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": -32.5,
+     "slide_swept_bbox_clearance_mm": -32.5,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 0.0,
+      "mirror": 28.4385,
+      "condenser": 48.056,
+      "llg": 68.7123,
+      "trap": 15.825,
+      "evm": 90.6843,
+      "db9": 118.2879,
+      "top_slide_over_travel": 0.0,
+      "lens_a_over_travel": 8.8053,
+      "lens_b_over_travel": 0.0,
+      "top_slide_over_travel_plus_10_axial": 0.0
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_with_SPEC_keepout": false,
+      "nothing_overhead_within_5.5": false
+     }
+    },
+    {
+     "x": 37.3,
+     "z": -56.8,
+     "kx": 4,
+     "kz": 2,
+     "dist_to_mirror_footprint_mm": 29.9707,
+     "dist_to_origin_projection_mm": 47.7595,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": 17.5,
+     "slide_swept_bbox_clearance_mm": 18.2003,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 17.5,
+      "mirror": 29.9687,
+      "condenser": 11.8693,
+      "llg": 22.5976,
+      "trap": 49.2468,
+      "evm": 45.2249,
+      "db9": 109.9578,
+      "top_slide_over_travel": 19.6221,
+      "lens_a_over_travel": 62.2885,
+      "lens_b_over_travel": 45.3439,
+      "top_slide_over_travel_plus_10_axial": 17.5
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_with_SPEC_keepout": true,
+      "nothing_overhead_within_5.5": true
+     }
+    },
+    {
+     "x": -12.7,
+     "z": -56.8,
+     "kx": 2,
+     "kz": 2,
+     "dist_to_mirror_footprint_mm": 30.3975,
+     "dist_to_origin_projection_mm": 63.2714,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": -32.5,
+     "slide_swept_bbox_clearance_mm": 5.0,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 0.0,
+      "mirror": 30.3951,
+      "condenser": 47.9631,
+      "llg": 64.9297,
+      "trap": 3.3844,
+      "evm": 40.6843,
+      "db9": 73.6711,
+      "top_slide_over_travel": 5.0,
+      "lens_a_over_travel": 58.591,
+      "lens_b_over_travel": 42.8141,
+      "top_slide_over_travel_plus_10_axial": 0.0
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_with_SPEC_keepout": false,
+      "nothing_overhead_within_5.5": false
+     }
+    },
+    {
+     "x": 62.3,
+     "z": 18.2,
+     "kx": 5,
+     "kz": 5,
+     "dist_to_mirror_footprint_mm": 36.5365,
+     "dist_to_origin_projection_mm": 43.0292,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": 42.5,
+     "slide_swept_bbox_clearance_mm": 42.5,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 42.5,
+      "mirror": 36.5326,
+      "condenser": 42.1955,
+      "llg": 52.3815,
+      "trap": 90.3808,
+      "evm": 122.904,
+      "db9": 179.0065,
+      "top_slide_over_travel": 42.5,
+      "lens_a_over_travel": 37.8,
+      "lens_b_over_travel": 37.8,
+      "top_slide_over_travel_plus_10_axial": 42.5
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_with_SPEC_keepout": true,
+      "nothing_overhead_within_5.5": true
+     }
+    },
+    {
+     "x": -12.7,
+     "z": 18.2,
+     "kx": 2,
+     "kz": 5,
+     "dist_to_mirror_footprint_mm": 38.4735,
+     "dist_to_origin_projection_mm": 50.596,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": -30.0,
+     "slide_swept_bbox_clearance_mm": -32.5,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 0.0,
+      "mirror": 38.473,
+      "condenser": 62.589,
+      "llg": 81.5609,
+      "trap": 24.5577,
+      "evm": 115.6843,
+      "db9": 141.9413,
+      "top_slide_over_travel": 0.0,
+      "lens_a_over_travel": 0.0,
+      "lens_b_over_travel": 0.0,
+      "top_slide_over_travel_plus_10_axial": 0.0
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_with_SPEC_keepout": false,
+      "nothing_overhead_within_5.5": false
+     }
+    },
+    {
+     "x": 62.3,
+     "z": -56.8,
+     "kx": 5,
+     "kz": 2,
+     "dist_to_mirror_footprint_mm": 42.9179,
+     "dist_to_origin_projection_mm": 57.4006,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": 42.5,
+     "slide_swept_bbox_clearance_mm": 42.7931,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 42.5,
+      "mirror": 42.9174,
+      "condenser": 26.5896,
+      "llg": 12.4831,
+      "trap": 73.6562,
+      "evm": 49.2715,
+      "db9": 130.7547,
+      "top_slide_over_travel": 43.5412,
+      "lens_a_over_travel": 71.7397,
+      "lens_b_over_travel": 57.6287,
+      "top_slide_over_travel_plus_10_axial": 42.5
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_with_SPEC_keepout": true,
+      "nothing_overhead_within_5.5": true
+     }
+    },
+    {
+     "x": 87.3,
+     "z": -6.8,
+     "kx": 6,
+     "kz": 4,
+     "dist_to_mirror_footprint_mm": 46.0514,
+     "dist_to_origin_projection_mm": 57.8486,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": 67.5,
+     "slide_swept_bbox_clearance_mm": 67.5,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 67.5,
+      "mirror": 46.0434,
+      "condenser": 43.5023,
+      "llg": 33.8663,
+      "trap": 101.9986,
+      "evm": 103.7915,
+      "db9": 179.8199,
+      "top_slide_over_travel": 67.5,
+      "lens_a_over_travel": 63.7515,
+      "lens_b_over_travel": 62.8,
+      "top_slide_over_travel_plus_10_axial": 67.5
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_with_SPEC_keepout": true,
+      "nothing_overhead_within_5.5": true
+     }
+    },
+    {
+     "x": -37.7,
+     "z": -31.8,
+     "kx": 1,
+     "kz": 3,
+     "dist_to_mirror_footprint_mm": 46.1543,
+     "dist_to_origin_projection_mm": 70.7695,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": -32.5,
+     "slide_swept_bbox_clearance_mm": -20.0,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 0.0,
+      "mirror": 46.1533,
+      "condenser": 67.3266,
+      "llg": 87.2508,
+      "trap": 0.0,
+      "evm": 69.2694,
+      "db9": 87.258,
+      "top_slide_over_travel": 0.0,
+      "lens_a_over_travel": 38.3186,
+      "lens_b_over_travel": 22.7262,
+      "top_slide_over_travel_plus_10_axial": 0.0
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_with_SPEC_keepout": false,
+      "nothing_overhead_within_5.5": false
+     }
+    },
+    {
+     "x": 12.3,
+     "z": -81.8,
+     "kx": 3,
+     "kz": 1,
+     "dist_to_mirror_footprint_mm": 46.5099,
+     "dist_to_origin_projection_mm": 74.1501,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": -7.5,
+     "slide_swept_bbox_clearance_mm": 30.0,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 3.25,
+      "mirror": 46.5078,
+      "condenser": 44.7518,
+      "llg": 57.611,
+      "trap": 38.4352,
+      "evm": 15.6843,
+      "db9": 75.1762,
+      "top_slide_over_travel": 30.0,
+      "lens_a_over_travel": 83.4998,
+      "lens_b_over_travel": 67.7883,
+      "top_slide_over_travel_plus_10_axial": 20.0
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_with_SPEC_keepout": false,
+      "nothing_overhead_within_5.5": false
+     }
+    },
+    {
+     "x": 12.3,
+     "z": 43.2,
+     "kx": 3,
+     "kz": 6,
+     "dist_to_mirror_footprint_mm": 48.3894,
+     "dist_to_origin_projection_mm": 55.6121,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": -5.0,
+     "slide_swept_bbox_clearance_mm": -7.5,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 0.0,
+      "mirror": 48.3839,
+      "condenser": 69.9888,
+      "llg": 85.3241,
+      "trap": 59.6183,
+      "evm": 140.6843,
+      "db9": 173.9939,
+      "top_slide_over_travel": 0.0,
+      "lens_a_over_travel": 0.0,
+      "lens_b_over_travel": 13.5351,
+      "top_slide_over_travel_plus_10_axial": 0.0
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_with_SPEC_keepout": false,
+      "nothing_overhead_within_5.5": false
+     }
+    },
+    {
+     "x": 87.3,
+     "z": -31.8,
+     "kx": 6,
+     "kz": 3,
+     "dist_to_mirror_footprint_mm": 49.0535,
+     "dist_to_origin_projection_mm": 61.8673,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": 67.5,
+     "slide_swept_bbox_clearance_mm": 67.5,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 67.5,
+      "mirror": 49.0535,
+      "condenser": 42.3978,
+      "llg": 10.0234,
+      "trap": 97.3766,
+      "evm": 80.3597,
+      "db9": 165.3086,
+      "top_slide_over_travel": 67.5,
+      "lens_a_over_travel": 72.3735,
+      "lens_b_over_travel": 65.4682,
+      "top_slide_over_travel_plus_10_axial": 67.5
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_with_SPEC_keepout": true,
+      "nothing_overhead_within_5.5": true
+     }
+    },
+    {
+     "x": 37.3,
+     "z": 43.2,
+     "kx": 4,
+     "kz": 6,
+     "dist_to_mirror_footprint_mm": 49.5082,
+     "dist_to_origin_projection_mm": 53.4467,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": 17.5,
+     "slide_swept_bbox_clearance_mm": 17.5,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 17.5,
+      "mirror": 49.5072,
+      "condenser": 63.9736,
+      "llg": 77.3137,
+      "trap": 80.2056,
+      "evm": 142.3642,
+      "db9": 185.0437,
+      "top_slide_over_travel": 17.5,
+      "lens_a_over_travel": 12.8,
+      "lens_b_over_travel": 20.3135,
+      "top_slide_over_travel_plus_10_axial": 17.5
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_with_SPEC_keepout": true,
+      "nothing_overhead_within_5.5": true
+     }
+    },
+    {
+     "x": -37.7,
+     "z": -56.8,
+     "kx": 1,
+     "kz": 2,
+     "dist_to_mirror_footprint_mm": 51.0482,
+     "dist_to_origin_projection_mm": 82.094,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": -32.5,
+     "slide_swept_bbox_clearance_mm": 5.0,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 0.0,
+      "mirror": 51.0448,
+      "condenser": 71.2787,
+      "llg": 89.1262,
+      "trap": 0.0,
+      "evm": 45.3679,
+      "db9": 62.926,
+      "top_slide_over_travel": 5.0,
+      "lens_a_over_travel": 62.3777,
+      "lens_b_over_travel": 45.4585,
+      "top_slide_over_travel_plus_10_axial": 0.0
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_with_SPEC_keepout": false,
+      "nothing_overhead_within_5.5": false
+     }
+    },
+    {
+     "x": -12.7,
+     "z": -81.8,
+     "kx": 2,
+     "kz": 1,
+     "dist_to_mirror_footprint_mm": 51.2949,
+     "dist_to_origin_projection_mm": 83.5726,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": -32.5,
+     "slide_swept_bbox_clearance_mm": 30.0,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 0.0,
+      "mirror": 51.2897,
+      "condenser": 61.8371,
+      "llg": 76.1356,
+      "trap": 20.7243,
+      "evm": 15.6843,
+      "db9": 54.9072,
+      "top_slide_over_travel": 30.0,
+      "lens_a_over_travel": 83.5262,
+      "lens_b_over_travel": 67.8008,
+      "top_slide_over_travel_plus_10_axial": 20.0
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_with_SPEC_keepout": false,
+      "nothing_overhead_within_5.5": false
+     }
+    },
+    {
+     "x": -37.7,
+     "z": -6.8,
+     "kx": 1,
+     "kz": 4,
+     "dist_to_mirror_footprint_mm": 52.2847,
+     "dist_to_origin_projection_mm": 67.2846,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": -32.5,
+     "slide_swept_bbox_clearance_mm": -32.5,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 0.0,
+      "mirror": 52.2847,
+      "condenser": 71.2892,
+      "llg": 92.3103,
+      "trap": 0.0,
+      "evm": 93.3635,
+      "db9": 111.8829,
+      "top_slide_over_travel": 0.0,
+      "lens_a_over_travel": 17.1655,
+      "lens_b_over_travel": 13.2,
+      "top_slide_over_travel_plus_10_axial": 0.0
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_with_SPEC_keepout": false,
+      "nothing_overhead_within_5.5": false
+     }
+    },
+    {
+     "x": 37.3,
+     "z": -81.8,
+     "kx": 4,
+     "kz": 1,
+     "dist_to_mirror_footprint_mm": 52.7067,
+     "dist_to_origin_projection_mm": 72.5402,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": 17.5,
+     "slide_swept_bbox_clearance_mm": 34.7311,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 17.5,
+      "mirror": 52.7043,
+      "condenser": 36.8301,
+      "llg": 45.6977,
+      "trap": 59.0,
+      "evm": 21.1083,
+      "db9": 96.7814,
+      "top_slide_over_travel": 36.6083,
+      "lens_a_over_travel": 86.7457,
+      "lens_b_over_travel": 69.6854,
+      "top_slide_over_travel_plus_10_axial": 28.6341
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_with_SPEC_keepout": true,
+      "nothing_overhead_within_5.5": true
+     }
+    },
+    {
+     "x": 87.3,
+     "z": 18.2,
+     "kx": 6,
+     "kz": 5,
+     "dist_to_mirror_footprint_mm": 55.0905,
+     "dist_to_origin_projection_mm": 64.1511,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": 67.5,
+     "slide_swept_bbox_clearance_mm": 67.5,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 67.5,
+      "mirror": 55.0812,
+      "condenser": 56.7055,
+      "llg": 57.7125,
+      "trap": 111.672,
+      "evm": 127.8189,
+      "db9": 196.2176,
+      "top_slide_over_travel": 67.5,
+      "lens_a_over_travel": 62.8,
+      "lens_b_over_travel": 62.8,
+      "top_slide_over_travel_plus_10_axial": 67.5
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_with_SPEC_keepout": true,
+      "nothing_overhead_within_5.5": true
+     }
+    },
+    {
+     "x": -12.7,
+     "z": 43.2,
+     "kx": 2,
+     "kz": 6,
+     "dist_to_mirror_footprint_mm": 57.287,
+     "dist_to_origin_projection_mm": 67.6672,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": -5.0,
+     "slide_swept_bbox_clearance_mm": -25.0,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 0.0,
+      "mirror": 57.2783,
+      "condenser": 81.7314,
+      "llg": 99.1614,
+      "trap": 40.9903,
+      "evm": 140.6843,
+      "db9": 165.988,
+      "top_slide_over_travel": 0.0,
+      "lens_a_over_travel": 0.0,
+      "lens_b_over_travel": 13.577,
+      "top_slide_over_travel_plus_10_axial": 0.0
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_of_stage_and_slide": false,
+      "counterbore_D11_clear_with_SPEC_keepout": false,
+      "nothing_overhead_within_5.5": false
+     }
+    },
+    {
+     "x": 62.3,
+     "z": 43.2,
+     "kx": 5,
+     "kz": 6,
+     "dist_to_mirror_footprint_mm": 57.8277,
+     "dist_to_origin_projection_mm": 62.2126,
+     "under_mirror": false,
+     "stage_bbox_footprint_clearance_mm": 42.5,
+     "slide_swept_bbox_clearance_mm": 42.5,
+     "vertical_axis_clearance_to_real_parts_mm": {
+      "stage_fixed": 42.5,
+      "mirror": 57.8265,
+      "condenser": 65.916,
+      "llg": 76.9716,
+      "trap": 102.5528,
+      "evm": 147.5988,
+      "db9": 198.6319,
+      "top_slide_over_travel": 42.5,
+      "lens_a_over_travel": 37.8,
+      "lens_b_over_travel": 40.959,
+      "top_slide_over_travel_plus_10_axial": 42.5
+     },
+     "flags": {
+      "axis_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_of_stage_and_slide": true,
+      "counterbore_D11_clear_with_SPEC_keepout": true,
+      "nothing_overhead_within_5.5": true
+     }
+    }
+   ]
+  },
+  "hex_key_access": [
+   {
+    "hole_angle_deg": 180.0,
+    "axis_point_global": [
+     20.4378,
+     -28.8534,
+     -6.817
+    ],
+    "axis_dir_global": [
+     0.2876,
+     -0.2876,
+     0.9135
+    ],
+    "column": "D 6.0 (r 3.0), c 0..80 along n, moving parts at s = -5..+25 (2.5 mm steps)",
+    "free_to_80mm": true,
+    "boolean_blockers": [],
+    "rays_first_hit_c_mm": null,
+    "rays_first_hit_part": null
+   },
+   {
+    "hole_angle_deg": 300.0,
+    "axis_point_global": [
+     33.3514,
+     -36.7569,
+     -13.3707
+    ],
+    "axis_dir_global": [
+     0.2876,
+     -0.2876,
+     0.9135
+    ],
+    "column": "D 6.0 (r 3.0), c 0..80 along n, moving parts at s = -5..+25 (2.5 mm steps)",
+    "free_to_80mm": true,
+    "boolean_blockers": [],
+    "rays_first_hit_c_mm": null,
+    "rays_first_hit_part": null
+   },
+   {
+    "hole_angle_deg": 60.0,
+    "axis_point_global": [
+     34.7798,
+     -20.9562,
+     -8.846
+    ],
+    "axis_dir_global": [
+     0.2876,
+     -0.2876,
+     0.9135
+    ],
+    "column": "D 6.0 (r 3.0), c 0..80 along n, moving parts at s = -5..+25 (2.5 mm steps)",
+    "free_to_80mm": true,
+    "boolean_blockers": [],
+    "rays_first_hit_c_mm": null,
+    "rays_first_hit_part": null
+   }
+  ],
+  "second_method_checks": {
+   "back_normal_svd_of_mesh_nodes": {
+    "normal": [
+     0.2876,
+     -0.2876,
+     0.9135
+    ],
+    "angle_to_face_normal_deg": 0.0,
+    "plane_rms_mm": 0.0,
+    "origin_offset_from_svd_plane_mm": 0.0,
+    "angle_body_axis_to_face_normal_deg": 0.0
+   },
+   "hole_centres_from_back_face_edge_circles_vs_bore_axes_max_dev_mm": 0.0,
+   "lens_b@s=-5_mesh_node_pairs_min_mm": 1.3371,
+   "lens_b@s=-5_analytic_samples_projected": {
+    "samples": 94047,
+    "min_mm": 1.1589
+   },
+   "note": "mesh-node pairs overestimate where the contact is on the mirror cylinder (few nodes along it); the analytic-sample projection (0.5 deg x 0.2 mm on the cylinder, 0.2 mm grid on paraboloid and back plane) is the independent check of the exact BRepExtrema value",
+   "origin_height_using_cad_board_top_mm": 60.4445
+  },
+  "spec_checks": [
+   {
+    "claim": "three #4-40 holes on bolt circle R = 9.525",
+    "cad": [
+     9.525,
+     9.525,
+     9.525
+    ],
+    "agrees": true
+   },
+   {
+    "claim": "equilateral",
+    "cad": [
+     16.4978,
+     16.4978,
+     16.4978
+    ],
+    "agrees": true
+   },
+   {
+    "claim": "tapped holes at 60/180/300 deg (outer dowel 0 deg)",
+    "cad": [
+     60.0,
+     180.0,
+     300.0
+    ],
+    "agrees": true
+   },
+   {
+    "claim": "dowel holes 3.2 mm",
+    "cad": [
+     3.188,
+     3.188
+    ],
+    "agrees": false,
+    "note": "modelled 3.188 mm (0.1255 in); a 1/8 in pin is 3.175 mm; SPEC 3.2 mm"
+   },
+   {
+    "claim": "two dowels: centre + outer, outer at 0 deg",
+    "cad": [
+     [
+      "dowel (centre)",
+      null,
+      0.0
+     ],
+     [
+      "dowel (outer)",
+      0.0,
+      9.525
+     ]
+    ],
+    "agrees": true
+   },
+   {
+    "claim": "mirror body touches the condenser barrel on the downstream half",
+    "cad": 2.0951,
+    "agrees": false,
+    "note": "closest points: mirror reflective surface near its thin rim <-> condenser dome face"
+   },
+   {
+    "claim": "mirror body within 1.2 mm of the lens glass at s = -5",
+    "cad": 1.1585,
+    "agrees": true
+   },
+   {
+    "claim": "parabolic mirror MPD139-P01 (75 mm)",
+    "cad": 76.2002,
+    "agrees": false,
+    "note": "CAD reflected focal length 76.200 mm = 3.000 in; parent focal length 38.100 mm"
+   }
+  ]
+ }
+}

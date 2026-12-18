@@ -1,0 +1,6396 @@
+{
+ "source": {
+  "size": 4496752,
+  "sha256": "091c6d8e32e648b911b58a492eeb3df6e58992c91b76dc2495472dca7dcb11a9"
+ },
+ "code": "5148d5bc8364c489a950480ae24d6fcd",
+ "topic": "achromats",
+ "seconds": 93.8,
+ "result": {
+  "topic": "achromats",
+  "units": "mm, degrees",
+  "frame": "global FreeCAD frame (+Y up, +Z image axis)",
+  "lenses": {
+   "lens_b": {
+    "freecad_object": [
+     [
+      "Fusion001",
+      "EO 35-997 b",
+      "Part::MultiFuse"
+     ]
+    ],
+    "solids": 1,
+    "volume_mm3": 23800.906222,
+    "bbox": [
+     -24.5,
+     -24.5,
+     -9.2,
+     24.5,
+     24.5,
+     5.3
+    ],
+    "axis": {
+     "point": [
+      0.0,
+      0.0,
+      -9.2
+     ],
+     "dir": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "max_xy_offset_of_sphere_and_rim_centres": 0.0,
+     "max_tilt_of_rim_circles_deg": 0.0,
+     "method": "sphere centres (surface_info) and rim circle edges (BRepAdaptor_Curve)"
+    },
+    "outer_diameter": 49.0,
+    "outer_radius_from_rim_face_sampling_min_max": [
+     24.5,
+     24.5
+    ],
+    "faces": [
+     {
+      "role": "front (toward DMD, -Z)",
+      "type": "sphere",
+      "radius_of_curvature": 334.0,
+      "center_z": 324.8,
+      "vertex_z": -9.2,
+      "convex_toward": "-Z",
+      "rim_corner_z": -8.30021
+     },
+     {
+      "role": "rim (element 1)",
+      "type": "bspline (evaluates as cylinder)",
+      "z": [
+       -8.30021,
+       -1.410059
+      ],
+      "r_min": 24.5,
+      "r_max": 24.5
+     },
+     {
+      "role": "rim (element 2)",
+      "type": "bspline (evaluates as cylinder)",
+      "z": [
+       -1.410059,
+       2.426708
+      ],
+      "r_min": 24.5,
+      "r_max": 24.5
+     },
+     {
+      "role": "back (away from DMD, +Z)",
+      "type": "sphere",
+      "radius_of_curvature": 105.89,
+      "center_z": -100.59,
+      "vertex_z": 5.3,
+      "convex_toward": "+Z",
+      "rim_corner_z": 2.426708
+     }
+    ],
+    "rim_circle_z": [
+     -8.30021,
+     -1.410059,
+     2.426708
+    ],
+    "element_seam_z": -1.410059,
+    "center_thickness": 14.5,
+    "edge_thickness": 10.726918,
+    "edge_cylinder_z": [
+     -8.30021,
+     2.426708
+    ],
+    "chamfers_or_flats": "none: the only faces are the 2 spheres and the 2 rim faces",
+    "cemented_interface": "not in the CAD (MultiFuse removed it); only its rim seam remains",
+    "local_frame": {
+     "origin": [
+      0.0,
+      0.0,
+      -9.2
+     ],
+     "e1": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "e2": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "e3": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "note": "origin = front vertex at s = 0; add (0, 0, s)"
+    }
+   },
+   "lens_a": {
+    "freecad_object": [
+     [
+      "Fusion",
+      "EO 35-997 a",
+      "Part::MultiFuse"
+     ]
+    ],
+    "solids": 1,
+    "volume_mm3": 23799.154717,
+    "bbox": [
+     -24.5,
+     -24.5,
+     6.3,
+     24.5,
+     24.5,
+     20.8
+    ],
+    "axis": {
+     "point": [
+      0.0,
+      0.0,
+      6.3
+     ],
+     "dir": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "max_xy_offset_of_sphere_and_rim_centres": 0.0,
+     "max_tilt_of_rim_circles_deg": 0.0,
+     "method": "sphere centres (surface_info) and rim circle edges (BRepAdaptor_Curve)"
+    },
+    "outer_diameter": 49.0,
+    "outer_radius_from_rim_face_sampling_min_max": [
+     24.5,
+     24.5
+    ],
+    "faces": [
+     {
+      "role": "front (toward DMD, -Z)",
+      "type": "sphere",
+      "radius_of_curvature": 105.89,
+      "center_z": 112.19,
+      "vertex_z": 6.3,
+      "convex_toward": "-Z",
+      "rim_corner_z": 9.173292
+     },
+     {
+      "role": "rim (element 1)",
+      "type": "bspline (evaluates as cylinder)",
+      "z": [
+       9.173292,
+       13.010059
+      ],
+      "r_min": 24.5,
+      "r_max": 24.5
+     },
+     {
+      "role": "rim (element 2)",
+      "type": "bspline (evaluates as cylinder)",
+      "z": [
+       13.010059,
+       19.90021
+      ],
+      "r_min": 24.5,
+      "r_max": 24.5
+     },
+     {
+      "role": "back (away from DMD, +Z)",
+      "type": "sphere",
+      "radius_of_curvature": 334.0,
+      "center_z": -313.2,
+      "vertex_z": 20.8,
+      "convex_toward": "+Z",
+      "rim_corner_z": 19.90021
+     }
+    ],
+    "rim_circle_z": [
+     9.173292,
+     13.010059,
+     19.90021
+    ],
+    "element_seam_z": 13.010059,
+    "center_thickness": 14.5,
+    "edge_thickness": 10.726918,
+    "edge_cylinder_z": [
+     9.173292,
+     19.90021
+    ],
+    "chamfers_or_flats": "none: the only faces are the 2 spheres and the 2 rim faces",
+    "cemented_interface": "not in the CAD (MultiFuse removed it); only its rim seam remains",
+    "local_frame": {
+     "origin": [
+      0.0,
+      0.0,
+      6.3
+     ],
+     "e1": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "e2": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "e3": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "note": "origin = front vertex at s = 0; add (0, 0, s)"
+    }
+   }
+  },
+  "lens_frame": {
+   "origin": [
+    0.0,
+    0.0,
+    -9.2
+   ],
+   "e1": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "e2": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "e3": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "definition": "z' = z - (zB_front_vertex + s); azimuth 0 = +X, 90 = +Y, counter-clockwise as seen from +Z looking toward the DMD (-Z); +X right, +Y up"
+  },
+  "rim_profiles": {
+   "B_front": {
+    "radius_of_curvature": 334.0,
+    "sphere_center_z": 324.8,
+    "vertex_z": -9.2,
+    "convex_toward": "-Z",
+    "corner_z_analytic": -8.30021,
+    "corner_z_from_edge_circle": -8.30021,
+    "corner_r": 24.5,
+    "rows": [
+     {
+      "r": 20.0,
+      "z": -8.60066,
+      "sag": 0.59934,
+      "slope_deg": 3.432939,
+      "z_line_check": -8.60066,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 20.25,
+      "z": -8.585569,
+      "sag": 0.614431,
+      "slope_deg": 3.475903,
+      "z_line_check": -8.585569,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 20.5,
+      "z": -8.57029,
+      "sag": 0.62971,
+      "slope_deg": 3.518869,
+      "z_line_check": -8.57029,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 20.75,
+      "z": -8.554822,
+      "sag": 0.645178,
+      "slope_deg": 3.561837,
+      "z_line_check": -8.554822,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 21.0,
+      "z": -8.539167,
+      "sag": 0.660833,
+      "slope_deg": 3.604807,
+      "z_line_check": -8.539167,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 21.25,
+      "z": -8.523323,
+      "sag": 0.676677,
+      "slope_deg": 3.647779,
+      "z_line_check": -8.523323,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 21.5,
+      "z": -8.507291,
+      "sag": 0.692709,
+      "slope_deg": 3.690753,
+      "z_line_check": -8.507291,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 21.75,
+      "z": -8.49107,
+      "sag": 0.70893,
+      "slope_deg": 3.733729,
+      "z_line_check": -8.49107,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 22.0,
+      "z": -8.474662,
+      "sag": 0.725338,
+      "slope_deg": 3.776708,
+      "z_line_check": -8.474662,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 22.25,
+      "z": -8.458064,
+      "sag": 0.741936,
+      "slope_deg": 3.819688,
+      "z_line_check": -8.458064,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 22.5,
+      "z": -8.441279,
+      "sag": 0.758721,
+      "slope_deg": 3.862671,
+      "z_line_check": -8.441279,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 22.75,
+      "z": -8.424305,
+      "sag": 0.775695,
+      "slope_deg": 3.905656,
+      "z_line_check": -8.424305,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 23.0,
+      "z": -8.407143,
+      "sag": 0.792857,
+      "slope_deg": 3.948643,
+      "z_line_check": -8.407143,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 23.25,
+      "z": -8.389792,
+      "sag": 0.810208,
+      "slope_deg": 3.991632,
+      "z_line_check": -8.389792,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 23.5,
+      "z": -8.372253,
+      "sag": 0.827747,
+      "slope_deg": 4.034623,
+      "z_line_check": -8.372253,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 23.75,
+      "z": -8.354525,
+      "sag": 0.845475,
+      "slope_deg": 4.077617,
+      "z_line_check": -8.354525,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 24.0,
+      "z": -8.336609,
+      "sag": 0.863391,
+      "slope_deg": 4.120613,
+      "z_line_check": -8.336609,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 24.25,
+      "z": -8.318504,
+      "sag": 0.881496,
+      "slope_deg": 4.163612,
+      "z_line_check": -8.318504,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 24.5,
+      "z": -8.30021,
+      "sag": 0.89979,
+      "slope_deg": 4.206612,
+      "z_line_check": -8.300211,
+      "line_check_dev": 0.0
+     }
+    ],
+    "line_check_max_dev": 0.0,
+    "slope_note": "slope_deg = angle of the surface tangent from the radial plane = asin(r/R); z rises toward the rim for front faces and falls for back faces"
+   },
+   "B_back": {
+    "radius_of_curvature": 105.89,
+    "sphere_center_z": -100.59,
+    "vertex_z": 5.3,
+    "convex_toward": "+Z",
+    "corner_z_analytic": 2.426708,
+    "corner_z_from_edge_circle": 2.426708,
+    "corner_r": 24.5,
+    "rows": [
+     {
+      "r": 20.0,
+      "z": 3.394095,
+      "sag": 1.905905,
+      "slope_deg": 10.887152,
+      "z_line_check": 3.394095,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 20.25,
+      "z": 3.345699,
+      "sag": 1.954301,
+      "slope_deg": 11.024936,
+      "z_line_check": 3.345699,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 20.5,
+      "z": 3.296679,
+      "sag": 2.003321,
+      "slope_deg": 11.162783,
+      "z_line_check": 3.296679,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 20.75,
+      "z": 3.247034,
+      "sag": 2.052966,
+      "slope_deg": 11.300697,
+      "z_line_check": 3.247034,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 21.0,
+      "z": 3.196763,
+      "sag": 2.103237,
+      "slope_deg": 11.438677,
+      "z_line_check": 3.196763,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 21.25,
+      "z": 3.145865,
+      "sag": 2.154135,
+      "slope_deg": 11.576724,
+      "z_line_check": 3.145865,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 21.5,
+      "z": 3.094339,
+      "sag": 2.205661,
+      "slope_deg": 11.714839,
+      "z_line_check": 3.094339,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 21.75,
+      "z": 3.042184,
+      "sag": 2.257816,
+      "slope_deg": 11.853023,
+      "z_line_check": 3.042184,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 22.0,
+      "z": 2.9894,
+      "sag": 2.3106,
+      "slope_deg": 11.991277,
+      "z_line_check": 2.9894,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 22.25,
+      "z": 2.935985,
+      "sag": 2.364015,
+      "slope_deg": 12.129602,
+      "z_line_check": 2.935985,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 22.5,
+      "z": 2.881939,
+      "sag": 2.418061,
+      "slope_deg": 12.267999,
+      "z_line_check": 2.881939,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 22.75,
+      "z": 2.82726,
+      "sag": 2.47274,
+      "slope_deg": 12.406469,
+      "z_line_check": 2.82726,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 23.0,
+      "z": 2.771947,
+      "sag": 2.528053,
+      "slope_deg": 12.545012,
+      "z_line_check": 2.771947,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 23.25,
+      "z": 2.716,
+      "sag": 2.584,
+      "slope_deg": 12.68363,
+      "z_line_check": 2.716,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 23.5,
+      "z": 2.659417,
+      "sag": 2.640583,
+      "slope_deg": 12.822323,
+      "z_line_check": 2.659417,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 23.75,
+      "z": 2.602197,
+      "sag": 2.697803,
+      "slope_deg": 12.961093,
+      "z_line_check": 2.602197,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 24.0,
+      "z": 2.54434,
+      "sag": 2.75566,
+      "slope_deg": 13.099941,
+      "z_line_check": 2.54434,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 24.25,
+      "z": 2.485844,
+      "sag": 2.814156,
+      "slope_deg": 13.238866,
+      "z_line_check": 2.485844,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 24.5,
+      "z": 2.426708,
+      "sag": 2.873292,
+      "slope_deg": 13.377871,
+      "z_line_check": 2.42671,
+      "line_check_dev": 0.0
+     }
+    ],
+    "line_check_max_dev": 0.0,
+    "slope_note": "slope_deg = angle of the surface tangent from the radial plane = asin(r/R); z rises toward the rim for front faces and falls for back faces"
+   },
+   "A_front": {
+    "radius_of_curvature": 105.89,
+    "sphere_center_z": 112.19,
+    "vertex_z": 6.3,
+    "convex_toward": "-Z",
+    "corner_z_analytic": 9.173292,
+    "corner_z_from_edge_circle": 9.173292,
+    "corner_r": 24.5,
+    "rows": [
+     {
+      "r": 20.0,
+      "z": 8.205905,
+      "sag": 1.905905,
+      "slope_deg": 10.887152,
+      "z_line_check": 8.205905,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 20.25,
+      "z": 8.254301,
+      "sag": 1.954301,
+      "slope_deg": 11.024936,
+      "z_line_check": 8.254301,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 20.5,
+      "z": 8.303321,
+      "sag": 2.003321,
+      "slope_deg": 11.162783,
+      "z_line_check": 8.303321,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 20.75,
+      "z": 8.352966,
+      "sag": 2.052966,
+      "slope_deg": 11.300697,
+      "z_line_check": 8.352966,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 21.0,
+      "z": 8.403237,
+      "sag": 2.103237,
+      "slope_deg": 11.438677,
+      "z_line_check": 8.403237,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 21.25,
+      "z": 8.454135,
+      "sag": 2.154135,
+      "slope_deg": 11.576724,
+      "z_line_check": 8.454135,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 21.5,
+      "z": 8.505661,
+      "sag": 2.205661,
+      "slope_deg": 11.714839,
+      "z_line_check": 8.505661,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 21.75,
+      "z": 8.557816,
+      "sag": 2.257816,
+      "slope_deg": 11.853023,
+      "z_line_check": 8.557816,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 22.0,
+      "z": 8.6106,
+      "sag": 2.3106,
+      "slope_deg": 11.991277,
+      "z_line_check": 8.6106,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 22.25,
+      "z": 8.664015,
+      "sag": 2.364015,
+      "slope_deg": 12.129602,
+      "z_line_check": 8.664015,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 22.5,
+      "z": 8.718061,
+      "sag": 2.418061,
+      "slope_deg": 12.267999,
+      "z_line_check": 8.718061,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 22.75,
+      "z": 8.77274,
+      "sag": 2.47274,
+      "slope_deg": 12.406469,
+      "z_line_check": 8.77274,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 23.0,
+      "z": 8.828053,
+      "sag": 2.528053,
+      "slope_deg": 12.545012,
+      "z_line_check": 8.828053,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 23.25,
+      "z": 8.884,
+      "sag": 2.584,
+      "slope_deg": 12.68363,
+      "z_line_check": 8.884,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 23.5,
+      "z": 8.940583,
+      "sag": 2.640583,
+      "slope_deg": 12.822323,
+      "z_line_check": 8.940583,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 23.75,
+      "z": 8.997803,
+      "sag": 2.697803,
+      "slope_deg": 12.961093,
+      "z_line_check": 8.997803,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 24.0,
+      "z": 9.05566,
+      "sag": 2.75566,
+      "slope_deg": 13.099941,
+      "z_line_check": 9.05566,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 24.25,
+      "z": 9.114156,
+      "sag": 2.814156,
+      "slope_deg": 13.238866,
+      "z_line_check": 9.114156,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 24.5,
+      "z": 9.173292,
+      "sag": 2.873292,
+      "slope_deg": 13.377871,
+      "z_line_check": 9.17329,
+      "line_check_dev": 0.0
+     }
+    ],
+    "line_check_max_dev": 0.0,
+    "slope_note": "slope_deg = angle of the surface tangent from the radial plane = asin(r/R); z rises toward the rim for front faces and falls for back faces"
+   },
+   "A_back": {
+    "radius_of_curvature": 334.0,
+    "sphere_center_z": -313.2,
+    "vertex_z": 20.8,
+    "convex_toward": "+Z",
+    "corner_z_analytic": 19.90021,
+    "corner_z_from_edge_circle": 19.90021,
+    "corner_r": 24.5,
+    "rows": [
+     {
+      "r": 20.0,
+      "z": 20.20066,
+      "sag": 0.59934,
+      "slope_deg": 3.432939,
+      "z_line_check": 20.20066,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 20.25,
+      "z": 20.185569,
+      "sag": 0.614431,
+      "slope_deg": 3.475903,
+      "z_line_check": 20.185569,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 20.5,
+      "z": 20.17029,
+      "sag": 0.62971,
+      "slope_deg": 3.518869,
+      "z_line_check": 20.17029,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 20.75,
+      "z": 20.154822,
+      "sag": 0.645178,
+      "slope_deg": 3.561837,
+      "z_line_check": 20.154822,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 21.0,
+      "z": 20.139167,
+      "sag": 0.660833,
+      "slope_deg": 3.604807,
+      "z_line_check": 20.139167,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 21.25,
+      "z": 20.123323,
+      "sag": 0.676677,
+      "slope_deg": 3.647779,
+      "z_line_check": 20.123323,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 21.5,
+      "z": 20.107291,
+      "sag": 0.692709,
+      "slope_deg": 3.690753,
+      "z_line_check": 20.107291,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 21.75,
+      "z": 20.09107,
+      "sag": 0.70893,
+      "slope_deg": 3.733729,
+      "z_line_check": 20.09107,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 22.0,
+      "z": 20.074662,
+      "sag": 0.725338,
+      "slope_deg": 3.776708,
+      "z_line_check": 20.074662,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 22.25,
+      "z": 20.058064,
+      "sag": 0.741936,
+      "slope_deg": 3.819688,
+      "z_line_check": 20.058064,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 22.5,
+      "z": 20.041279,
+      "sag": 0.758721,
+      "slope_deg": 3.862671,
+      "z_line_check": 20.041279,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 22.75,
+      "z": 20.024305,
+      "sag": 0.775695,
+      "slope_deg": 3.905656,
+      "z_line_check": 20.024305,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 23.0,
+      "z": 20.007143,
+      "sag": 0.792857,
+      "slope_deg": 3.948643,
+      "z_line_check": 20.007143,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 23.25,
+      "z": 19.989792,
+      "sag": 0.810208,
+      "slope_deg": 3.991632,
+      "z_line_check": 19.989792,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 23.5,
+      "z": 19.972253,
+      "sag": 0.827747,
+      "slope_deg": 4.034623,
+      "z_line_check": 19.972253,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 23.75,
+      "z": 19.954525,
+      "sag": 0.845475,
+      "slope_deg": 4.077617,
+      "z_line_check": 19.954525,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 24.0,
+      "z": 19.936609,
+      "sag": 0.863391,
+      "slope_deg": 4.120613,
+      "z_line_check": 19.936609,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 24.25,
+      "z": 19.918504,
+      "sag": 0.881496,
+      "slope_deg": 4.163612,
+      "z_line_check": 19.918504,
+      "line_check_dev": 0.0
+     },
+     {
+      "r": 24.5,
+      "z": 19.90021,
+      "sag": 0.89979,
+      "slope_deg": 4.206612,
+      "z_line_check": 19.900211,
+      "line_check_dev": 0.0
+     }
+    ],
+    "line_check_max_dev": 0.0,
+    "slope_note": "slope_deg = angle of the surface tangent from the radial plane = asin(r/R); z rises toward the rim for front faces and falls for back faces"
+   }
+  },
+  "stack": {
+   "order_from_front": [
+    "lens_b",
+    "lens_a"
+   ],
+   "vertex_gap": 1.0,
+   "rim_gap": [
+    {
+     "r": 22.0,
+     "B_back_z": 2.9894,
+     "A_front_z": 8.6106,
+     "gap_analytic": 5.6212,
+     "gap_line_intersection": 5.6212,
+     "r_used_for_line": 22.0
+    },
+    {
+     "r": 23.0,
+     "B_back_z": 2.771947,
+     "A_front_z": 8.828053,
+     "gap_analytic": 6.056106,
+     "gap_line_intersection": 6.056106,
+     "r_used_for_line": 23.0
+    },
+    {
+     "r": 24.0,
+     "B_back_z": 2.54434,
+     "A_front_z": 9.05566,
+     "gap_analytic": 6.51132,
+     "gap_line_intersection": 6.51132,
+     "r_used_for_line": 24.0
+    },
+    {
+     "r": 24.5,
+     "B_back_z": 2.426708,
+     "A_front_z": 9.173292,
+     "gap_analytic": 6.746584,
+     "gap_line_intersection": 6.74658,
+     "r_used_for_line": 24.49999
+    },
+    {
+     "r": 22.4,
+     "B_back_z": 2.903633,
+     "A_front_z": 8.696367,
+     "gap_analytic": 5.792734
+    },
+    {
+     "r": 22.5,
+     "B_back_z": 2.881939,
+     "A_front_z": 8.718061,
+     "gap_analytic": 5.836123
+    },
+    {
+     "r": 23.5,
+     "B_back_z": 2.659417,
+     "A_front_z": 8.940583,
+     "gap_analytic": 6.281166
+    }
+   ],
+   "spacer_spec_range": [
+    5.8,
+    6.8
+   ],
+   "seat_cones": {
+    "B_front": {
+     "band_r": [
+      23.0,
+      24.0
+     ],
+     "fit": "least squares z = apex_z + k*r on 201 points",
+     "k_dz_dr": 0.070534,
+     "apex": [
+      0.0,
+      0.0,
+      -10.029678
+     ],
+     "half_angle_deg_from_axis": 85.965374,
+     "surface_angle_deg_from_radial_plane": 4.034626,
+     "apex_side": "air side (outside the glass, beyond the vertex plane)",
+     "apex_minus_vertex_z": -0.829678,
+     "max_axial_dev": 0.00025,
+     "max_normal_dev": 0.00025,
+     "cone_z_at_band_ends": [
+      -8.407393,
+      -8.336859
+     ],
+     "surface_z_at_band_ends": [
+      -8.407143,
+      -8.336609
+     ]
+    },
+    "B_back": {
+     "band_r": [
+      23.0,
+      24.0
+     ],
+     "fit": "least squares z = apex_z + k*r on 201 points",
+     "k_dz_dr": -0.227606,
+     "apex": [
+      0.0,
+      0.0,
+      8.007727
+     ],
+     "half_angle_deg_from_axis": 77.177584,
+     "surface_angle_deg_from_radial_plane": 12.822416,
+     "apex_side": "air side (outside the glass, beyond the vertex plane)",
+     "apex_minus_vertex_z": 2.707727,
+     "max_axial_dev": 0.000845,
+     "max_normal_dev": 0.000824,
+     "cone_z_at_band_ends": [
+      2.772791,
+      2.545185
+     ],
+     "surface_z_at_band_ends": [
+      2.771947,
+      2.54434
+     ]
+    },
+    "A_front": {
+     "band_r": [
+      23.0,
+      24.0
+     ],
+     "fit": "least squares z = apex_z + k*r on 201 points",
+     "k_dz_dr": 0.227606,
+     "apex": [
+      0.0,
+      0.0,
+      3.592273
+     ],
+     "half_angle_deg_from_axis": 77.177584,
+     "surface_angle_deg_from_radial_plane": 12.822416,
+     "apex_side": "air side (outside the glass, beyond the vertex plane)",
+     "apex_minus_vertex_z": -2.707727,
+     "max_axial_dev": 0.000845,
+     "max_normal_dev": 0.000824,
+     "cone_z_at_band_ends": [
+      8.827209,
+      9.054815
+     ],
+     "surface_z_at_band_ends": [
+      8.828053,
+      9.05566
+     ]
+    },
+    "A_back": {
+     "band_r": [
+      23.0,
+      24.0
+     ],
+     "fit": "least squares z = apex_z + k*r on 201 points",
+     "k_dz_dr": -0.070534,
+     "apex": [
+      0.0,
+      0.0,
+      21.629678
+     ],
+     "half_angle_deg_from_axis": 85.965374,
+     "surface_angle_deg_from_radial_plane": 4.034626,
+     "apex_side": "air side (outside the glass, beyond the vertex plane)",
+     "apex_minus_vertex_z": 0.829678,
+     "max_axial_dev": 0.00025,
+     "max_normal_dev": 0.00025,
+     "cone_z_at_band_ends": [
+      20.007393,
+      19.936859
+     ],
+     "surface_z_at_band_ends": [
+      20.007143,
+      19.936609
+     ]
+    }
+   },
+   "seat_cones_band_23.5_24.5": {
+    "B_front": {
+     "band_r": [
+      23.5,
+      24.5
+     ],
+     "fit": "least squares z = apex_z + k*r on 201 points",
+     "k_dz_dr": 0.072043,
+     "apex": [
+      0.0,
+      0.0,
+      -10.065503
+     ],
+     "half_angle_deg_from_axis": 85.879384,
+     "surface_angle_deg_from_radial_plane": 4.120616,
+     "apex_side": "air side (outside the glass, beyond the vertex plane)",
+     "apex_minus_vertex_z": -0.865503,
+     "max_axial_dev": 0.00025,
+     "max_normal_dev": 0.00025,
+     "cone_z_at_band_ends": [
+      -8.372503,
+      -8.30046
+     ],
+     "surface_z_at_band_ends": [
+      -8.372253,
+      -8.30021
+     ]
+    },
+    "B_back": {
+     "band_r": [
+      23.5,
+      24.5
+     ],
+     "fit": "least squares z = apex_z + k*r on 201 points",
+     "k_dz_dr": -0.232708,
+     "apex": [
+      0.0,
+      0.0,
+      8.128901
+     ],
+     "half_angle_deg_from_axis": 76.899964,
+     "surface_angle_deg_from_radial_plane": 13.100036,
+     "apex_side": "air side (outside the glass, beyond the vertex plane)",
+     "apex_minus_vertex_z": 2.828901,
+     "max_axial_dev": 0.000848,
+     "max_normal_dev": 0.000826,
+     "cone_z_at_band_ends": [
+      2.660264,
+      2.427556
+     ],
+     "surface_z_at_band_ends": [
+      2.659417,
+      2.426708
+     ]
+    },
+    "A_front": {
+     "band_r": [
+      23.5,
+      24.5
+     ],
+     "fit": "least squares z = apex_z + k*r on 201 points",
+     "k_dz_dr": 0.232708,
+     "apex": [
+      0.0,
+      0.0,
+      3.471099
+     ],
+     "half_angle_deg_from_axis": 76.899964,
+     "surface_angle_deg_from_radial_plane": 13.100036,
+     "apex_side": "air side (outside the glass, beyond the vertex plane)",
+     "apex_minus_vertex_z": -2.828901,
+     "max_axial_dev": 0.000848,
+     "max_normal_dev": 0.000826,
+     "cone_z_at_band_ends": [
+      8.939736,
+      9.172444
+     ],
+     "surface_z_at_band_ends": [
+      8.940583,
+      9.173292
+     ]
+    },
+    "A_back": {
+     "band_r": [
+      23.5,
+      24.5
+     ],
+     "fit": "least squares z = apex_z + k*r on 201 points",
+     "k_dz_dr": -0.072043,
+     "apex": [
+      0.0,
+      0.0,
+      21.665503
+     ],
+     "half_angle_deg_from_axis": 85.879384,
+     "surface_angle_deg_from_radial_plane": 4.120616,
+     "apex_side": "air side (outside the glass, beyond the vertex plane)",
+     "apex_minus_vertex_z": 0.865503,
+     "max_axial_dev": 0.00025,
+     "max_normal_dev": 0.00025,
+     "cone_z_at_band_ends": [
+      19.972503,
+      19.90046
+     ],
+     "surface_z_at_band_ends": [
+      19.972253,
+      19.90021
+     ]
+    }
+   }
+  },
+  "sampling": {
+   "search_cylinder": {
+    "r_max": 80.0,
+    "z": [
+     -34.2,
+     65.8
+    ]
+   },
+   "spacing": {
+    "mirror": 0.2,
+    "others": 0.5
+   },
+   "tessellation_linear_deflection": 0.01,
+   "n_points": {
+    "mirror": 371676,
+    "condenser": 77144,
+    "llg": 757,
+    "trap": 132346,
+    "top_slide": 613349,
+    "stage_fixed": 313614,
+    "evm": 0,
+    "breadboard": 0,
+    "spreader": 0,
+    "db9": 0
+   },
+   "parts_outside_search_cylinder": {
+    "evm": {
+     "bbox_lower_bound_to_search_cylinder": 63.284294
+    },
+    "breadboard": {
+     "bbox_lower_bound_to_search_cylinder": 9.3
+    },
+    "spreader": {
+     "bbox_lower_bound_to_search_cylinder": 70.414979
+    },
+    "db9": {
+     "bbox_lower_bound_to_search_cylinder": 83.144526
+    }
+   },
+   "error_bound_note": "a sampled minimum distance overestimates the true one by at most the spacing plus the tessellation deflection"
+  },
+  "mirror": {
+   "proximity": {
+    "s=-5": {
+     "lens_b": {
+      "brepextrema": 1.158548,
+      "point_on_part": [
+       18.300616,
+       -17.841504,
+       -13.771402
+      ],
+      "point_on_lens": [
+       17.542769,
+       -17.102669,
+       -13.30021
+      ],
+      "point_on_lens_azimuth_deg": 315.727787,
+      "point_on_lens_zprime": 0.89979,
+      "sampled": 1.159838,
+      "sampled_point_on_part": [
+       18.341507,
+       -17.779717,
+       -13.804123
+      ],
+      "overlap_volume_if_touching": null,
+      "overlap_volume": 0.0
+     },
+     "lens_a": {
+      "brepextrema": 10.113382,
+      "point_on_part": [
+       21.248809,
+       -20.722449,
+       -4.512499
+      ],
+      "point_on_lens": [
+       17.539998,
+       -17.10551,
+       4.173292
+      ],
+      "sampled": 10.113436,
+      "sampled_point_on_part": [
+       21.223332,
+       -20.748363,
+       -4.512636
+      ]
+     }
+    },
+    "s=+0": {
+     "lens_b": {
+      "brepextrema": 3.192101,
+      "point_on_part": [
+       19.619255,
+       -19.150219,
+       -9.598475
+      ],
+      "point_on_lens": [
+       17.532421,
+       -17.113276,
+       -8.30021
+      ],
+      "point_on_lens_azimuth_deg": 315.693134,
+      "point_on_lens_zprime": 0.89979,
+      "sampled": 3.192268,
+      "sampled_point_on_part": [
+       19.631443,
+       -19.135518,
+       -9.602341
+      ],
+      "overlap_volume_if_touching": null,
+      "overlap_volume": 0.0
+     },
+     "lens_a": {
+      "brepextrema": 14.63346,
+      "point_on_part": [
+       21.260202,
+       -20.710905,
+       -4.512451
+      ],
+      "point_on_lens": [
+       17.549343,
+       -17.095923,
+       9.173292
+      ],
+      "sampled": 14.633553,
+      "sampled_point_on_part": [
+       21.223332,
+       -20.748363,
+       -4.512636
+      ]
+     }
+    },
+    "s=+25": {
+     "lens_b": {
+      "brepextrema": 21.835692,
+      "point_on_part": [
+       21.271756,
+       -20.699225,
+       -4.512412
+      ],
+      "point_on_lens": [
+       17.558803,
+       -17.086206,
+       16.69979
+      ],
+      "point_on_lens_azimuth_deg": 315.781529,
+      "point_on_lens_zprime": 0.89979,
+      "sampled": 21.835825,
+      "sampled_point_on_part": [
+       21.223332,
+       -20.748363,
+       -4.512636
+      ],
+      "overlap_volume_if_touching": null,
+      "overlap_volume": 0.0
+     },
+     "lens_a": {
+      "brepextrema": 38.88748,
+      "point_on_part": [
+       21.275737,
+       -20.695207,
+       -4.5124
+      ],
+      "point_on_lens": [
+       15.561037,
+       -15.136439,
+       33.549108
+      ],
+      "sampled": 38.887628,
+      "sampled_point_on_part": [
+       21.223332,
+       -20.748363,
+       -4.512636
+      ]
+     }
+    }
+   },
+   "intrusion": {
+    "s=-5": {
+     "approach_envelope": {
+      "azimuth_deg": [
+       286.353528,
+       340.338801
+      ],
+      "z_prime": [
+       -21.999508,
+       11.687364
+      ]
+     },
+     "material_in_annulus": {
+      "azimuth_deg": [
+       290.753176,
+       336.631758
+      ],
+      "z_prime": [
+       -19.999508,
+       9.687364
+      ]
+     },
+     "by_azimuth_2deg": [
+      [
+       290.0,
+       292.0,
+       -21.999508,
+       -14.610959,
+       23.05813,
+       0.0
+      ],
+      [
+       292.0,
+       294.0,
+       -21.99825,
+       -8.36666,
+       22.504853,
+       0.0
+      ],
+      [
+       294.0,
+       296.0,
+       -21.999091,
+       -0.934713,
+       22.505294,
+       0.0
+      ],
+      [
+       296.0,
+       298.0,
+       -21.568423,
+       5.60458,
+       22.50314,
+       0.0
+      ],
+      [
+       298.0,
+       300.0,
+       -20.990345,
+       9.734034,
+       22.50122,
+       0.0
+      ],
+      [
+       300.0,
+       302.0,
+       -20.417814,
+       10.525938,
+       22.5122,
+       0.0
+      ],
+      [
+       302.0,
+       304.0,
+       -19.856049,
+       10.941131,
+       22.501536,
+       0.0
+      ],
+      [
+       304.0,
+       306.0,
+       -19.314597,
+       11.182107,
+       22.506169,
+       0.0
+      ],
+      [
+       306.0,
+       308.0,
+       -18.774954,
+       11.379215,
+       22.509381,
+       0.0
+      ],
+      [
+       308.0,
+       310.0,
+       -18.30045,
+       11.526692,
+       22.503059,
+       0.0
+      ],
+      [
+       310.0,
+       312.0,
+       -17.755609,
+       11.616002,
+       22.509584,
+       0.0
+      ],
+      [
+       312.0,
+       314.0,
+       -17.27655,
+       11.669271,
+       22.50018,
+       0.0
+      ],
+      [
+       314.0,
+       316.0,
+       -16.8444,
+       11.687364,
+       22.507356,
+       0.0
+      ],
+      [
+       316.0,
+       318.0,
+       -16.361596,
+       11.684853,
+       22.500085,
+       0.0
+      ],
+      [
+       318.0,
+       320.0,
+       -15.945296,
+       11.6664,
+       22.50027,
+       0.0
+      ],
+      [
+       320.0,
+       322.0,
+       -15.53675,
+       11.610291,
+       22.503173,
+       0.0
+      ],
+      [
+       322.0,
+       324.0,
+       -15.110635,
+       11.500823,
+       22.509123,
+       0.0
+      ],
+      [
+       324.0,
+       326.0,
+       -14.743179,
+       11.365586,
+       22.509859,
+       0.0
+      ],
+      [
+       326.0,
+       328.0,
+       -14.386808,
+       11.167315,
+       22.502098,
+       0.0
+      ],
+      [
+       328.0,
+       330.0,
+       -14.047828,
+       10.845927,
+       22.516916,
+       0.0
+      ],
+      [
+       330.0,
+       332.0,
+       -13.717386,
+       10.456581,
+       22.502977,
+       0.0
+      ],
+      [
+       332.0,
+       334.0,
+       -13.416079,
+       8.877578,
+       23.0223,
+       0.0
+      ],
+      [
+       334.0,
+       336.0,
+       -12.698517,
+       3.742608,
+       24.757038,
+       0.0
+      ],
+      [
+       336.0,
+       338.0,
+       -10.981682,
+       -2.900196,
+       27.983193,
+       0.0
+      ]
+     ],
+     "by_azimuth_columns": [
+      "az_from",
+      "az_to",
+      "zprime_min_approach",
+      "zprime_max_approach",
+      "r_min_of_points_within_2mm_of_annulus (>= 22.5 by construction)",
+      "min_radial_gap_to_annulus"
+     ],
+     "by_zprime_1mm": [
+      [
+       -22,
+       -21,
+       286.353528,
+       302.598849
+      ],
+      [
+       -21,
+       -20,
+       286.353528,
+       306.147356
+      ],
+      [
+       -20,
+       -19,
+       286.353528,
+       309.828807
+      ],
+      [
+       -19,
+       -18,
+       286.353528,
+       313.677747
+      ],
+      [
+       -18,
+       -17,
+       286.353528,
+       317.89865
+      ],
+      [
+       -17,
+       -16,
+       286.800997,
+       322.287483
+      ],
+      [
+       -16,
+       -15,
+       287.28778,
+       327.188206
+      ],
+      [
+       -15,
+       -14,
+       287.695232,
+       332.48247
+      ],
+      [
+       -14,
+       -13,
+       288.130757,
+       338.13358
+      ],
+      [
+       -13,
+       -12,
+       288.536358,
+       339.357472
+      ],
+      [
+       -12,
+       -11,
+       288.940147,
+       340.093048
+      ],
+      [
+       -11,
+       -10,
+       289.32497,
+       340.334301
+      ],
+      [
+       -10,
+       -9,
+       289.704412,
+       340.338801
+      ],
+      [
+       -9,
+       -8,
+       290.061187,
+       340.338801
+      ],
+      [
+       -8,
+       -7,
+       290.422693,
+       340.338801
+      ],
+      [
+       -7,
+       -6,
+       290.757516,
+       340.338801
+      ],
+      [
+       -6,
+       -5,
+       291.101391,
+       340.338801
+      ],
+      [
+       -5,
+       -4,
+       291.414476,
+       340.123114
+      ],
+      [
+       -4,
+       -3,
+       291.741605,
+       339.778721
+      ],
+      [
+       -3,
+       -2,
+       292.03187,
+       339.461422
+      ],
+      [
+       -2,
+       -1,
+       292.330361,
+       339.154443
+      ],
+      [
+       -1,
+       0,
+       292.63561,
+       338.833872
+      ],
+      [
+       0,
+       1,
+       292.906753,
+       338.519313
+      ],
+      [
+       1,
+       2,
+       293.217347,
+       338.18581
+      ],
+      [
+       2,
+       3,
+       293.546713,
+       337.861388
+      ],
+      [
+       3,
+       4,
+       293.905319,
+       337.495495
+      ],
+      [
+       4,
+       5,
+       294.265666,
+       337.086309
+      ],
+      [
+       5,
+       6,
+       294.683335,
+       336.702677
+      ],
+      [
+       6,
+       7,
+       295.074959,
+       336.2737
+      ],
+      [
+       7,
+       8,
+       295.512792,
+       335.830195
+      ],
+      [
+       8,
+       9,
+       295.965704,
+       335.352632
+      ],
+      [
+       9,
+       10,
+       296.443228,
+       334.874933
+      ],
+      [
+       10,
+       11,
+       297.009922,
+       334.347794
+      ],
+      [
+       11,
+       12,
+       300.867129,
+       330.65236
+      ]
+     ],
+     "by_zprime_columns": [
+      "zprime_from",
+      "zprime_to",
+      "az_min",
+      "az_max"
+     ],
+     "r_min_by_zprime_1mm": [
+      [
+       -20,
+       -19,
+       18.988357,
+       300.675477
+      ],
+      [
+       -19,
+       -18,
+       18.217264,
+       304.941379
+      ],
+      [
+       -18,
+       -17,
+       17.992325,
+       310.221005
+      ],
+      [
+       -17,
+       -16,
+       17.993887,
+       311.15821
+      ],
+      [
+       -16,
+       -15,
+       18.268164,
+       315.362348
+      ],
+      [
+       -15,
+       -14,
+       18.713382,
+       314.911796
+      ],
+      [
+       -14,
+       -13,
+       19.159985,
+       316.180683
+      ],
+      [
+       -13,
+       -12,
+       19.601546,
+       314.943601
+      ],
+      [
+       -12,
+       -11,
+       20.047957,
+       316.848123
+      ],
+      [
+       -11,
+       -10,
+       20.489715,
+       314.972648
+      ],
+      [
+       -10,
+       -9,
+       20.942897,
+       315.918247
+      ],
+      [
+       -9,
+       -8,
+       21.37789,
+       314.999282
+      ],
+      [
+       -8,
+       -7,
+       21.83041,
+       317.224997
+      ],
+      [
+       -7,
+       -6,
+       22.266068,
+       315.023791
+      ],
+      [
+       -6,
+       -5,
+       22.699493,
+       316.181663
+      ],
+      [
+       -5,
+       -4,
+       23.154251,
+       315.04642
+      ],
+      [
+       -4,
+       -3,
+       23.588885,
+       316.104604
+      ],
+      [
+       -3,
+       -2,
+       24.042436,
+       315.067377
+      ],
+      [
+       -2,
+       -1,
+       24.479596,
+       315.915073
+      ],
+      [
+       -1,
+       0,
+       24.930625,
+       315.08684
+      ],
+      [
+       0,
+       1,
+       25.372714,
+       315.821891
+      ],
+      [
+       1,
+       2,
+       25.818817,
+       315.104965
+      ],
+      [
+       2,
+       3,
+       26.258918,
+       315.711741
+      ],
+      [
+       3,
+       4,
+       26.708194,
+       315.175639
+      ],
+      [
+       4,
+       5,
+       27.149756,
+       315.844851
+      ],
+      [
+       5,
+       6,
+       27.598425,
+       316.154472
+      ],
+      [
+       6,
+       7,
+       28.041976,
+       315.781437
+      ],
+      [
+       7,
+       8,
+       28.485278,
+       315.848243
+      ],
+      [
+       8,
+       9,
+       28.929493,
+       315.714348
+      ],
+      [
+       9,
+       10,
+       29.37534,
+       315.658055
+      ]
+     ],
+     "r_min_by_zprime_columns": [
+      "zprime_from",
+      "zprime_to",
+      "r_min_of_part (any radius <= 40)",
+      "azimuth_at_r_min"
+     ]
+    },
+    "s=+0": {
+     "approach_envelope": {
+      "azimuth_deg": [
+       286.353528,
+       340.338801
+      ],
+      "z_prime": [
+       -26.999508,
+       6.687364
+      ]
+     },
+     "material_in_annulus": {
+      "azimuth_deg": [
+       290.753176,
+       336.631758
+      ],
+      "z_prime": [
+       -24.999508,
+       4.687364
+      ]
+     },
+     "by_azimuth_2deg": [
+      [
+       290.0,
+       292.0,
+       -26.999508,
+       -19.610959,
+       23.05813,
+       0.0
+      ],
+      [
+       292.0,
+       294.0,
+       -26.99825,
+       -13.36666,
+       22.504853,
+       0.0
+      ],
+      [
+       294.0,
+       296.0,
+       -26.999091,
+       -5.934713,
+       22.505294,
+       0.0
+      ],
+      [
+       296.0,
+       298.0,
+       -26.568423,
+       0.60458,
+       22.50314,
+       0.0
+      ],
+      [
+       298.0,
+       300.0,
+       -25.990345,
+       4.734034,
+       22.50122,
+       0.0
+      ],
+      [
+       300.0,
+       302.0,
+       -25.417814,
+       5.525938,
+       22.5122,
+       0.0
+      ],
+      [
+       302.0,
+       304.0,
+       -24.856049,
+       5.941131,
+       22.501536,
+       0.0
+      ],
+      [
+       304.0,
+       306.0,
+       -24.314597,
+       6.182107,
+       22.506169,
+       0.0
+      ],
+      [
+       306.0,
+       308.0,
+       -23.774954,
+       6.379215,
+       22.509381,
+       0.0
+      ],
+      [
+       308.0,
+       310.0,
+       -23.30045,
+       6.526692,
+       22.503059,
+       0.0
+      ],
+      [
+       310.0,
+       312.0,
+       -22.755609,
+       6.616002,
+       22.509584,
+       0.0
+      ],
+      [
+       312.0,
+       314.0,
+       -22.27655,
+       6.669271,
+       22.50018,
+       0.0
+      ],
+      [
+       314.0,
+       316.0,
+       -21.8444,
+       6.687364,
+       22.507356,
+       0.0
+      ],
+      [
+       316.0,
+       318.0,
+       -21.361596,
+       6.684853,
+       22.500085,
+       0.0
+      ],
+      [
+       318.0,
+       320.0,
+       -20.945296,
+       6.6664,
+       22.50027,
+       0.0
+      ],
+      [
+       320.0,
+       322.0,
+       -20.53675,
+       6.610291,
+       22.503173,
+       0.0
+      ],
+      [
+       322.0,
+       324.0,
+       -20.110635,
+       6.500823,
+       22.509123,
+       0.0
+      ],
+      [
+       324.0,
+       326.0,
+       -19.743179,
+       6.365586,
+       22.509859,
+       0.0
+      ],
+      [
+       326.0,
+       328.0,
+       -19.386808,
+       6.167315,
+       22.502098,
+       0.0
+      ],
+      [
+       328.0,
+       330.0,
+       -19.047828,
+       5.845927,
+       22.516916,
+       0.0
+      ],
+      [
+       330.0,
+       332.0,
+       -18.717386,
+       5.456581,
+       22.502977,
+       0.0
+      ],
+      [
+       332.0,
+       334.0,
+       -18.416079,
+       3.877578,
+       23.0223,
+       0.0
+      ],
+      [
+       334.0,
+       336.0,
+       -17.698517,
+       -1.257392,
+       24.757038,
+       0.0
+      ],
+      [
+       336.0,
+       338.0,
+       -15.981682,
+       -7.900196,
+       27.983193,
+       0.0
+      ]
+     ],
+     "by_azimuth_columns": [
+      "az_from",
+      "az_to",
+      "zprime_min_approach",
+      "zprime_max_approach",
+      "r_min_of_points_within_2mm_of_annulus (>= 22.5 by construction)",
+      "min_radial_gap_to_annulus"
+     ],
+     "by_zprime_1mm": [
+      [
+       -27,
+       -26,
+       286.353528,
+       302.598849
+      ],
+      [
+       -26,
+       -25,
+       286.353528,
+       306.147356
+      ],
+      [
+       -25,
+       -24,
+       286.353528,
+       309.828807
+      ],
+      [
+       -24,
+       -23,
+       286.353528,
+       313.677747
+      ],
+      [
+       -23,
+       -22,
+       286.353528,
+       317.89865
+      ],
+      [
+       -22,
+       -21,
+       286.800997,
+       322.287483
+      ],
+      [
+       -21,
+       -20,
+       287.28778,
+       327.188206
+      ],
+      [
+       -20,
+       -19,
+       287.695232,
+       332.48247
+      ],
+      [
+       -19,
+       -18,
+       288.130757,
+       338.13358
+      ],
+      [
+       -18,
+       -17,
+       288.536358,
+       339.357472
+      ],
+      [
+       -17,
+       -16,
+       288.940147,
+       340.093048
+      ],
+      [
+       -16,
+       -15,
+       289.32497,
+       340.334301
+      ],
+      [
+       -15,
+       -14,
+       289.704412,
+       340.338801
+      ],
+      [
+       -14,
+       -13,
+       290.061187,
+       340.338801
+      ],
+      [
+       -13,
+       -12,
+       290.422693,
+       340.338801
+      ],
+      [
+       -12,
+       -11,
+       290.757516,
+       340.338801
+      ],
+      [
+       -11,
+       -10,
+       291.101391,
+       340.338801
+      ],
+      [
+       -10,
+       -9,
+       291.414476,
+       340.123114
+      ],
+      [
+       -9,
+       -8,
+       291.741605,
+       339.778721
+      ],
+      [
+       -8,
+       -7,
+       292.03187,
+       339.461422
+      ],
+      [
+       -7,
+       -6,
+       292.330361,
+       339.154443
+      ],
+      [
+       -6,
+       -5,
+       292.63561,
+       338.833872
+      ],
+      [
+       -5,
+       -4,
+       292.906753,
+       338.519313
+      ],
+      [
+       -4,
+       -3,
+       293.217347,
+       338.18581
+      ],
+      [
+       -3,
+       -2,
+       293.546713,
+       337.861388
+      ],
+      [
+       -2,
+       -1,
+       293.905319,
+       337.495495
+      ],
+      [
+       -1,
+       0,
+       294.265666,
+       337.086309
+      ],
+      [
+       0,
+       1,
+       294.683335,
+       336.702677
+      ],
+      [
+       1,
+       2,
+       295.074959,
+       336.2737
+      ],
+      [
+       2,
+       3,
+       295.512792,
+       335.830195
+      ],
+      [
+       3,
+       4,
+       295.965704,
+       335.352632
+      ],
+      [
+       4,
+       5,
+       296.443228,
+       334.874933
+      ],
+      [
+       5,
+       6,
+       297.009922,
+       334.347794
+      ],
+      [
+       6,
+       7,
+       300.867129,
+       330.65236
+      ]
+     ],
+     "by_zprime_columns": [
+      "zprime_from",
+      "zprime_to",
+      "az_min",
+      "az_max"
+     ],
+     "r_min_by_zprime_1mm": [
+      [
+       -25,
+       -24,
+       18.988357,
+       300.675477
+      ],
+      [
+       -24,
+       -23,
+       18.217264,
+       304.941379
+      ],
+      [
+       -23,
+       -22,
+       17.992325,
+       310.221005
+      ],
+      [
+       -22,
+       -21,
+       17.993887,
+       311.15821
+      ],
+      [
+       -21,
+       -20,
+       18.268164,
+       315.362348
+      ],
+      [
+       -20,
+       -19,
+       18.713382,
+       314.911796
+      ],
+      [
+       -19,
+       -18,
+       19.159985,
+       316.180683
+      ],
+      [
+       -18,
+       -17,
+       19.601546,
+       314.943601
+      ],
+      [
+       -17,
+       -16,
+       20.047957,
+       316.848123
+      ],
+      [
+       -16,
+       -15,
+       20.489715,
+       314.972648
+      ],
+      [
+       -15,
+       -14,
+       20.942897,
+       315.918247
+      ],
+      [
+       -14,
+       -13,
+       21.37789,
+       314.999282
+      ],
+      [
+       -13,
+       -12,
+       21.83041,
+       317.224997
+      ],
+      [
+       -12,
+       -11,
+       22.266068,
+       315.023791
+      ],
+      [
+       -11,
+       -10,
+       22.699493,
+       316.181663
+      ],
+      [
+       -10,
+       -9,
+       23.154251,
+       315.04642
+      ],
+      [
+       -9,
+       -8,
+       23.588885,
+       316.104604
+      ],
+      [
+       -8,
+       -7,
+       24.042436,
+       315.067377
+      ],
+      [
+       -7,
+       -6,
+       24.479596,
+       315.915073
+      ],
+      [
+       -6,
+       -5,
+       24.930625,
+       315.08684
+      ],
+      [
+       -5,
+       -4,
+       25.372714,
+       315.821891
+      ],
+      [
+       -4,
+       -3,
+       25.818817,
+       315.104965
+      ],
+      [
+       -3,
+       -2,
+       26.258918,
+       315.711741
+      ],
+      [
+       -2,
+       -1,
+       26.708194,
+       315.175639
+      ],
+      [
+       -1,
+       0,
+       27.149756,
+       315.844851
+      ],
+      [
+       0,
+       1,
+       27.598425,
+       316.154472
+      ],
+      [
+       1,
+       2,
+       28.041976,
+       315.781437
+      ],
+      [
+       2,
+       3,
+       28.485278,
+       315.848243
+      ],
+      [
+       3,
+       4,
+       28.929493,
+       315.714348
+      ],
+      [
+       4,
+       5,
+       29.37534,
+       315.658055
+      ]
+     ],
+     "r_min_by_zprime_columns": [
+      "zprime_from",
+      "zprime_to",
+      "r_min_of_part (any radius <= 40)",
+      "azimuth_at_r_min"
+     ]
+    },
+    "s=+25": {
+     "approach_envelope": {
+      "azimuth_deg": [
+       286.353528,
+       340.338801
+      ],
+      "z_prime": [
+       -51.999508,
+       -18.312636
+      ]
+     },
+     "material_in_annulus": {
+      "azimuth_deg": [
+       290.753176,
+       336.631758
+      ],
+      "z_prime": [
+       -49.999508,
+       -20.312636
+      ]
+     },
+     "by_azimuth_2deg": [
+      [
+       290.0,
+       292.0,
+       -51.999508,
+       -44.610959,
+       23.05813,
+       0.0
+      ],
+      [
+       292.0,
+       294.0,
+       -51.99825,
+       -38.36666,
+       22.504853,
+       0.0
+      ],
+      [
+       294.0,
+       296.0,
+       -51.999091,
+       -30.934713,
+       22.505294,
+       0.0
+      ],
+      [
+       296.0,
+       298.0,
+       -51.568423,
+       -24.39542,
+       22.50314,
+       0.0
+      ],
+      [
+       298.0,
+       300.0,
+       -50.990345,
+       -20.265966,
+       22.50122,
+       0.0
+      ],
+      [
+       300.0,
+       302.0,
+       -50.417814,
+       -19.474062,
+       22.5122,
+       0.0
+      ],
+      [
+       302.0,
+       304.0,
+       -49.856049,
+       -19.058869,
+       22.501536,
+       0.0
+      ],
+      [
+       304.0,
+       306.0,
+       -49.314597,
+       -18.817893,
+       22.506169,
+       0.0
+      ],
+      [
+       306.0,
+       308.0,
+       -48.774954,
+       -18.620785,
+       22.509381,
+       0.0
+      ],
+      [
+       308.0,
+       310.0,
+       -48.30045,
+       -18.473308,
+       22.503059,
+       0.0
+      ],
+      [
+       310.0,
+       312.0,
+       -47.755609,
+       -18.383998,
+       22.509584,
+       0.0
+      ],
+      [
+       312.0,
+       314.0,
+       -47.27655,
+       -18.330729,
+       22.50018,
+       0.0
+      ],
+      [
+       314.0,
+       316.0,
+       -46.8444,
+       -18.312636,
+       22.507356,
+       0.0
+      ],
+      [
+       316.0,
+       318.0,
+       -46.361596,
+       -18.315147,
+       22.500085,
+       0.0
+      ],
+      [
+       318.0,
+       320.0,
+       -45.945296,
+       -18.3336,
+       22.50027,
+       0.0
+      ],
+      [
+       320.0,
+       322.0,
+       -45.53675,
+       -18.389709,
+       22.503173,
+       0.0
+      ],
+      [
+       322.0,
+       324.0,
+       -45.110635,
+       -18.499177,
+       22.509123,
+       0.0
+      ],
+      [
+       324.0,
+       326.0,
+       -44.743179,
+       -18.634414,
+       22.509859,
+       0.0
+      ],
+      [
+       326.0,
+       328.0,
+       -44.386808,
+       -18.832685,
+       22.502098,
+       0.0
+      ],
+      [
+       328.0,
+       330.0,
+       -44.047828,
+       -19.154073,
+       22.516916,
+       0.0
+      ],
+      [
+       330.0,
+       332.0,
+       -43.717386,
+       -19.543419,
+       22.502977,
+       0.0
+      ],
+      [
+       332.0,
+       334.0,
+       -43.416079,
+       -21.122422,
+       23.0223,
+       0.0
+      ],
+      [
+       334.0,
+       336.0,
+       -42.698517,
+       -26.257392,
+       24.757038,
+       0.0
+      ],
+      [
+       336.0,
+       338.0,
+       -40.981682,
+       -32.900196,
+       27.983193,
+       0.0
+      ]
+     ],
+     "by_azimuth_columns": [
+      "az_from",
+      "az_to",
+      "zprime_min_approach",
+      "zprime_max_approach",
+      "r_min_of_points_within_2mm_of_annulus (>= 22.5 by construction)",
+      "min_radial_gap_to_annulus"
+     ],
+     "by_zprime_1mm": [
+      [
+       -52,
+       -51,
+       286.353528,
+       302.598849
+      ],
+      [
+       -51,
+       -50,
+       286.353528,
+       306.147356
+      ],
+      [
+       -50,
+       -49,
+       286.353528,
+       309.828807
+      ],
+      [
+       -49,
+       -48,
+       286.353528,
+       313.677747
+      ],
+      [
+       -48,
+       -47,
+       286.353528,
+       317.89865
+      ],
+      [
+       -47,
+       -46,
+       286.800997,
+       322.287483
+      ],
+      [
+       -46,
+       -45,
+       287.28778,
+       327.188206
+      ],
+      [
+       -45,
+       -44,
+       287.695232,
+       332.48247
+      ],
+      [
+       -44,
+       -43,
+       288.130757,
+       338.13358
+      ],
+      [
+       -43,
+       -42,
+       288.536358,
+       339.357472
+      ],
+      [
+       -42,
+       -41,
+       288.940147,
+       340.093048
+      ],
+      [
+       -41,
+       -40,
+       289.32497,
+       340.334301
+      ],
+      [
+       -40,
+       -39,
+       289.704412,
+       340.338801
+      ],
+      [
+       -39,
+       -38,
+       290.061187,
+       340.338801
+      ],
+      [
+       -38,
+       -37,
+       290.422693,
+       340.338801
+      ],
+      [
+       -37,
+       -36,
+       290.757516,
+       340.338801
+      ],
+      [
+       -36,
+       -35,
+       291.101391,
+       340.338801
+      ],
+      [
+       -35,
+       -34,
+       291.414476,
+       340.123114
+      ],
+      [
+       -34,
+       -33,
+       291.741605,
+       339.778721
+      ],
+      [
+       -33,
+       -32,
+       292.03187,
+       339.461422
+      ],
+      [
+       -32,
+       -31,
+       292.330361,
+       339.154443
+      ],
+      [
+       -31,
+       -30,
+       292.63561,
+       338.833872
+      ],
+      [
+       -30,
+       -29,
+       292.906753,
+       338.519313
+      ],
+      [
+       -29,
+       -28,
+       293.217347,
+       338.18581
+      ],
+      [
+       -28,
+       -27,
+       293.546713,
+       337.861388
+      ],
+      [
+       -27,
+       -26,
+       293.905319,
+       337.495495
+      ],
+      [
+       -26,
+       -25,
+       294.265666,
+       337.086309
+      ],
+      [
+       -25,
+       -24,
+       294.683335,
+       336.702677
+      ],
+      [
+       -24,
+       -23,
+       295.074959,
+       336.2737
+      ],
+      [
+       -23,
+       -22,
+       295.512792,
+       335.830195
+      ],
+      [
+       -22,
+       -21,
+       295.965704,
+       335.352632
+      ],
+      [
+       -21,
+       -20,
+       296.443228,
+       334.874933
+      ],
+      [
+       -20,
+       -19,
+       297.009922,
+       334.347794
+      ],
+      [
+       -19,
+       -18,
+       300.867129,
+       330.65236
+      ]
+     ],
+     "by_zprime_columns": [
+      "zprime_from",
+      "zprime_to",
+      "az_min",
+      "az_max"
+     ],
+     "r_min_by_zprime_1mm": [
+      [
+       -50,
+       -49,
+       18.988357,
+       300.675477
+      ],
+      [
+       -49,
+       -48,
+       18.217264,
+       304.941379
+      ],
+      [
+       -48,
+       -47,
+       17.992325,
+       310.221005
+      ],
+      [
+       -47,
+       -46,
+       17.993887,
+       311.15821
+      ],
+      [
+       -46,
+       -45,
+       18.268164,
+       315.362348
+      ],
+      [
+       -45,
+       -44,
+       18.713382,
+       314.911796
+      ],
+      [
+       -44,
+       -43,
+       19.159985,
+       316.180683
+      ],
+      [
+       -43,
+       -42,
+       19.601546,
+       314.943601
+      ],
+      [
+       -42,
+       -41,
+       20.047957,
+       316.848123
+      ],
+      [
+       -41,
+       -40,
+       20.489715,
+       314.972648
+      ],
+      [
+       -40,
+       -39,
+       20.942897,
+       315.918247
+      ],
+      [
+       -39,
+       -38,
+       21.37789,
+       314.999282
+      ],
+      [
+       -38,
+       -37,
+       21.83041,
+       317.224997
+      ],
+      [
+       -37,
+       -36,
+       22.266068,
+       315.023791
+      ],
+      [
+       -36,
+       -35,
+       22.699493,
+       316.181663
+      ],
+      [
+       -35,
+       -34,
+       23.154251,
+       315.04642
+      ],
+      [
+       -34,
+       -33,
+       23.588885,
+       316.104604
+      ],
+      [
+       -33,
+       -32,
+       24.042436,
+       315.067377
+      ],
+      [
+       -32,
+       -31,
+       24.479596,
+       315.915073
+      ],
+      [
+       -31,
+       -30,
+       24.930625,
+       315.08684
+      ],
+      [
+       -30,
+       -29,
+       25.372714,
+       315.821891
+      ],
+      [
+       -29,
+       -28,
+       25.818817,
+       315.104965
+      ],
+      [
+       -28,
+       -27,
+       26.258918,
+       315.711741
+      ],
+      [
+       -27,
+       -26,
+       26.708194,
+       315.175639
+      ],
+      [
+       -26,
+       -25,
+       27.149756,
+       315.844851
+      ],
+      [
+       -25,
+       -24,
+       27.598425,
+       316.154472
+      ],
+      [
+       -24,
+       -23,
+       28.041976,
+       315.781437
+      ],
+      [
+       -23,
+       -22,
+       28.485278,
+       315.848243
+      ],
+      [
+       -22,
+       -21,
+       28.929493,
+       315.714348
+      ],
+      [
+       -21,
+       -20,
+       29.37534,
+       315.658055
+      ]
+     ],
+     "r_min_by_zprime_columns": [
+      "zprime_from",
+      "zprime_to",
+      "r_min_of_part (any radius <= 40)",
+      "azimuth_at_r_min"
+     ]
+    }
+   },
+   "intrusion_definition": "annulus r = 24.5 ... 34.0 around the lens axis, unbounded in z; a cell is counted when a mirror surface point is within 2.0 mm of it (outer approximation: azimuth half-width asin(sqrt(4-dr^2)/r))"
+  },
+  "opening_datum": {
+   "mirror_material_in_annulus_max_zprime_s-5_Bvertex_datum": 9.687364,
+   "mirror_2mm_approach_max_zprime_s-5_Bvertex_datum": 11.687364,
+   "per_datum": {
+    "lens_B_front_vertex_plane": {
+     "datum_zprime_from_B_vertex": 0.0,
+     "mirror_material_max": 9.687364,
+     "approach_2mm_max": 11.687364,
+     "clearance_to_13_material": 3.312636,
+     "consistent_with_2mm_clearance": true
+    },
+    "front_face_of_lip_2mm_ahead": {
+     "datum_zprime_from_B_vertex": -2.0,
+     "mirror_material_max": 11.687364,
+     "approach_2mm_max": 13.687364,
+     "clearance_to_13_material": 1.312636,
+     "consistent_with_2mm_clearance": false
+    },
+    "front_face_of_lip_3mm_ahead": {
+     "datum_zprime_from_B_vertex": -3.0,
+     "mirror_material_max": 12.687364,
+     "approach_2mm_max": 14.687364,
+     "clearance_to_13_material": 0.312636,
+     "consistent_with_2mm_clearance": false
+    },
+    "lens_B_front_edge_corner": {
+     "datum_zprime_from_B_vertex": 0.89979,
+     "mirror_material_max": 8.787574,
+     "approach_2mm_max": 10.787574,
+     "clearance_to_13_material": 4.212426,
+     "consistent_with_2mm_clearance": true
+    }
+   },
+   "opening_azimuth_span_2mm_s-5": [
+    286.353528,
+    340.338801
+   ]
+  },
+  "screen_r40": {
+   "definition": "sampled distance to the cylinder r <= 40, z' in [-5.0, 35.0] (moving with the slide); 'any_shift' = to the region swept over s = -5 ... +25",
+   "parts": {
+    "mirror": {
+     "s=-5": 0.0,
+     "s=+0": 0.0,
+     "s=+25": 15.312636,
+     "any_shift": 0.0
+    },
+    "condenser": {
+     "s=-5": 4.157479,
+     "s=+0": 8.679333,
+     "s=+25": 32.600694,
+     "any_shift": 4.157479
+    },
+    "llg": {
+     "s=-5": 20.817245,
+     "s=+0": 24.463606,
+     "s=+25": 46.515127,
+     "any_shift": 20.817245
+    },
+    "trap": {
+     "s=-5": 1.541477,
+     "s=+0": 5.249394,
+     "s=+25": 23.825315,
+     "any_shift": 1.541477
+    },
+    "top_slide": {
+     "s=-5": 19.3,
+     "s=+0": 19.3,
+     "s=+25": 19.3,
+     "any_shift": 19.3
+    },
+    "stage_fixed": {
+     "s=-5": 25.22628,
+     "s=+0": 25.22628,
+     "s=+25": 25.22628,
+     "any_shift": 25.22628
+    },
+    "evm": {
+     "s=-5": null,
+     "s=+0": null,
+     "s=+25": null,
+     "any_shift": null,
+     "note": "bbox lies outside the search cylinder; distance >= 63.284"
+    },
+    "breadboard": {
+     "s=-5": null,
+     "s=+0": null,
+     "s=+25": null,
+     "any_shift": null,
+     "note": "bbox lies outside the search cylinder; distance >= 9.300"
+    },
+    "spreader": {
+     "s=-5": null,
+     "s=+0": null,
+     "s=+25": null,
+     "any_shift": null,
+     "note": "bbox lies outside the search cylinder; distance >= 70.415"
+    },
+    "db9": {
+     "s=-5": null,
+     "s=+0": null,
+     "s=+25": null,
+     "any_shift": null,
+     "note": "bbox lies outside the search cylinder; distance >= 83.145"
+    }
+   }
+  },
+  "near_parts": {
+   "condenser": {
+    "proximity": {
+     "s=-5": {
+      "lens_b": {
+       "brepextrema": 18.605457,
+       "point_on_part": [
+        33.132809,
+        -19.616024,
+        -25.549542
+       ],
+       "point_on_lens": [
+        21.082229,
+        -12.481571,
+        -13.30021
+       ],
+       "point_on_lens_azimuth_deg": 329.372674,
+       "point_on_lens_zprime": 0.89979,
+       "sampled": 18.606431,
+       "sampled_point_on_part": [
+        33.03778,
+        -19.653192,
+        -25.622388
+       ],
+       "overlap_volume_if_touching": null
+      },
+      "lens_a": {
+       "brepextrema": null,
+       "point_on_part": null,
+       "point_on_lens": null,
+       "sampled": 32.152336,
+       "sampled_point_on_part": [
+        35.540638,
+        -20.764438,
+        -23.324982
+       ]
+      }
+     },
+     "s=+0": {
+      "lens_b": {
+       "brepextrema": 22.113774,
+       "point_on_part": [
+        33.944508,
+        -19.951456,
+        -24.664541
+       ],
+       "point_on_lens": [
+        21.121711,
+        -12.414641,
+        -8.30021
+       ],
+       "point_on_lens_azimuth_deg": 329.554401,
+       "point_on_lens_zprime": 0.89979,
+       "sampled": 22.114055,
+       "sampled_point_on_part": [
+        33.982237,
+        -19.980632,
+        -24.621794
+       ],
+       "overlap_volume_if_touching": null
+      },
+      "lens_a": {
+       "brepextrema": null,
+       "point_on_part": null,
+       "point_on_lens": null,
+       "sampled": 36.488373,
+       "sampled_point_on_part": [
+        36.367379,
+        -20.93996,
+        -22.863753
+       ]
+      }
+     },
+     "s=+25": {
+      "lens_b": {
+       "brepextrema": 43.212202,
+       "point_on_part": [
+        37.180806,
+        -21.056578,
+        -22.479127
+       ],
+       "point_on_lens": [
+        21.318628,
+        -12.073363,
+        16.69979
+       ],
+       "point_on_lens_azimuth_deg": 330.475853,
+       "point_on_lens_zprime": 0.89979,
+       "sampled": 43.213234,
+       "sampled_point_on_part": [
+        37.252944,
+        -21.166878,
+        -22.425537
+       ],
+       "overlap_volume_if_touching": null
+      },
+      "lens_a": {
+       "brepextrema": null,
+       "point_on_part": null,
+       "point_on_lens": null,
+       "sampled": 59.410616,
+       "sampled_point_on_part": [
+        38.537537,
+        -21.401992,
+        -21.917549
+       ]
+      }
+     }
+    },
+    "intrusion": {
+     "s=-5": null,
+     "s=+0": null,
+     "s=+25": null
+    }
+   },
+   "llg": {
+    "not_within_10mm": true,
+    "screen_any_shift": 20.817245
+   },
+   "evm": {
+    "not_within_10mm": true,
+    "screen_any_shift": null
+   },
+   "trap": {
+    "proximity": {
+     "s=-5": {
+      "lens_b": {
+       "brepextrema": 16.2868,
+       "point_on_part": [
+        -25.030163,
+        25.030163,
+        -25.403662
+       ],
+       "point_on_lens": [
+        -17.324116,
+        17.324116,
+        -13.30021
+       ],
+       "point_on_lens_azimuth_deg": 135.0,
+       "point_on_lens_zprime": 0.89979,
+       "sampled": 16.28846,
+       "sampled_point_on_part": [
+        -24.907972,
+        24.907972,
+        -25.559255
+       ],
+       "overlap_volume_if_touching": null
+      },
+      "lens_a": {
+       "brepextrema": null,
+       "point_on_part": null,
+       "point_on_lens": null,
+       "sampled": 29.272188,
+       "sampled_point_on_part": [
+        -31.201154,
+        31.201154,
+        -17.545747
+       ]
+      }
+     },
+     "s=+0": {
+      "lens_b": {
+       "brepextrema": 20.002524,
+       "point_on_part": [
+        -26.788246,
+        26.788246,
+        -23.164983
+       ],
+       "point_on_lens": [
+        -17.324116,
+        17.324116,
+        -8.30021
+       ],
+       "point_on_lens_azimuth_deg": 135.0,
+       "point_on_lens_zprime": 0.89979,
+       "sampled": 20.002706,
+       "sampled_point_on_part": [
+        -26.743484,
+        26.743484,
+        -23.221982
+       ],
+       "overlap_volume_if_touching": null
+      },
+      "lens_a": {
+       "brepextrema": null,
+       "point_on_part": null,
+       "point_on_lens": null,
+       "sampled": 32.988466,
+       "sampled_point_on_part": [
+        -33.036665,
+        33.036665,
+        -15.208474
+       ]
+      }
+     },
+     "s=+25": {
+      "lens_b": {
+       "brepextrema": 38.581145,
+       "point_on_part": [
+        -35.578661,
+        35.578661,
+        -11.971588
+       ],
+       "point_on_lens": [
+        -17.324116,
+        17.324116,
+        16.69979
+       ],
+       "point_on_lens_azimuth_deg": 135.0,
+       "point_on_lens_zprime": 0.89979,
+       "sampled": 38.581447,
+       "sampled_point_on_part": [
+        -35.658824,
+        35.658824,
+        -11.869512
+       ],
+       "overlap_volume_if_touching": null
+      },
+      "lens_a": {
+       "brepextrema": null,
+       "point_on_part": null,
+       "point_on_lens": null,
+       "sampled": 46.53069,
+       "sampled_point_on_part": [
+        -45.104519,
+        45.104519,
+        9.241314
+       ]
+      }
+     }
+    },
+    "intrusion": {
+     "s=-5": {
+      "approach_envelope": {
+       "azimuth_deg": [
+        110.346841,
+        159.653159
+       ],
+       "z_prime": [
+        -21.580459,
+        -9.778463
+       ]
+      },
+      "material_in_annulus": {
+       "azimuth_deg": [
+        116.114577,
+        153.885423
+       ],
+       "z_prime": [
+        -18.943711,
+        -12.69484
+       ]
+      },
+      "by_azimuth_2deg": [
+       [
+        110.0,
+        112.0,
+        -18.574098,
+        -17.039825,
+        35.847025,
+        1.847025
+       ],
+       [
+        112.0,
+        114.0,
+        -19.253557,
+        -15.481075,
+        34.946262,
+        0.946262
+       ],
+       [
+        114.0,
+        116.0,
+        -19.736887,
+        -14.554463,
+        34.110288,
+        0.110288
+       ],
+       [
+        116.0,
+        118.0,
+        -20.140995,
+        -13.540989,
+        33.347308,
+        0.0
+       ],
+       [
+        118.0,
+        120.0,
+        -20.561792,
+        -12.722796,
+        32.672742,
+        0.0
+       ],
+       [
+        120.0,
+        122.0,
+        -20.880212,
+        -12.053755,
+        32.22522,
+        0.0
+       ],
+       [
+        122.0,
+        124.0,
+        -21.180446,
+        -11.417081,
+        31.832919,
+        0.0
+       ],
+       [
+        124.0,
+        126.0,
+        -21.37122,
+        -10.838023,
+        31.49889,
+        0.0
+       ],
+       [
+        126.0,
+        128.0,
+        -21.558655,
+        -10.417616,
+        31.225844,
+        0.0
+       ],
+       [
+        128.0,
+        130.0,
+        -21.580459,
+        -10.172152,
+        31.01608,
+        0.0
+       ],
+       [
+        130.0,
+        132.0,
+        -21.578179,
+        -9.895773,
+        30.871414,
+        0.0
+       ],
+       [
+        132.0,
+        134.0,
+        -21.564651,
+        -9.80138,
+        30.793126,
+        0.0
+       ],
+       [
+        134.0,
+        136.0,
+        -21.552521,
+        -9.778463,
+        30.775241,
+        0.0
+       ],
+       [
+        136.0,
+        138.0,
+        -21.564651,
+        -9.80138,
+        30.793126,
+        0.0
+       ],
+       [
+        138.0,
+        140.0,
+        -21.578179,
+        -9.895773,
+        30.871414,
+        0.0
+       ],
+       [
+        140.0,
+        142.0,
+        -21.580459,
+        -10.140557,
+        31.01608,
+        0.0
+       ],
+       [
+        142.0,
+        144.0,
+        -21.558655,
+        -10.451675,
+        31.225844,
+        0.0
+       ],
+       [
+        144.0,
+        146.0,
+        -21.37122,
+        -10.838023,
+        31.49889,
+        0.0
+       ],
+       [
+        146.0,
+        148.0,
+        -21.180446,
+        -11.351435,
+        31.832919,
+        0.0
+       ],
+       [
+        148.0,
+        150.0,
+        -20.880212,
+        -12.053755,
+        32.22522,
+        0.0
+       ],
+       [
+        150.0,
+        152.0,
+        -20.561792,
+        -12.722796,
+        32.672742,
+        0.0
+       ],
+       [
+        152.0,
+        154.0,
+        -20.140995,
+        -13.540989,
+        33.347308,
+        0.0
+       ],
+       [
+        154.0,
+        156.0,
+        -19.736887,
+        -14.554463,
+        34.110288,
+        0.110288
+       ],
+       [
+        156.0,
+        158.0,
+        -19.253557,
+        -15.481075,
+        34.946262,
+        0.946262
+       ],
+       [
+        158.0,
+        160.0,
+        -18.574098,
+        -17.039825,
+        35.847025,
+        1.847025
+       ]
+      ],
+      "by_azimuth_columns": [
+       "az_from",
+       "az_to",
+       "zprime_min_approach",
+       "zprime_max_approach",
+       "r_min_of_points_within_2mm_of_annulus (>= 22.5 by construction)",
+       "min_radial_gap_to_annulus"
+      ],
+      "by_zprime_1mm": [
+       [
+        -22,
+        -21,
+        120.691369,
+        149.308631
+       ],
+       [
+        -21,
+        -20,
+        114.924142,
+        155.075858
+       ],
+       [
+        -20,
+        -19,
+        110.346841,
+        159.653159
+       ],
+       [
+        -19,
+        -18,
+        110.346841,
+        159.653159
+       ],
+       [
+        -18,
+        -17,
+        110.346841,
+        159.653159
+       ],
+       [
+        -17,
+        -16,
+        110.346841,
+        159.653159
+       ],
+       [
+        -16,
+        -15,
+        110.473461,
+        159.526539
+       ],
+       [
+        -15,
+        -14,
+        111.791999,
+        158.208001
+       ],
+       [
+        -14,
+        -13,
+        114.107194,
+        155.892806
+       ],
+       [
+        -13,
+        -12,
+        116.55494,
+        153.44506
+       ],
+       [
+        -12,
+        -11,
+        119.031832,
+        150.878091
+       ],
+       [
+        -11,
+        -10,
+        122.655221,
+        147.212566
+       ],
+       [
+        -10,
+        -9,
+        128.688852,
+        141.421646
+       ]
+      ],
+      "by_zprime_columns": [
+       "zprime_from",
+       "zprime_to",
+       "az_min",
+       "az_max"
+      ],
+      "r_min_by_zprime_1mm": [
+       [
+        -20,
+        -19,
+        34.138617,
+        131.114294
+       ],
+       [
+        -19,
+        -18,
+        33.34882,
+        135.0
+       ],
+       [
+        -18,
+        -17,
+        32.383728,
+        135.0
+       ],
+       [
+        -17,
+        -16,
+        31.418636,
+        135.0
+       ],
+       [
+        -16,
+        -15,
+        30.775241,
+        135.0
+       ],
+       [
+        -15,
+        -14,
+        31.5169,
+        135.0
+       ],
+       [
+        -14,
+        -13,
+        32.629387,
+        135.0
+       ],
+       [
+        -13,
+        -12,
+        33.741875,
+        135.0
+       ],
+       [
+        -12,
+        -11,
+        34.854363,
+        135.0
+       ],
+       [
+        -11,
+        -10,
+        35.966851,
+        135.0
+       ],
+       [
+        -10,
+        -9,
+        37.079339,
+        135.0
+       ],
+       [
+        -9,
+        -8,
+        38.191826,
+        135.0
+       ],
+       [
+        -8,
+        -7,
+        39.304314,
+        135.0
+       ]
+      ],
+      "r_min_by_zprime_columns": [
+       "zprime_from",
+       "zprime_to",
+       "r_min_of_part (any radius <= 40)",
+       "azimuth_at_r_min"
+      ]
+     },
+     "s=+0": {
+      "approach_envelope": {
+       "azimuth_deg": [
+        110.346841,
+        159.653159
+       ],
+       "z_prime": [
+        -26.580459,
+        -14.778463
+       ]
+      },
+      "material_in_annulus": {
+       "azimuth_deg": [
+        116.114577,
+        153.885423
+       ],
+       "z_prime": [
+        -23.943711,
+        -17.69484
+       ]
+      },
+      "by_azimuth_2deg": [
+       [
+        110.0,
+        112.0,
+        -23.574098,
+        -22.039825,
+        35.847025,
+        1.847025
+       ],
+       [
+        112.0,
+        114.0,
+        -24.253557,
+        -20.481075,
+        34.946262,
+        0.946262
+       ],
+       [
+        114.0,
+        116.0,
+        -24.736887,
+        -19.554463,
+        34.110288,
+        0.110288
+       ],
+       [
+        116.0,
+        118.0,
+        -25.140995,
+        -18.540989,
+        33.347308,
+        0.0
+       ],
+       [
+        118.0,
+        120.0,
+        -25.561792,
+        -17.722796,
+        32.672742,
+        0.0
+       ],
+       [
+        120.0,
+        122.0,
+        -25.880212,
+        -17.053755,
+        32.22522,
+        0.0
+       ],
+       [
+        122.0,
+        124.0,
+        -26.180446,
+        -16.417081,
+        31.832919,
+        0.0
+       ],
+       [
+        124.0,
+        126.0,
+        -26.37122,
+        -15.838023,
+        31.49889,
+        0.0
+       ],
+       [
+        126.0,
+        128.0,
+        -26.558655,
+        -15.417616,
+        31.225844,
+        0.0
+       ],
+       [
+        128.0,
+        130.0,
+        -26.580459,
+        -15.172152,
+        31.01608,
+        0.0
+       ],
+       [
+        130.0,
+        132.0,
+        -26.578179,
+        -14.895773,
+        30.871414,
+        0.0
+       ],
+       [
+        132.0,
+        134.0,
+        -26.564651,
+        -14.80138,
+        30.793126,
+        0.0
+       ],
+       [
+        134.0,
+        136.0,
+        -26.552521,
+        -14.778463,
+        30.775241,
+        0.0
+       ],
+       [
+        136.0,
+        138.0,
+        -26.564651,
+        -14.80138,
+        30.793126,
+        0.0
+       ],
+       [
+        138.0,
+        140.0,
+        -26.578179,
+        -14.895773,
+        30.871414,
+        0.0
+       ],
+       [
+        140.0,
+        142.0,
+        -26.580459,
+        -15.140557,
+        31.01608,
+        0.0
+       ],
+       [
+        142.0,
+        144.0,
+        -26.558655,
+        -15.451675,
+        31.225844,
+        0.0
+       ],
+       [
+        144.0,
+        146.0,
+        -26.37122,
+        -15.838023,
+        31.49889,
+        0.0
+       ],
+       [
+        146.0,
+        148.0,
+        -26.180446,
+        -16.351435,
+        31.832919,
+        0.0
+       ],
+       [
+        148.0,
+        150.0,
+        -25.880212,
+        -17.053755,
+        32.22522,
+        0.0
+       ],
+       [
+        150.0,
+        152.0,
+        -25.561792,
+        -17.722796,
+        32.672742,
+        0.0
+       ],
+       [
+        152.0,
+        154.0,
+        -25.140995,
+        -18.540989,
+        33.347308,
+        0.0
+       ],
+       [
+        154.0,
+        156.0,
+        -24.736887,
+        -19.554463,
+        34.110288,
+        0.110288
+       ],
+       [
+        156.0,
+        158.0,
+        -24.253557,
+        -20.481075,
+        34.946262,
+        0.946262
+       ],
+       [
+        158.0,
+        160.0,
+        -23.574098,
+        -22.039825,
+        35.847025,
+        1.847025
+       ]
+      ],
+      "by_azimuth_columns": [
+       "az_from",
+       "az_to",
+       "zprime_min_approach",
+       "zprime_max_approach",
+       "r_min_of_points_within_2mm_of_annulus (>= 22.5 by construction)",
+       "min_radial_gap_to_annulus"
+      ],
+      "by_zprime_1mm": [
+       [
+        -27,
+        -26,
+        120.691369,
+        149.308631
+       ],
+       [
+        -26,
+        -25,
+        114.924142,
+        155.075858
+       ],
+       [
+        -25,
+        -24,
+        110.346841,
+        159.653159
+       ],
+       [
+        -24,
+        -23,
+        110.346841,
+        159.653159
+       ],
+       [
+        -23,
+        -22,
+        110.346841,
+        159.653159
+       ],
+       [
+        -22,
+        -21,
+        110.346841,
+        159.653159
+       ],
+       [
+        -21,
+        -20,
+        110.473461,
+        159.526539
+       ],
+       [
+        -20,
+        -19,
+        111.791999,
+        158.208001
+       ],
+       [
+        -19,
+        -18,
+        114.107194,
+        155.892806
+       ],
+       [
+        -18,
+        -17,
+        116.55494,
+        153.44506
+       ],
+       [
+        -17,
+        -16,
+        119.031832,
+        150.878091
+       ],
+       [
+        -16,
+        -15,
+        122.655221,
+        147.212566
+       ],
+       [
+        -15,
+        -14,
+        128.688852,
+        141.421646
+       ]
+      ],
+      "by_zprime_columns": [
+       "zprime_from",
+       "zprime_to",
+       "az_min",
+       "az_max"
+      ],
+      "r_min_by_zprime_1mm": [
+       [
+        -25,
+        -24,
+        34.138617,
+        131.114294
+       ],
+       [
+        -24,
+        -23,
+        33.34882,
+        135.0
+       ],
+       [
+        -23,
+        -22,
+        32.383728,
+        135.0
+       ],
+       [
+        -22,
+        -21,
+        31.418636,
+        135.0
+       ],
+       [
+        -21,
+        -20,
+        30.775241,
+        135.0
+       ],
+       [
+        -20,
+        -19,
+        31.5169,
+        135.0
+       ],
+       [
+        -19,
+        -18,
+        32.629387,
+        135.0
+       ],
+       [
+        -18,
+        -17,
+        33.741875,
+        135.0
+       ],
+       [
+        -17,
+        -16,
+        34.854363,
+        135.0
+       ],
+       [
+        -16,
+        -15,
+        35.966851,
+        135.0
+       ],
+       [
+        -15,
+        -14,
+        37.079339,
+        135.0
+       ],
+       [
+        -14,
+        -13,
+        38.191826,
+        135.0
+       ],
+       [
+        -13,
+        -12,
+        39.304314,
+        135.0
+       ]
+      ],
+      "r_min_by_zprime_columns": [
+       "zprime_from",
+       "zprime_to",
+       "r_min_of_part (any radius <= 40)",
+       "azimuth_at_r_min"
+      ]
+     },
+     "s=+25": {
+      "approach_envelope": {
+       "azimuth_deg": [
+        110.346841,
+        159.653159
+       ],
+       "z_prime": [
+        -51.580459,
+        -39.778463
+       ]
+      },
+      "material_in_annulus": {
+       "azimuth_deg": [
+        116.114577,
+        153.885423
+       ],
+       "z_prime": [
+        -48.943711,
+        -42.69484
+       ]
+      },
+      "by_azimuth_2deg": [
+       [
+        110.0,
+        112.0,
+        -48.574098,
+        -47.039825,
+        35.847025,
+        1.847025
+       ],
+       [
+        112.0,
+        114.0,
+        -49.253557,
+        -45.481075,
+        34.946262,
+        0.946262
+       ],
+       [
+        114.0,
+        116.0,
+        -49.736887,
+        -44.554463,
+        34.110288,
+        0.110288
+       ],
+       [
+        116.0,
+        118.0,
+        -50.140995,
+        -43.540989,
+        33.347308,
+        0.0
+       ],
+       [
+        118.0,
+        120.0,
+        -50.561792,
+        -42.722796,
+        32.672742,
+        0.0
+       ],
+       [
+        120.0,
+        122.0,
+        -50.880212,
+        -42.053755,
+        32.22522,
+        0.0
+       ],
+       [
+        122.0,
+        124.0,
+        -51.180446,
+        -41.417081,
+        31.832919,
+        0.0
+       ],
+       [
+        124.0,
+        126.0,
+        -51.37122,
+        -40.838023,
+        31.49889,
+        0.0
+       ],
+       [
+        126.0,
+        128.0,
+        -51.558655,
+        -40.417616,
+        31.225844,
+        0.0
+       ],
+       [
+        128.0,
+        130.0,
+        -51.580459,
+        -40.172152,
+        31.01608,
+        0.0
+       ],
+       [
+        130.0,
+        132.0,
+        -51.578179,
+        -39.895773,
+        30.871414,
+        0.0
+       ],
+       [
+        132.0,
+        134.0,
+        -51.564651,
+        -39.80138,
+        30.793126,
+        0.0
+       ],
+       [
+        134.0,
+        136.0,
+        -51.552521,
+        -39.778463,
+        30.775241,
+        0.0
+       ],
+       [
+        136.0,
+        138.0,
+        -51.564651,
+        -39.80138,
+        30.793126,
+        0.0
+       ],
+       [
+        138.0,
+        140.0,
+        -51.578179,
+        -39.895773,
+        30.871414,
+        0.0
+       ],
+       [
+        140.0,
+        142.0,
+        -51.580459,
+        -40.140557,
+        31.01608,
+        0.0
+       ],
+       [
+        142.0,
+        144.0,
+        -51.558655,
+        -40.451675,
+        31.225844,
+        0.0
+       ],
+       [
+        144.0,
+        146.0,
+        -51.37122,
+        -40.838023,
+        31.49889,
+        0.0
+       ],
+       [
+        146.0,
+        148.0,
+        -51.180446,
+        -41.351435,
+        31.832919,
+        0.0
+       ],
+       [
+        148.0,
+        150.0,
+        -50.880212,
+        -42.053755,
+        32.22522,
+        0.0
+       ],
+       [
+        150.0,
+        152.0,
+        -50.561792,
+        -42.722796,
+        32.672742,
+        0.0
+       ],
+       [
+        152.0,
+        154.0,
+        -50.140995,
+        -43.540989,
+        33.347308,
+        0.0
+       ],
+       [
+        154.0,
+        156.0,
+        -49.736887,
+        -44.554463,
+        34.110288,
+        0.110288
+       ],
+       [
+        156.0,
+        158.0,
+        -49.253557,
+        -45.481075,
+        34.946262,
+        0.946262
+       ],
+       [
+        158.0,
+        160.0,
+        -48.574098,
+        -47.039825,
+        35.847025,
+        1.847025
+       ]
+      ],
+      "by_azimuth_columns": [
+       "az_from",
+       "az_to",
+       "zprime_min_approach",
+       "zprime_max_approach",
+       "r_min_of_points_within_2mm_of_annulus (>= 22.5 by construction)",
+       "min_radial_gap_to_annulus"
+      ],
+      "by_zprime_1mm": [
+       [
+        -52,
+        -51,
+        120.691369,
+        149.308631
+       ],
+       [
+        -51,
+        -50,
+        114.924142,
+        155.075858
+       ],
+       [
+        -50,
+        -49,
+        110.346841,
+        159.653159
+       ],
+       [
+        -49,
+        -48,
+        110.346841,
+        159.653159
+       ],
+       [
+        -48,
+        -47,
+        110.346841,
+        159.653159
+       ],
+       [
+        -47,
+        -46,
+        110.346841,
+        159.653159
+       ],
+       [
+        -46,
+        -45,
+        110.473461,
+        159.526539
+       ],
+       [
+        -45,
+        -44,
+        111.791999,
+        158.208001
+       ],
+       [
+        -44,
+        -43,
+        114.107194,
+        155.892806
+       ],
+       [
+        -43,
+        -42,
+        116.55494,
+        153.44506
+       ],
+       [
+        -42,
+        -41,
+        119.031832,
+        150.878091
+       ],
+       [
+        -41,
+        -40,
+        122.655221,
+        147.212566
+       ],
+       [
+        -40,
+        -39,
+        128.688852,
+        141.421646
+       ]
+      ],
+      "by_zprime_columns": [
+       "zprime_from",
+       "zprime_to",
+       "az_min",
+       "az_max"
+      ],
+      "r_min_by_zprime_1mm": [
+       [
+        -50,
+        -49,
+        34.138617,
+        131.114294
+       ],
+       [
+        -49,
+        -48,
+        33.34882,
+        135.0
+       ],
+       [
+        -48,
+        -47,
+        32.383728,
+        135.0
+       ],
+       [
+        -47,
+        -46,
+        31.418636,
+        135.0
+       ],
+       [
+        -46,
+        -45,
+        30.775241,
+        135.0
+       ],
+       [
+        -45,
+        -44,
+        31.5169,
+        135.0
+       ],
+       [
+        -44,
+        -43,
+        32.629387,
+        135.0
+       ],
+       [
+        -43,
+        -42,
+        33.741875,
+        135.0
+       ],
+       [
+        -42,
+        -41,
+        34.854363,
+        135.0
+       ],
+       [
+        -41,
+        -40,
+        35.966851,
+        135.0
+       ],
+       [
+        -40,
+        -39,
+        37.079339,
+        135.0
+       ],
+       [
+        -39,
+        -38,
+        38.191826,
+        135.0
+       ],
+       [
+        -38,
+        -37,
+        39.304314,
+        135.0
+       ]
+      ],
+      "r_min_by_zprime_columns": [
+       "zprime_from",
+       "zprime_to",
+       "r_min_of_part (any radius <= 40)",
+       "azimuth_at_r_min"
+      ]
+     }
+    }
+   }
+  },
+  "neighbours": {
+   "trap": {
+    "s=-5": {
+     "sampled_to_lens": {
+      "lens_b": 16.28846,
+      "lens_a": 29.272188
+     },
+     "exact": {
+      "lens_b": {
+       "brepextrema": 16.2868,
+       "point_on_part": [
+        -25.030163,
+        25.030163,
+        -25.403662
+       ],
+       "point_on_lens": [
+        -17.324116,
+        17.324116,
+        -13.30021
+       ],
+       "solid_indices_measured": [
+        0
+       ]
+      }
+     },
+     "min_to_pair": 16.2868
+    },
+    "s=+0": {
+     "sampled_to_lens": {
+      "lens_b": 20.002706,
+      "lens_a": 32.988466
+     },
+     "exact": {
+      "lens_b": {
+       "brepextrema": 20.002524,
+       "point_on_part": [
+        -26.788246,
+        26.788246,
+        -23.164983
+       ],
+       "point_on_lens": [
+        -17.324116,
+        17.324116,
+        -8.30021
+       ],
+       "solid_indices_measured": [
+        0
+       ]
+      }
+     },
+     "min_to_pair": 20.002524
+    },
+    "s=+25": {
+     "sampled_to_lens": {
+      "lens_b": 38.581447,
+      "lens_a": 46.53069
+     },
+     "exact": {
+      "lens_b": {
+       "brepextrema": 38.581145,
+       "point_on_part": [
+        -35.578661,
+        35.578661,
+        -11.971588
+       ],
+       "point_on_lens": [
+        -17.324116,
+        17.324116,
+        16.69979
+       ],
+       "solid_indices_measured": [
+        0
+       ]
+      }
+     },
+     "min_to_pair": 38.581145
+    }
+   },
+   "evm": {
+    "s=-5": {
+     "sampled_to_lens": {
+      "lens_b": null,
+      "lens_a": null
+     },
+     "exact": {
+      "lens_b": {
+       "brepextrema": 83.462371,
+       "point_on_part": [
+        -3e-06,
+        -12.191987,
+        -97.4843
+       ],
+       "point_on_lens": [
+        -2e-06,
+        -9.754469,
+        -14.05753
+       ],
+       "solid_indices_measured": 189
+      },
+      "lens_a": {
+       "brepextrema": 99.147103,
+       "point_on_part": [
+        -3e-06,
+        -12.191987,
+        -97.4843
+       ],
+       "point_on_lens": [
+        -2e-06,
+        -6.296468,
+        1.487367
+       ],
+       "solid_indices_measured": 189
+      }
+     },
+     "min_to_pair": 83.462371
+    },
+    "s=+0": {
+     "sampled_to_lens": {
+      "lens_b": null,
+      "lens_a": null
+     },
+     "exact": {
+      "lens_b": {
+       "brepextrema": 88.460264,
+       "point_on_part": [
+        -3e-06,
+        -12.191987,
+        -97.4843
+       ],
+       "point_on_lens": [
+        -2e-06,
+        -9.639069,
+        -9.060882
+       ],
+       "solid_indices_measured": 189
+      },
+      "lens_a": {
+       "brepextrema": 104.138466,
+       "point_on_part": [
+        -3e-06,
+        -12.191987,
+        -97.4843
+       ],
+       "point_on_lens": [
+        -1e-06,
+        -6.146831,
+        6.47856
+       ],
+       "solid_indices_measured": 189
+      }
+     },
+     "min_to_pair": 88.460264
+    },
+    "s=+25": {
+     "sampled_to_lens": {
+      "lens_b": null,
+      "lens_a": null
+     },
+     "exact": {
+      "lens_b": {
+       "brepextrema": 113.450433,
+       "point_on_part": [
+        -3e-06,
+        -12.191987,
+        -97.4843
+       ],
+       "point_on_lens": [
+        -2e-06,
+        -9.100726,
+        15.92401
+       ],
+       "solid_indices_measured": 189
+      },
+      "lens_a": {
+       "brepextrema": 129.100791,
+       "point_on_part": [
+        -3e-06,
+        -12.191987,
+        -97.4843
+       ],
+       "point_on_lens": [
+        -1e-06,
+        -5.493873,
+        31.442615
+       ],
+       "solid_indices_measured": 189
+      }
+     },
+     "min_to_pair": 113.450433
+    }
+   },
+   "top_slide": {
+    "any_s (moves with the pair)": {
+     "sampled_to_lens": {
+      "lens_b": 34.800001,
+      "lens_a": 34.8
+     },
+     "exact": {
+      "lens_a": {
+       "brepextrema": 34.8,
+       "point_on_part": [
+        1e-06,
+        -59.3,
+        13.010059
+       ],
+       "point_on_lens": [
+        1e-06,
+        -24.5,
+        13.010059
+       ],
+       "solid_indices_measured": [
+        0,
+        2,
+        1
+       ]
+      }
+     },
+     "min_to_pair": 34.8
+    }
+   },
+   "stage_fixed": {
+    "s=-5": {
+     "sampled_to_lens": {
+      "lens_b": 40.726407,
+      "lens_a": 40.72628
+     },
+     "exact": {
+      "lens_a": {
+       "brepextrema": 40.722323,
+       "point_on_part": [
+        -15.263886,
+        -63.411081,
+        11.2
+       ],
+       "point_on_lens": [
+        -5.7337,
+        -23.819628,
+        11.2
+       ],
+       "solid_indices_measured": [
+        4,
+        44,
+        0,
+        19,
+        43,
+        17,
+        11,
+        40,
+        34,
+        30,
+        37,
+        3,
+        14,
+        29,
+        28,
+        41,
+        22,
+        27
+       ]
+      }
+     },
+     "min_to_pair": 40.722323
+    },
+    "s=+0": {
+     "sampled_to_lens": {
+      "lens_b": 40.72635,
+      "lens_a": 40.72628
+     },
+     "exact": {
+      "lens_a": {
+       "brepextrema": 40.722323,
+       "point_on_part": [
+        -15.263886,
+        -63.411081,
+        11.2
+       ],
+       "point_on_lens": [
+        -5.7337,
+        -23.819628,
+        11.2
+       ],
+       "solid_indices_measured": [
+        4,
+        44,
+        0,
+        19,
+        43,
+        17,
+        34,
+        30,
+        11,
+        40,
+        37,
+        3,
+        14,
+        29,
+        28,
+        41
+       ]
+      }
+     },
+     "min_to_pair": 40.722323
+    },
+    "s=+25": {
+     "sampled_to_lens": {
+      "lens_b": 41.095955,
+      "lens_a": 45.800002
+     },
+     "exact": {
+      "lens_b": {
+       "brepextrema": 41.092034,
+       "point_on_part": [
+        -15.263886,
+        -63.411081,
+        11.2
+       ],
+       "point_on_lens": [
+        -5.7337,
+        -23.819628,
+        16.69979
+       ],
+       "solid_indices_measured": [
+        4,
+        44,
+        0,
+        19,
+        30,
+        34,
+        11,
+        40,
+        37,
+        17,
+        43,
+        3,
+        14,
+        29,
+        28
+       ]
+      }
+     },
+     "min_to_pair": 41.092034
+    }
+   },
+   "top_slide_height": {
+    "slide_top_face_y": -59.3,
+    "slide_top_face_bbox": [
+     -69.2,
+     -59.3,
+     -45.8,
+     18.8,
+     -59.3,
+     42.2
+    ],
+    "area": 7053.158018,
+    "highest_up_facing_plane_under_lens_centre_y": -59.3,
+    "lens_bottom_y": -24.5,
+    "height_lens_bottom_above_slide_top": 34.8,
+    "axis_height_above_slide_top": 59.3,
+    "method": "top_slide planar faces with outward normal +Y (surface_info); lens rim radius from the rim circle edges"
+   }
+  },
+  "free_radial_space": {
+   "definition": "per 30 deg azimuth sector: smallest radius (from the lens axis) of any part's surface sample whose z' lies in the band (fixed parts at the given shift / anywhere over the travel; top_slide moves with the lens); None = nothing within r <= 80. Wall thickness = r_min - 24.5 with zero clearance.",
+   "bands": {
+    "band_zprime_-5_to_13": {
+     "s=-5": [
+      {
+       "az_from": 0.0,
+       "az_to": 30.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 30.0,
+       "az_to": 60.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 60.0,
+       "az_to": 90.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 90.0,
+       "az_to": 120.0,
+       "r_min_obstacle": 47.96734,
+       "part": "trap",
+       "max_wall_from_r24.5": 23.46734
+      },
+      {
+       "az_from": 120.0,
+       "az_to": 150.0,
+       "r_min_obstacle": 42.641778,
+       "part": "trap",
+       "max_wall_from_r24.5": 18.141778
+      },
+      {
+       "az_from": 150.0,
+       "az_to": 180.0,
+       "r_min_obstacle": 47.96734,
+       "part": "trap",
+       "max_wall_from_r24.5": 23.46734
+      },
+      {
+       "az_from": 180.0,
+       "az_to": 210.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 210.0,
+       "az_to": 240.0,
+       "r_min_obstacle": 68.479678,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 43.979678
+      },
+      {
+       "az_from": 240.0,
+       "az_to": 270.0,
+       "r_min_obstacle": 59.300001,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 34.800001
+      },
+      {
+       "az_from": 270.0,
+       "az_to": 300.0,
+       "r_min_obstacle": 26.680578,
+       "part": "mirror",
+       "max_wall_from_r24.5": 2.180578
+      },
+      {
+       "az_from": 300.0,
+       "az_to": 330.0,
+       "r_min_obstacle": 23.154251,
+       "part": "mirror",
+       "max_wall_from_r24.5": -1.345749
+      },
+      {
+       "az_from": 330.0,
+       "az_to": 360.0,
+       "r_min_obstacle": 25.943176,
+       "part": "mirror",
+       "max_wall_from_r24.5": 1.443176
+      }
+     ],
+     "s=+0": [
+      {
+       "az_from": 0.0,
+       "az_to": 30.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 30.0,
+       "az_to": 60.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 60.0,
+       "az_to": 90.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 90.0,
+       "az_to": 120.0,
+       "r_min_obstacle": 55.028826,
+       "part": "trap",
+       "max_wall_from_r24.5": 30.528826
+      },
+      {
+       "az_from": 120.0,
+       "az_to": 150.0,
+       "r_min_obstacle": 48.204217,
+       "part": "trap",
+       "max_wall_from_r24.5": 23.704217
+      },
+      {
+       "az_from": 150.0,
+       "az_to": 180.0,
+       "r_min_obstacle": 55.028826,
+       "part": "trap",
+       "max_wall_from_r24.5": 30.528826
+      },
+      {
+       "az_from": 180.0,
+       "az_to": 210.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 210.0,
+       "az_to": 240.0,
+       "r_min_obstacle": 68.479678,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 43.979678
+      },
+      {
+       "az_from": 240.0,
+       "az_to": 270.0,
+       "r_min_obstacle": 59.300001,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 34.800001
+      },
+      {
+       "az_from": 270.0,
+       "az_to": 300.0,
+       "r_min_obstacle": 29.612248,
+       "part": "mirror",
+       "max_wall_from_r24.5": 5.112248
+      },
+      {
+       "az_from": 300.0,
+       "az_to": 330.0,
+       "r_min_obstacle": 25.372714,
+       "part": "mirror",
+       "max_wall_from_r24.5": 0.872714
+      },
+      {
+       "az_from": 330.0,
+       "az_to": 360.0,
+       "r_min_obstacle": 28.741257,
+       "part": "mirror",
+       "max_wall_from_r24.5": 4.241257
+      }
+     ],
+     "s=+25": [
+      {
+       "az_from": 0.0,
+       "az_to": 30.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 30.0,
+       "az_to": 60.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 60.0,
+       "az_to": 90.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 90.0,
+       "az_to": 120.0,
+       "r_min_obstacle": 76.82517,
+       "part": "trap",
+       "max_wall_from_r24.5": 52.32517
+      },
+      {
+       "az_from": 120.0,
+       "az_to": 150.0,
+       "r_min_obstacle": 65.699848,
+       "part": "trap",
+       "max_wall_from_r24.5": 41.199848
+      },
+      {
+       "az_from": 150.0,
+       "az_to": 180.0,
+       "r_min_obstacle": 76.82517,
+       "part": "trap",
+       "max_wall_from_r24.5": 52.32517
+      },
+      {
+       "az_from": 180.0,
+       "az_to": 210.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 210.0,
+       "az_to": 240.0,
+       "r_min_obstacle": 68.479678,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 43.979678
+      },
+      {
+       "az_from": 240.0,
+       "az_to": 270.0,
+       "r_min_obstacle": 59.300001,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 34.800001
+      },
+      {
+       "az_from": 270.0,
+       "az_to": 300.0,
+       "r_min_obstacle": 59.300001,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 34.800001
+      },
+      {
+       "az_from": 300.0,
+       "az_to": 330.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 330.0,
+       "az_to": 360.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      }
+     ],
+     "any_shift": [
+      {
+       "az_from": 0.0,
+       "az_to": 30.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 30.0,
+       "az_to": 60.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 60.0,
+       "az_to": 90.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 90.0,
+       "az_to": 120.0,
+       "r_min_obstacle": 47.96734,
+       "part": "trap",
+       "max_wall_from_r24.5": 23.46734
+      },
+      {
+       "az_from": 120.0,
+       "az_to": 150.0,
+       "r_min_obstacle": 42.641778,
+       "part": "trap",
+       "max_wall_from_r24.5": 18.141778
+      },
+      {
+       "az_from": 150.0,
+       "az_to": 180.0,
+       "r_min_obstacle": 47.96734,
+       "part": "trap",
+       "max_wall_from_r24.5": 23.46734
+      },
+      {
+       "az_from": 180.0,
+       "az_to": 210.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 210.0,
+       "az_to": 240.0,
+       "r_min_obstacle": 68.479678,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 43.979678
+      },
+      {
+       "az_from": 240.0,
+       "az_to": 270.0,
+       "r_min_obstacle": 59.300001,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 34.800001
+      },
+      {
+       "az_from": 270.0,
+       "az_to": 300.0,
+       "r_min_obstacle": 26.680578,
+       "part": "mirror",
+       "max_wall_from_r24.5": 2.180578
+      },
+      {
+       "az_from": 300.0,
+       "az_to": 330.0,
+       "r_min_obstacle": 23.154251,
+       "part": "mirror",
+       "max_wall_from_r24.5": -1.345749
+      },
+      {
+       "az_from": 330.0,
+       "az_to": 360.0,
+       "r_min_obstacle": 25.943176,
+       "part": "mirror",
+       "max_wall_from_r24.5": 1.443176
+      }
+     ]
+    },
+    "band_zprime_13_to_35": {
+     "s=-5": [
+      {
+       "az_from": 0.0,
+       "az_to": 30.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 30.0,
+       "az_to": 60.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 60.0,
+       "az_to": 90.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 90.0,
+       "az_to": 120.0,
+       "r_min_obstacle": 69.106655,
+       "part": "trap",
+       "max_wall_from_r24.5": 44.606655
+      },
+      {
+       "az_from": 120.0,
+       "az_to": 150.0,
+       "r_min_obstacle": 62.295729,
+       "part": "trap",
+       "max_wall_from_r24.5": 37.795729
+      },
+      {
+       "az_from": 150.0,
+       "az_to": 180.0,
+       "r_min_obstacle": 69.106655,
+       "part": "trap",
+       "max_wall_from_r24.5": 44.606655
+      },
+      {
+       "az_from": 180.0,
+       "az_to": 210.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 210.0,
+       "az_to": 240.0,
+       "r_min_obstacle": 68.476254,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 43.976254
+      },
+      {
+       "az_from": 240.0,
+       "az_to": 270.0,
+       "r_min_obstacle": 59.3,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 34.8
+      },
+      {
+       "az_from": 270.0,
+       "az_to": 300.0,
+       "r_min_obstacle": 59.3,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 34.8
+      },
+      {
+       "az_from": 300.0,
+       "az_to": 330.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 330.0,
+       "az_to": 360.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      }
+     ],
+     "s=+0": [
+      {
+       "az_from": 0.0,
+       "az_to": 30.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 30.0,
+       "az_to": 60.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 60.0,
+       "az_to": 90.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 90.0,
+       "az_to": 120.0,
+       "r_min_obstacle": 69.106655,
+       "part": "trap",
+       "max_wall_from_r24.5": 44.606655
+      },
+      {
+       "az_from": 120.0,
+       "az_to": 150.0,
+       "r_min_obstacle": 63.753739,
+       "part": "trap",
+       "max_wall_from_r24.5": 39.253739
+      },
+      {
+       "az_from": 150.0,
+       "az_to": 180.0,
+       "r_min_obstacle": 69.106655,
+       "part": "trap",
+       "max_wall_from_r24.5": 44.606655
+      },
+      {
+       "az_from": 180.0,
+       "az_to": 210.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 210.0,
+       "az_to": 240.0,
+       "r_min_obstacle": 68.476254,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 43.976254
+      },
+      {
+       "az_from": 240.0,
+       "az_to": 270.0,
+       "r_min_obstacle": 59.3,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 34.8
+      },
+      {
+       "az_from": 270.0,
+       "az_to": 300.0,
+       "r_min_obstacle": 59.3,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 34.8
+      },
+      {
+       "az_from": 300.0,
+       "az_to": 330.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 330.0,
+       "az_to": 360.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      }
+     ],
+     "s=+25": [
+      {
+       "az_from": 0.0,
+       "az_to": 30.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 30.0,
+       "az_to": 60.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 60.0,
+       "az_to": 90.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 90.0,
+       "az_to": 120.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 120.0,
+       "az_to": 150.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 150.0,
+       "az_to": 180.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 180.0,
+       "az_to": 210.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 210.0,
+       "az_to": 240.0,
+       "r_min_obstacle": 68.476254,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 43.976254
+      },
+      {
+       "az_from": 240.0,
+       "az_to": 270.0,
+       "r_min_obstacle": 59.3,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 34.8
+      },
+      {
+       "az_from": 270.0,
+       "az_to": 300.0,
+       "r_min_obstacle": 59.3,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 34.8
+      },
+      {
+       "az_from": 300.0,
+       "az_to": 330.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 330.0,
+       "az_to": 360.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      }
+     ],
+     "any_shift": [
+      {
+       "az_from": 0.0,
+       "az_to": 30.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 30.0,
+       "az_to": 60.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 60.0,
+       "az_to": 90.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 90.0,
+       "az_to": 120.0,
+       "r_min_obstacle": 69.106655,
+       "part": "trap",
+       "max_wall_from_r24.5": 44.606655
+      },
+      {
+       "az_from": 120.0,
+       "az_to": 150.0,
+       "r_min_obstacle": 62.295729,
+       "part": "trap",
+       "max_wall_from_r24.5": 37.795729
+      },
+      {
+       "az_from": 150.0,
+       "az_to": 180.0,
+       "r_min_obstacle": 69.106655,
+       "part": "trap",
+       "max_wall_from_r24.5": 44.606655
+      },
+      {
+       "az_from": 180.0,
+       "az_to": 210.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 210.0,
+       "az_to": 240.0,
+       "r_min_obstacle": 68.476254,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 43.976254
+      },
+      {
+       "az_from": 240.0,
+       "az_to": 270.0,
+       "r_min_obstacle": 59.3,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 34.8
+      },
+      {
+       "az_from": 270.0,
+       "az_to": 300.0,
+       "r_min_obstacle": 59.3,
+       "part": "top_slide",
+       "max_wall_from_r24.5": 34.8
+      },
+      {
+       "az_from": 300.0,
+       "az_to": 330.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      },
+      {
+       "az_from": 330.0,
+       "az_to": 360.0,
+       "r_min_obstacle": null,
+       "part": null,
+       "max_wall_from_r24.5": null
+      }
+     ]
+    }
+   }
+  },
+  "clear_aperture": {
+   "assumptions": [
+    "DMD array = evm plane face (normal +Z, 19.354 x 12.096 mm, area 234.1) at z = -100.939, centre (0.001, 0.000); every array point is lit (worst case, full array)",
+    "array sampled on a 11 x 7 grid including the corners",
+    "illumination cone = every point of the mirror reflective face (B-spline faces, 405 points: tessellation nodes, every n-th kept) to every array point (filled mirror, worst case)",
+    "on-state micromirrors: one plane-mirror normal for the whole array, chosen so that the ray mirror-face centroid -> array centre leaves along +Z (gives tilt 12.28 deg, incidence 24.57 deg)",
+    "rays that cross the mirror body (cylinder r 12.70 around its axis, axial extent of its surface samples) are dropped as blocked",
+    "two lens models: (a) no refraction (conservative upper bound for heights behind lens B), (b) each doublet a thin lens f = 200 mm at its mid-thickness (f taken from the FreeCAD container label \"2x EO nUV 200 mm achromat\", not verified)",
+    "a ray counts as passed by the glass when its height is <= rim radius at all four rim-corner planes",
+    "ring elements: lip = from z(B front vertex) - 3 to the B front surface at r_in; spacer = B back rim corner to A front rim corner; retainer = A back surface at r_in to A back vertex + 3"
+   ],
+   "dmd_array": {
+    "z": -100.9387,
+    "centre": [
+     0.000604,
+     0.000273
+    ],
+    "size": [
+     19.3536,
+     12.096
+    ],
+    "offset_from_lens_axis": 0.000663
+   },
+   "illumination": {
+    "incidence_deg_from_Z": 24.568854,
+    "micromirror_tilt_deg": 12.284427,
+    "pupil_half_angle_deg_at_array_centre": 10.334913,
+    "mirror_face_centroid": [
+     24.476778,
+     -23.644706,
+     -26.499769
+    ]
+   },
+   "per_shift": {
+    "s=-5": {
+     "planes_z": {
+      "lip_front": -17.2,
+      "B_front_corner": -13.30021,
+      "B_back_corner": -2.573292,
+      "A_front_corner": 4.173292,
+      "A_back_corner": 14.90021,
+      "retainer_back": 18.8,
+      "lip_seat_23": -13.407143,
+      "ret_seat_23": 15.007143
+     },
+     "models": {
+      "no_refraction": {
+       "rays_total": 31185,
+       "rays_blocked_by_mirror_body": 1311,
+       "rays_passed_by_glass": 21040,
+       "max_height_of_passed_rays": {
+        "lip_front": 20.764414,
+        "B_front_corner": 21.211162,
+        "B_back_corner": 22.442591,
+        "A_front_corner": 23.218823,
+        "A_back_corner": 24.498541,
+        "retainer_back": 25.230877,
+        "lip_seat_23": 21.198905,
+        "ret_seat_23": 24.518242
+       },
+       "clipped_fraction_of_passed_rays": [
+        {
+         "r_in": 21.0,
+         "lip": 0.000333,
+         "spacer": 0.097766,
+         "retainer": 0.206892,
+         "any": 0.206892
+        },
+        {
+         "r_in": 21.5,
+         "lip": 0.0,
+         "spacer": 0.067681,
+         "retainer": 0.17999,
+         "any": 0.17999
+        },
+        {
+         "r_in": 22.0,
+         "lip": 0.0,
+         "spacer": 0.042871,
+         "retainer": 0.154753,
+         "any": 0.154753
+        },
+        {
+         "r_in": 22.5,
+         "lip": 0.0,
+         "spacer": 0.016302,
+         "retainer": 0.130513,
+         "any": 0.130513
+        },
+        {
+         "r_in": 23.0,
+         "lip": 0.0,
+         "spacer": 0.000856,
+         "retainer": 0.103375,
+         "any": 0.103375
+        },
+        {
+         "r_in": 23.5,
+         "lip": 0.0,
+         "spacer": 0.0,
+         "retainer": 0.077139,
+         "any": 0.077139
+        },
+        {
+         "r_in": 24.0,
+         "lip": 0.0,
+         "spacer": 0.0,
+         "retainer": 0.053042,
+         "any": 0.053042
+        },
+        {
+         "r_in": 24.5,
+         "lip": 0.0,
+         "spacer": 0.0,
+         "retainer": 0.031654,
+         "any": 0.031654
+        }
+       ]
+      },
+      "thin_lens_f200": {
+       "rays_total": 31185,
+       "rays_blocked_by_mirror_body": 1311,
+       "rays_passed_by_glass": 23988,
+       "max_height_of_passed_rays": {
+        "lip_front": 22.832743,
+        "B_front_corner": 23.370618,
+        "B_back_corner": 24.343661,
+        "A_front_corner": 24.496984,
+        "A_back_corner": 24.479854,
+        "retainer_back": 24.373911,
+        "lip_seat_23": 23.355866,
+        "ret_seat_23": 24.474595
+       },
+       "clipped_fraction_of_passed_rays": [
+        {
+         "r_in": 21.0,
+         "lip": 0.078748,
+         "spacer": 0.154369,
+         "retainer": 0.149575,
+         "any": 0.15662
+        },
+        {
+         "r_in": 21.5,
+         "lip": 0.055361,
+         "spacer": 0.130315,
+         "retainer": 0.123687,
+         "any": 0.132066
+        },
+        {
+         "r_in": 22.0,
+         "lip": 0.030807,
+         "spacer": 0.107387,
+         "retainer": 0.099425,
+         "any": 0.108638
+        },
+        {
+         "r_in": 22.5,
+         "lip": 0.010839,
+         "spacer": 0.083417,
+         "retainer": 0.076163,
+         "any": 0.084334
+        },
+        {
+         "r_in": 23.0,
+         "lip": 0.001251,
+         "spacer": 0.060905,
+         "retainer": 0.055278,
+         "any": 0.062656
+        },
+        {
+         "r_in": 23.5,
+         "lip": 0.0,
+         "spacer": 0.03927,
+         "retainer": 0.032975,
+         "any": 0.04052
+        },
+        {
+         "r_in": 24.0,
+         "lip": 0.0,
+         "spacer": 0.018259,
+         "retainer": 0.012673,
+         "any": 0.019385
+        },
+        {
+         "r_in": 24.5,
+         "lip": 0.0,
+         "spacer": 0.0,
+         "retainer": 0.0,
+         "any": 0.0
+        }
+       ]
+      }
+     }
+    },
+    "s=+0": {
+     "planes_z": {
+      "lip_front": -12.2,
+      "B_front_corner": -8.30021,
+      "B_back_corner": 2.426708,
+      "A_front_corner": 9.173292,
+      "A_back_corner": 19.90021,
+      "retainer_back": 23.8,
+      "lip_seat_23": -8.407143,
+      "ret_seat_23": 20.007143
+     },
+     "models": {
+      "no_refraction": {
+       "rays_total": 31185,
+       "rays_blocked_by_mirror_body": 1311,
+       "rays_passed_by_glass": 20231,
+       "max_height_of_passed_rays": {
+        "lip_front": 20.844514,
+        "B_front_corner": 21.283674,
+        "B_back_corner": 22.496937,
+        "A_front_corner": 23.26357,
+        "A_back_corner": 24.499936,
+        "retainer_back": 25.164338,
+        "lip_seat_23": 21.271618,
+        "ret_seat_23": 24.517853
+       },
+       "clipped_fraction_of_passed_rays": [
+        {
+         "r_in": 21.0,
+         "lip": 0.000445,
+         "spacer": 0.104444,
+         "retainer": 0.207701,
+         "any": 0.207701
+        },
+        {
+         "r_in": 21.5,
+         "lip": 0.0,
+         "spacer": 0.075132,
+         "retainer": 0.182443,
+         "any": 0.182443
+        },
+        {
+         "r_in": 22.0,
+         "lip": 0.0,
+         "spacer": 0.044783,
+         "retainer": 0.157333,
+         "any": 0.157333
+        },
+        {
+         "r_in": 22.5,
+         "lip": 0.0,
+         "spacer": 0.017004,
+         "retainer": 0.130147,
+         "any": 0.130147
+        },
+        {
+         "r_in": 23.0,
+         "lip": 0.0,
+         "spacer": 0.001186,
+         "retainer": 0.105333,
+         "any": 0.105333
+        },
+        {
+         "r_in": 23.5,
+         "lip": 0.0,
+         "spacer": 0.0,
+         "retainer": 0.079877,
+         "any": 0.079877
+        },
+        {
+         "r_in": 24.0,
+         "lip": 0.0,
+         "spacer": 0.0,
+         "retainer": 0.051555,
+         "any": 0.051555
+        },
+        {
+         "r_in": 24.5,
+         "lip": 0.0,
+         "spacer": 0.0,
+         "retainer": 0.028273,
+         "any": 0.028273
+        }
+       ]
+      },
+      "thin_lens_f200": {
+       "rays_total": 31185,
+       "rays_blocked_by_mirror_body": 1311,
+       "rays_passed_by_glass": 23235,
+       "max_height_of_passed_rays": {
+        "lip_front": 22.94827,
+        "B_front_corner": 23.461813,
+        "B_back_corner": 24.353547,
+        "A_front_corner": 24.498089,
+        "A_back_corner": 24.498834,
+        "retainer_back": 24.335189,
+        "lip_seat_23": 23.447728,
+        "ret_seat_23": 24.494136
+       },
+       "clipped_fraction_of_passed_rays": [
+        {
+         "r_in": 21.0,
+         "lip": 0.088444,
+         "spacer": 0.160318,
+         "retainer": 0.153217,
+         "any": 0.161825
+        },
+        {
+         "r_in": 21.5,
+         "lip": 0.062664,
+         "spacer": 0.13725,
+         "retainer": 0.128685,
+         "any": 0.137895
+        },
+        {
+         "r_in": 22.0,
+         "lip": 0.040112,
+         "spacer": 0.113406,
+         "retainer": 0.104368,
+         "any": 0.114267
+        },
+        {
+         "r_in": 22.5,
+         "lip": 0.017345,
+         "spacer": 0.089649,
+         "retainer": 0.080353,
+         "any": 0.090682
+        },
+        {
+         "r_in": 23.0,
+         "lip": 0.003013,
+         "spacer": 0.065031,
+         "retainer": 0.055391,
+         "any": 0.065591
+        },
+        {
+         "r_in": 23.5,
+         "lip": 0.0,
+         "spacer": 0.043297,
+         "retainer": 0.033785,
+         "any": 0.043856
+        },
+        {
+         "r_in": 24.0,
+         "lip": 0.0,
+         "spacer": 0.021562,
+         "retainer": 0.011534,
+         "any": 0.022036
+        },
+        {
+         "r_in": 24.5,
+         "lip": 0.0,
+         "spacer": 0.0,
+         "retainer": 0.0,
+         "any": 0.0
+        }
+       ]
+      }
+     }
+    },
+    "s=+25": {
+     "planes_z": {
+      "lip_front": 12.8,
+      "B_front_corner": 16.69979,
+      "B_back_corner": 27.426708,
+      "A_front_corner": 34.173292,
+      "A_back_corner": 44.90021,
+      "retainer_back": 48.8,
+      "lip_seat_23": 16.592857,
+      "ret_seat_23": 45.007143
+     },
+     "models": {
+      "no_refraction": {
+       "rays_total": 31185,
+       "rays_blocked_by_mirror_body": 1311,
+       "rays_passed_by_glass": 16745,
+       "max_height_of_passed_rays": {
+        "lip_front": 21.467473,
+        "B_front_corner": 21.812293,
+        "B_back_corner": 22.760775,
+        "A_front_corner": 23.379409,
+        "A_back_corner": 24.499286,
+        "retainer_back": 25.109865,
+        "lip_seat_23": 21.802838,
+        "ret_seat_23": 24.516028
+       },
+       "clipped_fraction_of_passed_rays": [
+        {
+         "r_in": 21.0,
+         "lip": 0.007465,
+         "spacer": 0.126067,
+         "retainer": 0.223589,
+         "any": 0.223589
+        },
+        {
+         "r_in": 21.5,
+         "lip": 0.001075,
+         "spacer": 0.094715,
+         "retainer": 0.197731,
+         "any": 0.197731
+        },
+        {
+         "r_in": 22.0,
+         "lip": 0.0,
+         "spacer": 0.064437,
+         "retainer": 0.167572,
+         "any": 0.167572
+        },
+        {
+         "r_in": 22.5,
+         "lip": 0.0,
+         "spacer": 0.032726,
+         "retainer": 0.14046,
+         "any": 0.14046
+        },
+        {
+         "r_in": 23.0,
+         "lip": 0.0,
+         "spacer": 0.00645,
+         "retainer": 0.112511,
+         "any": 0.112511
+        },
+        {
+         "r_in": 23.5,
+         "lip": 0.0,
+         "spacer": 0.0,
+         "retainer": 0.083488,
+         "any": 0.083488
+        },
+        {
+         "r_in": 24.0,
+         "lip": 0.0,
+         "spacer": 0.0,
+         "retainer": 0.054763,
+         "any": 0.054763
+        },
+        {
+         "r_in": 24.5,
+         "lip": 0.0,
+         "spacer": 0.0,
+         "retainer": 0.02765,
+         "any": 0.02765
+        }
+       ]
+      },
+      "thin_lens_f200": {
+       "rays_total": 31185,
+       "rays_blocked_by_mirror_body": 1311,
+       "rays_passed_by_glass": 19484,
+       "max_height_of_passed_rays": {
+        "lip_front": 23.315973,
+        "B_front_corner": 23.768774,
+        "B_back_corner": 24.488292,
+        "A_front_corner": 24.4992,
+        "A_back_corner": 24.34898,
+        "retainer_back": 24.111324,
+        "lip_seat_23": 23.756354,
+        "ret_seat_23": 24.34246
+       },
+       "clipped_fraction_of_passed_rays": [
+        {
+         "r_in": 21.0,
+         "lip": 0.127387,
+         "spacer": 0.187744,
+         "retainer": 0.163724,
+         "any": 0.187744
+        },
+        {
+         "r_in": 21.5,
+         "lip": 0.098491,
+         "spacer": 0.160131,
+         "retainer": 0.136882,
+         "any": 0.160131
+        },
+        {
+         "r_in": 22.0,
+         "lip": 0.072213,
+         "spacer": 0.135598,
+         "retainer": 0.11009,
+         "any": 0.135598
+        },
+        {
+         "r_in": 22.5,
+         "lip": 0.043933,
+         "spacer": 0.105728,
+         "retainer": 0.082529,
+         "any": 0.105728
+        },
+        {
+         "r_in": 23.0,
+         "lip": 0.014833,
+         "spacer": 0.079758,
+         "retainer": 0.055841,
+         "any": 0.079758
+        },
+        {
+         "r_in": 23.5,
+         "lip": 0.001848,
+         "spacer": 0.053634,
+         "retainer": 0.028998,
+         "any": 0.053634
+        },
+        {
+         "r_in": 24.0,
+         "lip": 0.0,
+         "spacer": 0.026535,
+         "retainer": 0.00503,
+         "any": 0.026535
+        },
+        {
+         "r_in": 24.5,
+         "lip": 0.0,
+         "spacer": 0.0,
+         "retainer": 0.0,
+         "any": 0.0
+        }
+       ]
+      }
+     }
+    }
+   }
+  }
+ }
+}

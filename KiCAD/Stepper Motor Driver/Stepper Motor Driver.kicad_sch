@@ -17100,7 +17100,7 @@
 				)
 			)
 		)
-		(property "Value" "+5VD"
+		(property "Value" "+5VD4"
 			(at 265.43 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18537,7 +18537,7 @@
 				)
 			)
 		)
-		(property "Value" "+5VD"
+		(property "Value" "+5VD3"
 			(at 200.66 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18796,7 +18796,7 @@
 				)
 			)
 		)
-		(property "Value" "+5VD"
+		(property "Value" "+5VD1"
 			(at 71.12 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21611,8 +21611,8 @@
 				)
 			)
 		)
-		(property "Value" "+5VD"
-			(at 203.835 22.86 90)
+		(property "Value" "+5VD3"
+			(at 204.47 22.8599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24099,8 +24099,8 @@
 				)
 			)
 		)
-		(property "Value" "+5VD"
-			(at 268.605 22.86 90)
+		(property "Value" "+5VD4"
+			(at 269.24 22.8599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28673,7 +28673,7 @@
 				)
 			)
 		)
-		(property "Value" "+5VD"
+		(property "Value" "+5VD2"
 			(at 135.89 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29859,8 +29859,8 @@
 				)
 			)
 		)
-		(property "Value" "+5VD"
-			(at 74.295 22.86 90)
+		(property "Value" "+5VD1"
+			(at 74.93 22.8599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30119,8 +30119,8 @@
 				)
 			)
 		)
-		(property "Value" "+5VD"
-			(at 139.065 22.86 90)
+		(property "Value" "+5VD2"
+			(at 139.7 22.8599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

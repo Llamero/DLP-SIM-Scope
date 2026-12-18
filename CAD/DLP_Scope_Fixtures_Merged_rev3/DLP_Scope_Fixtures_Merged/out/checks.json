@@ -1,0 +1,290 @@
+[
+ {
+  "name": "check_solid[plossl_holder]",
+  "ok": true,
+  "value": 167457.859,
+  "limit": "one valid solid, fits, no slivers"
+ },
+ {
+  "name": "check_solid[plossl_spacer]",
+  "ok": true,
+  "value": 976.127,
+  "limit": "one valid solid, fits, no slivers"
+ },
+ {
+  "name": "check_solid[plossl_retainer]",
+  "ok": true,
+  "value": 9173.006,
+  "limit": "one valid solid, fits, no slivers"
+ },
+ {
+  "name": "check_solid[dmd_ring]",
+  "ok": true,
+  "value": 32213.255,
+  "limit": "one valid solid, fits, no slivers"
+ },
+ {
+  "name": "check_solid[dmd_wall_unit]",
+  "ok": true,
+  "value": 143995.34,
+  "limit": "one valid solid, fits, no slivers"
+ },
+ {
+  "name": "check_solid[dmd_left_post_arm]",
+  "ok": true,
+  "value": 261738.166,
+  "limit": "one valid solid, fits, no slivers"
+ },
+ {
+  "name": "check_solid[optics_block]",
+  "ok": true,
+  "value": 327892.887,
+  "limit": "one valid solid, fits, no slivers"
+ },
+ {
+  "name": "check_solid[trap_mount]",
+  "ok": true,
+  "value": 267910.247,
+  "limit": "one valid solid, fits, no slivers"
+ },
+ {
+  "name": "overlap_real[plossl_holder]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_real[plossl_spacer]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_real[plossl_retainer]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_real[dmd_ring]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_real[dmd_wall_unit]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_real[dmd_left_post_arm]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_real[optics_block]",
+  "ok": false,
+  "value": 0.016161,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_real[trap_mount]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[plossl_holder|plossl_spacer]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[plossl_holder|plossl_retainer]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[plossl_holder|dmd_ring]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[plossl_holder|dmd_wall_unit]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[plossl_holder|dmd_left_post_arm]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[plossl_holder|optics_block]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[plossl_holder|trap_mount]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[plossl_spacer|plossl_retainer]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[plossl_spacer|dmd_ring]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[plossl_spacer|dmd_wall_unit]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[plossl_spacer|dmd_left_post_arm]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[plossl_spacer|optics_block]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[plossl_spacer|trap_mount]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[plossl_retainer|dmd_ring]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[plossl_retainer|dmd_wall_unit]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[plossl_retainer|dmd_left_post_arm]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[plossl_retainer|optics_block]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[plossl_retainer|trap_mount]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[dmd_ring|dmd_wall_unit]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[dmd_ring|dmd_left_post_arm]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[dmd_ring|optics_block]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[dmd_ring|trap_mount]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[dmd_wall_unit|dmd_left_post_arm]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[dmd_wall_unit|optics_block]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[dmd_wall_unit|trap_mount]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[dmd_left_post_arm|optics_block]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[dmd_left_post_arm|trap_mount]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "overlap_parts[optics_block|trap_mount]",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "check_cbore_columns",
+  "ok": true,
+  "value": 0.0,
+  "limit": "1e-06"
+ },
+ {
+  "name": "check_insert_pockets",
+  "ok": true,
+  "value": 0,
+  "limit": "0"
+ },
+ {
+  "name": "check_spreader_clearance",
+  "ok": true,
+  "value": 0.0,
+  "limit": "0.001"
+ },
+ {
+  "name": "gap_parts[dmd_wall_unit|optics_block]",
+  "ok": true,
+  "value": 2.0,
+  "limit": "1.999"
+ }
+]
