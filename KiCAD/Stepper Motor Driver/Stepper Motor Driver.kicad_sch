@@ -9391,145 +9391,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+5VD"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+5VD"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+5VD\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+5VD_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+5VD_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:AC"
 			(power global)
 			(pin_numbers
@@ -10790,9 +10651,9 @@
 		)
 		(uuid "40bfd95c-988f-489f-986f-174fdc98e019")
 	)
-	(text "28"
+	(text "30"
 		(exclude_from_sim no)
-		(at 310.896 164.338 0)
+		(at 310.134 166.878 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10909,12 +10770,6 @@
 		(uuid "222d76b2-28b2-46fd-b0e0-189c233c4ad8")
 	)
 	(junction
-		(at 135.89 22.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "24295d80-34a3-4459-908f-b51918786b24")
-	)
-	(junction
 		(at 91.44 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10925,12 +10780,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "30b61a95-fc15-4f28-9f34-c626f80bd48f")
-	)
-	(junction
-		(at 200.66 22.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "30ea1bab-14a3-4439-8986-d47a389ebfdb")
 	)
 	(junction
 		(at 99.06 133.35)
@@ -11135,12 +10984,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "915fc378-2f40-48c9-b01f-451dd94f5d2f")
-	)
-	(junction
-		(at 71.12 22.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9b7e47f9-2aa5-4dd6-a005-4dc7a8af98ac")
 	)
 	(junction
 		(at 228.6 22.86)
@@ -11365,12 +11208,6 @@
 		(uuid "f473b316-dd12-47ef-8804-33b1effd6101")
 	)
 	(junction
-		(at 265.43 22.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fa8aaae7-2b72-4db0-8ae8-95a8c76c7e64")
-	)
-	(junction
 		(at 200.66 17.78)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11453,10 +11290,6 @@
 		(uuid "53f64b07-b0cf-4356-895e-518e62c2494f")
 	)
 	(no_connect
-		(at 198.12 68.58)
-		(uuid "5881e83f-9c91-40af-b1b3-9928e469b211")
-	)
-	(no_connect
 		(at 243.84 -11.43)
 		(uuid "620f240f-1e63-42a4-8fa4-49883cb22692")
 	)
@@ -11513,20 +11346,8 @@
 		(uuid "a4ae68d1-fa9a-481a-a007-ab41ce9dccce")
 	)
 	(no_connect
-		(at 68.58 68.58)
-		(uuid "b408b313-d730-4c0e-a8cb-b46e48a8d8b9")
-	)
-	(no_connect
-		(at 262.89 68.58)
-		(uuid "b79db8fe-9f3d-41b6-85c7-079162fb71cb")
-	)
-	(no_connect
 		(at 262.89 45.72)
 		(uuid "c1960a20-ca62-4b7b-90f2-36d4bf3b539e")
-	)
-	(no_connect
-		(at 133.35 68.58)
-		(uuid "c48768c2-c406-4728-bc5b-dd4d215344db")
 	)
 	(no_connect
 		(at 133.35 40.64)
@@ -14416,6 +14237,16 @@
 		)
 		(uuid "21c64290-dee1-42d6-bd71-b573ef528d86")
 	)
+	(label "nSleep"
+		(at 262.89 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22000b54-d52c-4ea0-b958-b991e5d63977")
+	)
 	(label "LED3"
 		(at 80.01 118.11 180)
 		(effects
@@ -14625,6 +14456,16 @@
 			(justify right bottom)
 		)
 		(uuid "4ff04d11-e996-48c7-9dda-6bf1d8180781")
+	)
+	(label "nSleep"
+		(at 198.12 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "50fa89c2-866d-4b24-ba5f-e65022dcf030")
 	)
 	(label "HOME3"
 		(at 198.12 30.48 0)
@@ -15045,6 +14886,16 @@
 			(justify left bottom)
 		)
 		(uuid "952cc23d-5dd4-4186-b071-bb97affd9f3f")
+	)
+	(label "nSleep"
+		(at 68.58 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "95e018cd-bacd-42b1-b692-a376ffd1f6ab")
 	)
 	(label "Limit3a"
 		(at 110.49 127 180)
@@ -15625,6 +15476,26 @@
 			(justify right bottom)
 		)
 		(uuid "f9dea89f-c317-4dcd-8996-44005f5dcac7")
+	)
+	(label "nSleep"
+		(at 300.99 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fb1e22f8-409e-429b-bd29-b046badc788d")
+	)
+	(label "nSleep"
+		(at 133.35 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fc52a203-2a4a-4082-b58d-620e3fd61d46")
 	)
 	(label "B+4"
 		(at 243.84 -24.13 180)
@@ -17079,8 +16950,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5VD")
-		(at 262.89 66.04 270)
+		(lib_id "power:+3.3V")
+		(at 68.58 66.04 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17088,9 +16959,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1415c62f-8950-49d0-acb4-71b8cb3a38d3")
-		(property "Reference" "#PWR061"
-			(at 259.08 66.04 0)
+		(uuid "1302427e-f1f2-4ae6-9817-c1ade0fd0341")
+		(property "Reference" "#PWR0111"
+			(at 64.77 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17100,8 +16971,8 @@
 				)
 			)
 		)
-		(property "Value" "+5VD4"
-			(at 265.43 66.04 90)
+		(property "Value" "+3.3V"
+			(at 71.374 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17112,7 +16983,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 262.89 66.04 0)
+			(at 68.58 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17123,7 +16994,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 262.89 66.04 0)
+			(at 68.58 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17133,8 +17004,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5VD\""
-			(at 262.89 66.04 0)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 68.58 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17145,12 +17016,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a34c4ed1-f9fc-499f-a9c6-8865338bb339")
+			(uuid "8b263d43-2f46-4684-8ecd-3daec45adfba")
 		)
 		(instances
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
-					(reference "#PWR061")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -17570,84 +17441,6 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5VD")
-		(at 133.35 33.02 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1b9257b4-3556-4d19-8af8-55e8c8fa69aa")
-		(property "Reference" "#PWR023"
-			(at 129.54 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5VD"
-			(at 135.89 33.02 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 133.35 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 133.35 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5VD\""
-			(at 133.35 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d581fb60-f18e-414c-a77a-00df2d56f6c7")
-		)
-		(instances
-			(project "Stepper Motor Driver"
-				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
-					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -18516,84 +18309,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5VD")
-		(at 198.12 66.04 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2547a509-8ec0-48c4-a0b0-c53dc8006264")
-		(property "Reference" "#PWR060"
-			(at 194.31 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5VD3"
-			(at 200.66 66.04 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 198.12 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5VD\""
-			(at 198.12 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "686e172a-a928-4cf4-9681-79008aa2e2f5")
-		)
-		(instances
-			(project "Stepper Motor Driver"
-				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
-					(reference "#PWR060")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Switch:SW_SPST")
 		(at 40.64 87.63 0)
 		(unit 1)
@@ -18698,6 +18413,84 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
+		(at 68.58 33.02 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "266c4006-2a34-4a34-88e8-2d85497e4192")
+		(property "Reference" "#PWR0110"
+			(at 64.77 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 71.374 33.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 68.58 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 68.58 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c8d194f-d45d-4615-afd8-97989923aba7")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR0110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
 		(at 168.91 106.68 270)
 		(unit 1)
 		(body_style 1)
@@ -18769,84 +18562,6 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "#PWR087")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5VD")
-		(at 68.58 66.04 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "294e558b-ee19-4e36-9883-c03ef3ab23c2")
-		(property "Reference" "#PWR058"
-			(at 64.77 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5VD1"
-			(at 71.12 66.04 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 68.58 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5VD\""
-			(at 68.58 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5823e7f4-01d8-44ee-9985-eb173fdce44b")
-		)
-		(instances
-			(project "Stepper Motor Driver"
-				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
-					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -19818,6 +19533,84 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 198.12 66.04 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3915d3a4-0fa8-4ff5-b165-6dc12f98e84a")
+		(property "Reference" "#PWR0107"
+			(at 194.31 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 200.914 66.04 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 198.12 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 198.12 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5915d822-10ff-4b4a-bd8d-41eb6a560ed5")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -21181,6 +20974,84 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
+		(at 262.89 33.02 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "494afced-be1c-4651-8360-af9423e57aba")
+		(property "Reference" "#PWR0105"
+			(at 259.08 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 265.684 33.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 262.89 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 262.89 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "af254a69-1233-4121-bf70-d0fe0d683e8b")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR0105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
 		(at 205.74 132.08 90)
 		(unit 1)
 		(body_style 1)
@@ -21583,85 +21454,6 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "U4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5VD")
-		(at 200.66 22.86 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4f00be09-7050-41ce-9e86-b3f751bedd4f")
-		(property "Reference" "#PWR038"
-			(at 196.85 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5VD3"
-			(at 204.47 22.8599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 200.66 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5VD\""
-			(at 200.66 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d98ed588-55e4-41fb-95ff-fd60e09a5937")
-		)
-		(instances
-			(project "Stepper Motor Driver"
-				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
-					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -22352,6 +22144,84 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 198.12 33.02 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "57170f3f-7685-45ec-afb6-5480b871233a")
+		(property "Reference" "#PWR0106"
+			(at 194.31 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 200.914 33.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 198.12 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 198.12 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0ffcbe22-eaf7-4308-8eba-2e4af467fa4e")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -23204,84 +23074,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5VD")
-		(at 68.58 33.02 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6d0d2214-3ece-4a1a-8fb9-8427ef437811")
-		(property "Reference" "#PWR013"
-			(at 64.77 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5VD"
-			(at 71.12 33.02 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 68.58 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5VD\""
-			(at 68.58 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e30db9e3-2d05-40cc-92cd-000a9138102f")
-		)
-		(instances
-			(project "Stepper Motor Driver"
-				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
-					(reference "#PWR013")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:D_TVS")
 		(at 49.53 91.44 90)
 		(unit 1)
@@ -24071,85 +23863,6 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "C21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5VD")
-		(at 265.43 22.86 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7a6dcbd1-212e-46de-8cc6-0ce61adae192")
-		(property "Reference" "#PWR051"
-			(at 261.62 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5VD4"
-			(at 269.24 22.8599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 265.43 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 265.43 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5VD\""
-			(at 265.43 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "80056d84-eba7-4a44-8ad7-556b1d44bb5a")
-		)
-		(instances
-			(project "Stepper Motor Driver"
-				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
-					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -25456,6 +25169,84 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "#PWR054")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 133.35 33.02 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8b766d0e-1ccc-4608-a99b-4efa860a320b")
+		(property "Reference" "#PWR0108"
+			(at 129.54 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 136.144 33.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 133.35 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3bec482-69d1-4638-9da0-30f4f3940c37")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -27986,84 +27777,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5VD")
-		(at 262.89 33.02 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bfcef06d-a935-4859-87a6-b25c0127eb7b")
-		(property "Reference" "#PWR049"
-			(at 259.08 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5VD"
-			(at 265.43 33.02 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 262.89 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 262.89 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5VD\""
-			(at 262.89 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "037f0e3f-c459-491e-8c82-4b469077b85b")
-		)
-		(instances
-			(project "Stepper Motor Driver"
-				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
-					(reference "#PWR049")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+24V")
 		(at 110.49 142.24 90)
 		(unit 1)
@@ -28646,84 +28359,6 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "C34")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5VD")
-		(at 133.35 66.04 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c4169512-2535-499b-9eec-628934bfdd89")
-		(property "Reference" "#PWR059"
-			(at 129.54 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5VD2"
-			(at 135.89 66.04 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 133.35 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 133.35 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5VD\""
-			(at 133.35 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "47c3439f-5e68-49f8-8587-bd745ad09ad8")
-		)
-		(instances
-			(project "Stepper Motor Driver"
-				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
-					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -29655,6 +29290,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 262.89 66.04 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d08231b2-f996-4d44-a587-20edd5e0e346")
+		(property "Reference" "#PWR0104"
+			(at 259.08 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 265.684 66.04 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 262.89 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 262.89 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "84e1c1ac-f96b-499c-a0d8-b959e90740b4")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR0104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 227.33 68.58 0)
 		(mirror y)
@@ -29837,85 +29550,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5VD")
-		(at 71.12 22.86 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d736fd46-29b7-459b-8fd4-ff185d3570a5")
-		(property "Reference" "#PWR012"
-			(at 67.31 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5VD1"
-			(at 74.93 22.8599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 71.12 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5VD\""
-			(at 71.12 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9581513e-5811-4ef6-b38f-eaec3fc3c548")
-		)
-		(instances
-			(project "Stepper Motor Driver"
-				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Four Channel MHz LED Driver-rescue:GND-power")
 		(at 25.4 190.5 180)
 		(unit 1)
@@ -30091,85 +29725,6 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "C25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5VD")
-		(at 135.89 22.86 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dbab3f60-3a4d-402d-b433-2f7aabc9ffac")
-		(property "Reference" "#PWR025"
-			(at 132.08 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5VD2"
-			(at 139.7 22.8599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 135.89 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 135.89 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5VD\""
-			(at 135.89 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "55f9795f-da89-495c-be2a-abc355ec313f")
-		)
-		(instances
-			(project "Stepper Motor Driver"
-				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
-					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -30905,84 +30460,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5VD")
-		(at 198.12 33.02 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e708dbbe-f751-4747-8ce5-dc3d570406e3")
-		(property "Reference" "#PWR036"
-			(at 194.31 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5VD"
-			(at 200.66 33.02 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 198.12 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5VD\""
-			(at 198.12 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "41c4bd08-6465-4020-a6d4-cfc566bc89d4")
-		)
-		(instances
-			(project "Stepper Motor Driver"
-				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
-					(reference "#PWR036")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 110.49 147.32 270)
 		(unit 1)
@@ -31056,6 +30533,84 @@
 			(project "Stepper Motor Driver"
 				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
 					(reference "#PWR070")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 133.35 66.04 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eae7f097-5b1f-463d-a814-c84137b3456a")
+		(property "Reference" "#PWR0109"
+			(at 129.54 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 136.144 66.04 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 133.35 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d86ad3a7-1aed-4b85-9e3a-1132deb9ed8f")
+		)
+		(instances
+			(project "Stepper Motor Driver"
+				(path "/7b3d5e99-d5ff-4b89-9273-36198472e1ef"
+					(reference "#PWR0109")
 					(unit 1)
 				)
 			)
